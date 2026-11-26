@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1E46C8">
+<title>Brief du Matin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hero">
+    <div class="hero-top">
+      <span id="dateLabel" class="eyebrow">…</span>
+      <div class="hero-actions">
+        <button id="refreshBtn" class="round" aria-label="Actualiser">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg>
+        </button>
+        <button id="settingsBtn" class="round" aria-label="Réglages">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+        </button>
+      </div>
+    </div>
+    <h1 id="headline">Bonjour, voici votre brief</h1>
+    <div class="hero-meta">
+      <span><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="readTime">—</span></span>
+      <span>•</span><span id="themeCount">sans politique</span>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <button id="prevBtn" class="pill">‹ Brief d'hier</button>
+    <button id="nextBtn" class="pill" hidden>Plus récent ›</button>
+    <button id="toggleAllBtn" class="link">Tout réduire</button>
+  </div>
+  <p id="hint" class="hint">Glissez vers la droite pour voir l'actualité de la veille.</p>
+
+  <main id="content">
+    <section id="weather" class="card weather" hidden></section>
+    <div id="status" class="status">Chargement du brief…</div>
+    <div id="brief"></div>
+  </main>
+</div>
+
+<div id="settings" class="sheet" hidden>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="sheet-head">
+      <h2 id="settingsTitle">Réglages</h2>
+      <button id="closeSettings" class="round dark" aria-label="Fermer">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+
+    <h3>Heure de la notification</h3>
+    <div class="card pad">
+      <div class="times" id="times">
+        <button data-time="08:00">8h00</button>
+        <button data-time="08:15">8h15</button>
+        <button data-time="08:30">8h30</button>
+      </div>
+      <label class="row"><span>Autre heure</span><input type="time" id="customTime"></label>
+      <label class="row"><span><b>Week-end aussi</b><small>Recevoir le brief samedi et dimanche</small></span><input type="checkbox" id="weekend"></label>
+      <p id="nativeNote" class="small" hidden>Les notifications fonctionnent dans l'application Android.</p>
+    </div>
+
+    <h3>Affichage</h3>
+    <div class="card pad">
+      <label class="row"><span>Taille du texte</span>
+        <select id="fontSize"><option value="15">Normale</option><option value="17">Grande</option><option value="19">Très grande</option></select>
+      </label>
+      <label class="row"><span><b>Météo locale</b><small>Position approximative, utilisée seulement sur le téléphone</small></span><input type="checkbox" id="weatherOn"></label>
+    </div>
+
+    <h3>Thèmes affichés</h3>
+    <div class="card pad" id="themeToggles"></div>
+
+    <h3>Filtre de contenu</h3>
+    <div class="card pad">
+      <p class="small">Politique, géopolitique, conflits, faits divers et débats clivants sont exclus à la source, lors de la rédaction du brief par l'IA.</p>
+    </div>
+    <p class="small center" id="versionInfo"></p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+{
+  "timezone": "Europe/Paris",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "max_reading_minutes": 15,
+  "summary_words": [
+    60,
+    80
+  ],
+  "top_items": 4,
+  "history_days": 30,
+  "lookback_hours": 30,
+  "exclude_topics": [
+    "politique intérieure ou étrangère (gouvernement, partis, élus, élections, sondages, réformes débattues au Parlement)",
+    "géopolitique, guerres, conflits armés et diplomatie",
+    "manifestations, grèves, mouvements sociaux et revendications",
+    "débats de société clivants et polémiques (immigration, sécurité, religion, laïcité, identité, mœurs)",
+    "faits divers, crimes et procès",
+    "tribunes, éditoriaux, chroniques et articles d'opinion"
+  ],
+  "exclude_keywords": [
+    "élection",
+    "électoral",
+    "présidentielle",
+    "législatives",
+    "municipales",
+    "sondage",
+    "gouvernement",
+    "ministre",
+    "premier ministre",
+    "assemblée nationale",
+    "sénat",
+    "député",
+    "sénateur",
+    "parti",
+    "macron",
+    "le pen",
+    "bardella",
+    "mélenchon",
+    "trump",
+    "poutine",
+    "zelensky",
+    "netanyahou",
+    "guerre",
+    "conflit",
+    "frappe",
+    "bombardement",
+    "otan",
+    "attentat",
+    "meurtre",
+    "procès",
+    "polémique",
+    "manifestation",
+    "grève politique",
+    "motion de censure",
+    "candidat",
+    "mairie",
+    "maire",
+    "église",
+    "religion",
+    "accord de paix",
+    "diplomatie",
+    "sanctions",
+    "migrants",
+    "immigration",
+    "extrême droite",
+    "manifestants",
+    "grève",
+    "grévistes",
+    "mobilisation",
+    "syndicat",
+    "syndicats",
+    "contestation",
+    "tribune",
+    "éditorial",
+    "édito",
+    "chronique",
+    "opinion",
+    "gilets jaunes",
+    "réforme des retraites",
+    "laïcité",
+    "islam",
+    "antisémitisme",
+    "racisme",
+    "woke"
+  ],
+  "themes": [
+    {
+      "id": "eco",
+      "name": "Économie & conso",
+      "color": "#0F7A4A",
+      "max_items": 3,
+      "feeds": [
+        "https://www.lemonde.fr/economie/rss_full.xml",
+        "https://www.francetvinfo.fr/economie.rss",
+        "https://www.lefigaro.fr/rss/figaro_economie.xml",
+        "https://www.lefigaro.fr/rss/figaro_conso.xml"
+      ]
+    },
+    {
+      "id": "sciences",
+      "name": "Sciences & planète",
+      "color": "#7A3FD1",
+      "max_items": 3,
+      "feeds": [
+        "https://www.lemonde.fr/sciences/rss_full.xml",
+        "https://www.lemonde.fr/planete/rss_full.xml",
+        "https://www.futura-sciences.com/rss/actualites.xml",
+        "https://www.sciencesetavenir.fr/rss.xml",
+        "https://www.francetvinfo.fr/sciences.rss",
+        "https://www.nature.com/nature.rss"
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "color": "#1E46C8",
+      "max_items": 3,
+      "feeds": [
+        "https://www.numerama.com/feed/",
+        "https://www.01net.com/actualites/feed/",
+        "https://www.frandroid.com/feed",
+        "https://www.lemonde.fr/pixels/rss_full.xml",
+        "https://www.lefigaro.fr/rss/figaro_secteur_high-tech.xml"
+      ]
+    },
+    {
+      "id": "sante",
+      "name": "Santé & bien-être",
+      "color": "#0E7C86",
+      "max_items": 2,
+      "feeds": [
+        "https://www.lemonde.fr/sante/rss_full.xml",
+        "https://www.francetvinfo.fr/sante.rss",
+        "https://www.lefigaro.fr/rss/figaro_sante.xml"
+      ]
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "color": "#C0306A",
+      "max_items": 3,
+      "feeds": [
+        "https://www.francetvinfo.fr/sports.rss",
+        "https://www.lemonde.fr/sport/rss_full.xml",
+        "https://www.lefigaro.fr/rss/figaro_sport.xml"
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "Culture & sorties",
+      "color": "#A07400",
+      "max_items": 2,
+      "feeds": [
+        "https://www.lemonde.fr/culture/rss_full.xml",
+        "https://www.francetvinfo.fr/culture.rss",
+        "https://www.lefigaro.fr/rss/figaro_culture.xml"
+      ]
+    },
+    {
+      "id": "bonne",
+      "name": "Bonne nouvelle",
+      "color": "#E8590C",
+      "max_items": 1,
+      "feeds": []
+    }
+  ],
+  "general_feeds": [
+    "https://www.lemonde.fr/rss/une.xml",
+    "https://www.lefigaro.fr/rss/figaro_actualites.xml",
+    "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+    "https://www.francetvinfo.fr/titres.rss",
+    "https://www.ouest-france.fr/rss/une",
+    "https://www.la-croix.com/RSS/UNIVERS",
+    "https://www.20minutes.fr/feeds/rss-une.xml",
+    "https://www.bfmtv.com/rss/news-24-7/",
+    "https://www.rfi.fr/fr/rss"
+  ]
+}

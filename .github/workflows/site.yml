@@ -1,0 +1,63 @@
+name: Brief du matin
+
+on:
+  schedule:
+    # 5h37 UTC = 6h37 l'hiver / 7h37 l'été à Paris : brief prêt avant 8h00
+    - cron: "37 5 * * *"
+  workflow_dispatch:
+    inputs:
+      generate:
+        description: "Générer un nouveau brief"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ["web/**", ".github/workflows/site.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Installer Python
+        if: github.event_name == 'schedule' || inputs.generate
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Résumer l'actualité avec Claude
+        if: github.event_name == 'schedule' || inputs.generate
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          pip install -q -r generator/requirements.txt
+          python generator/generate_brief.py
+
+      - name: Enregistrer le brief dans le dépôt
+        if: github.event_name == 'schedule' || inputs.generate
+        run: |
+          git config user.name "brief-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/data
+          git diff --cached --quiet || git commit -q -m "Brief du $(date +%F)"
+          git pull -q --rebase && git push -q
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,38 @@
+name: Application Android
+
+on:
+  push:
+    branches: [main]
+    paths: ["android/**", ".github/workflows/android.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.14.3"
+
+      - name: Construire l'APK
+        run: |
+          CODE=$((100 + ${{ github.run_number }}))
+          echo "CODE=$CODE" >> "$GITHUB_ENV"
+          gradle -p android assembleRelease -PversionCode=$CODE --no-daemon
+          cp android/app/build/outputs/apk/release/app-release.apk BriefDuMatin.apk
+
+      - name: Publier la version (l'appli la propose automatiquement)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v$CODE" BriefDuMatin.apk --latest \
+            --title "Brief du Matin 1.$CODE" \
+            --notes "Téléchargez BriefDuMatin.apk sur votre téléphone pour installer ou mettre à jour l'application."
