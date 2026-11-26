@@ -5,3 +5,4 @@ android/app/build/
 __pycache__/
 *.pyc
 .venv/
+generator/.work/

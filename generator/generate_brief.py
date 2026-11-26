@@ -117,7 +117,7 @@ _EXCLUDE = re.compile(
 )
 
 
-def collect() -> dict[str, list[dict]]:
+def collect(general_max: int = 90, theme_max: int = 40) -> dict[str, list[dict]]:
     """Renvoie les articles récents et non politiques, regroupés par thème."""
     cutoff = datetime.now(timezone.utc) - timedelta(hours=CONFIG["lookback_hours"])
     groups = {t["id"]: t["feeds"] for t in CONFIG["themes"] if t["feeds"]}
@@ -144,7 +144,7 @@ def collect() -> dict[str, list[dict]]:
                     continue
                 seen.add(key)
                 items.append(a)
-        result[gid] = items[: 90 if gid == "general" else 40]
+        result[gid] = items[: general_max if gid == "general" else theme_max]
     return result
 
 
@@ -321,21 +321,55 @@ def write(doc: dict) -> None:
     (DATA_DIR / "index.json").write_text(json.dumps({"dates": keep}, indent=1), encoding="utf-8")
 
 
+WORK = ROOT / "generator" / ".work"
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dry-run", action="store_true", help="sans appel à l'IA")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--dry-run", action="store_true", help="sans appel à l'IA")
+    mode.add_argument("--export", action="store_true",
+                      help="prépare les articles et la consigne dans generator/.work/ (rédaction par Claude hors API)")
+    mode.add_argument("--import-brief", metavar="FICHIER",
+                      help="publie un brief JSON rédigé à partir de l'export")
     args = parser.parse_args()
 
     now = datetime.now(ZoneInfo(CONFIG["timezone"]))
     today = now.strftime("%d/%m/%Y")
-    groups = collect()
+
+    if args.import_brief:
+        index = json.loads((WORK / "index.json").read_text(encoding="utf-8"))
+        brief = Brief.model_validate_json(Path(args.import_brief).read_text(encoding="utf-8"))
+        unknown = {i for it in brief.top + [x for t in brief.themes for x in t.items] for i in it.source_ids} - set(index)
+        if unknown:
+            sys.exit(f"Ids de sources inconnus : {sorted(unknown)}")
+        _finish(brief, index, now)
+        return
+
+    groups = collect(45, 15) if args.export else collect()
     total = sum(len(v) for v in groups.values())
     print(f"{total} articles retenus après filtrage")
     if total == 0:
         sys.exit("Aucun article récupéré : brief non généré.")
 
     index: dict[str, dict] = {}
+    if args.export:
+        WORK.mkdir(parents=True, exist_ok=True)
+        prompt = build_prompt(groups, index, today)
+        schema = json.dumps(Brief.model_json_schema(), ensure_ascii=False)
+        prompt += ("\n\nRéponds UNIQUEMENT par un objet JSON conforme à ce schéma JSON "
+                   f"(à enregistrer dans generator/.work/brief.json) :\n{schema}\n")
+        (WORK / "prompt.md").write_text(prompt, encoding="utf-8")
+        (WORK / "index.json").write_text(json.dumps(
+            {k: {**v, "published": None} for k, v in index.items()}, ensure_ascii=False), encoding="utf-8")
+        print(f"Consigne écrite dans {WORK / 'prompt.md'} ({len(prompt)} caractères)")
+        return
+
     brief = dry_run(groups, index) if args.dry_run else summarize(groups, index, today)
+    _finish(brief, index, now)
+
+
+def _finish(brief: Brief, index: dict[str, dict], now: datetime) -> None:
     doc = to_json(brief, index, now)
     write(doc)
     print(f"Brief du {doc['date']} écrit : {sum(len(t['items']) for t in doc['themes']) + len(doc['top'])} sujets, "

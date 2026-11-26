@@ -1,15 +1,12 @@
 name: Brief du matin
 
 on:
-  schedule:
-    # 5h37 UTC = 6h37 l'hiver / 7h37 l'été à Paris : brief prêt avant 8h00
-    - cron: "37 5 * * *"
   workflow_dispatch:
     inputs:
       generate:
-        description: "Générer un nouveau brief"
+        description: "Générer un brief via l'API Claude (nécessite le secret ANTHROPIC_API_KEY)"
         type: boolean
-        default: true
+        default: false
   push:
     branches: [main]
     paths: ["web/**", ".github/workflows/site.yml"]
@@ -33,13 +30,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Installer Python
-        if: github.event_name == 'schedule' || inputs.generate
+        if: inputs.generate
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Résumer l'actualité avec Claude
-        if: github.event_name == 'schedule' || inputs.generate
+        if: inputs.generate
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
@@ -47,7 +44,7 @@ jobs:
           python generator/generate_brief.py
 
       - name: Enregistrer le brief dans le dépôt
-        if: github.event_name == 'schedule' || inputs.generate
+        if: inputs.generate
         run: |
           git config user.name "brief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
