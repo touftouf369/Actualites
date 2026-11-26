@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mode sombre du téléphone : l'interface web reçoit « prefers-color-scheme: dark » -->
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#22349A</item>
+        <item name="android:navigationBarColor">#0F1115</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorAccent">#7C97FF</item>
+    </style>
+    <color name="bg">#0F1115</color>
+</resources>

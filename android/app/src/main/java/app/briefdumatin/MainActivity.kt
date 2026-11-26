@@ -144,7 +144,28 @@ class MainActivity : Activity() {
 
         @JavascriptInterface
         fun appVersion(): String = BuildConfig.VERSION_NAME
+
+        /** Barres système assorties au thème clair / sombre de l'interface. */
+        @JavascriptInterface
+        fun setBars(header: String, background: String, dark: Boolean) {
+            val top = parseCssColor(header) ?: return
+            val bottom = parseCssColor(background) ?: return
+            runOnUiThread {
+                window.statusBarColor = top
+                window.navigationBarColor = bottom
+                @Suppress("DEPRECATION")
+                window.decorView.systemUiVisibility =
+                    if (dark) 0 else android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR
+            }
+        }
     }
+
+    private fun parseCssColor(css: String): Int? = runCatching {
+        val c = css.trim()
+        if (c.startsWith("#")) return@runCatching android.graphics.Color.parseColor(c)
+        val n = Regex("[0-9.]+").findAll(c).map { it.value.toFloat().toInt() }.toList()
+        android.graphics.Color.rgb(n[0], n[1], n[2])
+    }.getOrNull()
 
     companion object {
         private const val REQ_NOTIF = 1

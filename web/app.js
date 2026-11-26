@@ -99,10 +99,11 @@
     const doc = current;
     const isLatest = pos === 0;
     $('hero').classList.toggle('past', !isLatest);
+    syncBars();
     $('dateLabel').textContent = dayLabel(doc.date);
     $('headline').textContent = isLatest ? greeting() : 'Le brief de ce jour-là';
     $('readTime').textContent = `${doc.reading_minutes} min de lecture`;
-    const themes = [{ id: 'top', name: 'À la une', color: '#15171C', items: doc.top || [] }, ...doc.themes]
+    const themes = [{ id: 'top', name: 'À la une', color: 'var(--ink)', items: doc.top || [] }, ...doc.themes]
       .filter((t) => t.items.length && !hiddenThemes.has(t.id));
     $('themeCount').textContent = `${themes.length} thèmes · sans politique`;
 
@@ -232,6 +233,7 @@
     $('weekend').checked = !!sched.weekend;
     $('nativeNote').hidden = !!bridge;
     $('fontSize').value = String(store.get('fontSize', 15));
+    $('themeMode').value = store.get('themeMode', 'auto');
     $('weatherOn').checked = store.get('weatherOn', true);
     const names = current ? [{ id: 'top', name: 'À la une' }, ...current.themes] : [];
     $('themeToggles').innerHTML = names.map((t) => `<label class="row"><span>${esc(t.name)}</span>
@@ -261,6 +263,27 @@
     e.target.checked ? hiddenThemes.delete(id) : hiddenThemes.add(id);
     store.set('hiddenThemes', [...hiddenThemes]);
   });
+  // Thème clair / sombre
+  const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+  function applyTheme(mode) {
+    store.set('themeMode', mode);
+    if (mode === 'auto') document.documentElement.removeAttribute('data-theme');
+    else document.documentElement.dataset.theme = mode;
+    syncBars();
+  }
+  function syncBars() {
+    // Couleur de la barre d'état Android assortie à l'en-tête
+    requestAnimationFrame(() => {
+      const css = getComputedStyle(document.documentElement);
+      const isDark = css.colorScheme.trim() === 'dark';
+      const hero = getComputedStyle($('hero')).backgroundColor;
+      document.querySelector('meta[name=theme-color]').setAttribute('content', hero);
+      if (bridge && bridge.setBars) bridge.setBars(hero, css.getPropertyValue('--bg').trim(), isDark);
+    });
+  }
+  darkQuery.addEventListener('change', syncBars);
+  $('themeMode').addEventListener('change', (e) => applyTheme(e.target.value));
+
   function applyFont(px) { store.set('fontSize', px); document.documentElement.style.setProperty('--fs', px + 'px'); }
 
   // Bouton retour Android
@@ -271,6 +294,7 @@
   };
 
   applyFont(store.get('fontSize', 15));
+  applyTheme(store.get('themeMode', 'auto'));
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   loadIndex().then(() => loadBrief(0));
   loadWeather();
