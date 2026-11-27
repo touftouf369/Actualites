@@ -1,6 +1,7 @@
 # Routine du matin (tâche Claude planifiée, sans clé API)
 
-Chaque matin, une tâche planifiée de Claude Code exécute ces étapes depuis la racine du dépôt :
+Chaque matin, une tâche planifiée de Claude Code exécute ces étapes depuis la racine du dépôt
+(`/home/user/actualit-s` ; s'il n'existe pas : `git clone https://github.com/touftouf369/Actualites /home/user/actualit-s`) :
 
 1. `git fetch origin main && git checkout -B ccr-737b19a3-b66v67 origin/main`
 2. `pip install -q pydantic` (si nécessaire)
