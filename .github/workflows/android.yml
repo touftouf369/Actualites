@@ -24,7 +24,7 @@ jobs:
 
       - name: Construire l'APK
         run: |
-          CODE=$((100 + ${{ github.run_number }}))
+          CODE=$((200 + ${{ github.run_number }}))
           echo "CODE=$CODE" >> "$GITHUB_ENV"
           gradle -p android assembleRelease -PversionCode=$CODE --no-daemon
           cp android/app/build/outputs/apk/release/app-release.apk BriefDuMatin.apk
