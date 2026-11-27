@@ -17,8 +17,8 @@ android {
         versionCode = buildNumber
         versionName = "1.$buildNumber"
         // Adresse de l'interface et du brief (GitHub Pages) et du dépôt pour les mises à jour.
-        buildConfigField("String", "SITE_URL", "\"https://touftouf369.github.io/Test/\"")
-        buildConfigField("String", "RELEASES_API", "\"https://api.github.com/repos/touftouf369/Test/releases/latest\"")
+        buildConfigField("String", "SITE_URL", "\"https://touftouf369.github.io/Actualites/\"")
+        buildConfigField("String", "RELEASES_API", "\"https://api.github.com/repos/touftouf369/Actualites/releases/latest\"")
     }
 
     // Clé dédiée à cette appli : elle garantit seulement que chaque nouvelle version
