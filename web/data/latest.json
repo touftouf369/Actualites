@@ -1,80 +1,80 @@
 {
- "date": "2026-11-26",
- "generated_at": "2026-11-26T19:55+01:00",
+ "date": "2026-11-27",
+ "generated_at": "2026-11-27T06:49+01:00",
  "reading_minutes": 9,
  "top": [
   {
-   "title": "Ligue des champions : Lille renverse le Bayern, le PSG accroché par la Roma",
-   "summary": "Mercredi soir, Lille a battu le Bayern Munich 2-1 après avoir été mené à la pause. C'est la première victoire du LOSC dans cette Ligue des champions, face à une équipe bavaroise remaniée et jusque-là invaincue cette saison. Le club garde ses chances d'accrocher une place de barragiste. Le même soir, le PSG, double tenant du titre, a concédé le nul 2-2 à domicile face à l'AS Roma, privé de Doué et de Kvaratskhelia, blessés.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/article/2026/11/26/ligue-des-champions-le-losc-renverse-le-bayern-munich-et-se-relance-dans-la-course-a-la-qualification_6815230_3242.html"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/article/2026/11/25/ligue-des-champions-le-resume-de-l-exploit-des-lillois-face-au-bayern-munich-et-du-match-nul-du-psg-face-a-l-as-roma_6815176_3242.html"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/live/2026/11/25/en-direct-psg-as-roma-et-lille-bayern-munich-suivez-les-matchs-de-ligue-des-champions-de-football_6815159_3242.html"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/article/2026/11/26/ligue-des-champions-le-psg-tenu-en-echec-par-l-as-roma-apres-une-prestation-poussive-qui-met-en-lumiere-l-absence-de-doue-et-de-kvara_6815333_3242.html"
-    }
-   ]
-  },
-  {
-   "title": "La grippe progresse : la plupart des régions passent en pré-épidémie",
-   "summary": "Selon Santé publique France, la circulation des virus grippaux s'intensifie et la majorité des régions de l'Hexagone sont désormais en phase de pré-épidémie. Les recours aux soins pour grippe se situent à des niveaux supérieurs à ceux de l'an dernier à la même période. La saison grippale démarre donc plus fort que l'année précédente, à quelques semaines des fêtes de fin d'année et des réunions de famille, propices à la transmission des virus.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/societe/article/2026/11/25/la-grippe-s-installe-en-france-ou-la-majorite-des-regions-de-l-hexagone-sont-passees-en-pre-epidemie_6815156_3224.html"
-    }
-   ]
-  },
-  {
-   "title": "Médicaments : l'ANSM alerte sur les conseils donnés par les IA",
-   "summary": "L'Agence nationale de sécurité du médicament a recensé au moins huit cas de surdosage entre 2024 et 2026, liés à des conseils erronés fournis par une intelligence artificielle. Les personnes concernées avaient de 17 à 89 ans, et l'une d'elles a dû être hospitalisée. L'agence craint que ces situations se multiplient. Elle rappelle qu'une IA peut aussi pousser à arrêter un traitement qui doit être poursuivi : pour un médicament, mieux vaut interroger un pharmacien ou un médecin.",
-   "perspective": "Le chiffre ne porte que sur les cas recensés par l'agence : c'est un signal d'alerte plutôt qu'une mesure de l'ampleur réelle du phénomène.",
+   "title": "Black Friday : comment repérer les vraies bonnes affaires",
+   "summary": "Le Black Friday a lieu ce vendredi 27 novembre, avec des rabais annoncés jusqu'à 80 %. Les commerçants n'ont pourtant pas le droit de vendre à perte, et des règles encadrent l'affichage des promotions : le prix de référence doit correspondre à un prix réellement pratiqué auparavant. Avant d'acheter, comparez le prix sur plusieurs sites et méfiez-vous des facilités de paiement fractionné, qui peuvent faire grimper la facture finale.",
+   "perspective": "Le Figaro souligne aux États-Unis le risque d'endettement lié au paiement fractionné : une mise en garde utile aussi en France, où ces offres se multiplient.",
    "sources": [
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/conseils-de-l-ia-sur-les-medicaments-l-ansm-sonne-l-alerte_8301597.html#xtor=RSS-3-%5Bsante%5D"
+     "url": "https://www.franceinfo.fr/economie/black-friday-comment-etre-sur-de-faire-de-bonnes-affaires_8302086.html#xtor=RSS-3-%5Beconomie%5D"
     },
     {
-     "name": "01net",
-     "url": "https://www.01net.com/actualites/vous-demandez-des-conseils-medicaux-a-chatgpt-attention-lia-risque-de-vous-mettre-en-danger.html"
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/flash-eco/black-friday-comment-les-marques-amortissent-leurs-enormes-promotions-20261126"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/conjoncture/black-friday-aux-etats-unis-le-piege-du-paiement-fractionne-du-credit-facile-et-des-fausses-promotions-20261126"
     }
    ]
   },
   {
-   "title": "Un pétrolier chargé de carburant fait naufrage au large d'Ibiza",
-   "summary": "Le Med Emre, un pétrolier battant pavillon maltais, a chaviré dans la nuit de mercredi à jeudi au large d'Ibiza, aux Baléares. Les 17 membres d'équipage ont été secourus, mais l'un d'eux est mort ensuite à l'hôpital. Les autorités espagnoles ont pris jeudi des mesures préventives pour éviter une marée noire en Méditerranée. Les dommages pour l'environnement sont encore en cours d'évaluation.",
-   "perspective": "Le Monde parle d'un navire « chargé de diesel », RFI de « 7 000 tonnes de carburant » : l'ampleur d'une éventuelle pollution n'est pas encore connue.",
+   "title": "Une « colle » à chromosomes pour améliorer la fertilité des ovocytes âgés",
+   "summary": "Une équipe allemande a mis au point un système qui imite une protéine dont la quantité diminue avec l'âge dans les ovocytes. Cette « colle » aide à maintenir les chromosomes ensemble et à limiter les anomalies responsables d'échecs de grossesse ou de fausses couches lors des grossesses tardives. Testée chez la souris, l'approche pourrait à terme améliorer les traitements de l'infertilité, alors que la fertilité des couples baisse.",
+   "perspective": "Les résultats ont été obtenus chez la souris (Nature) : une application chez l'humain demandera encore des années d'essais.",
+   "sources": [
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03874-7"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://sante.lefigaro.fr/medecine/offrir-une-cure-de-jouvence-aux-ovocytes-pour-diminuer-les-risques-des-grossesses-tardives-20261126"
+    }
+   ]
+  },
+  {
+   "title": "L'Agence France-Presse visée par une cyberattaque",
+   "summary": "L'AFP, la plus grande agence de presse française, a été victime jeudi d'une cyberattaque qui a paralysé AFP Forum, l'une de ses principales plateformes de diffusion des dépêches et des photos aux médias clients. Le site était encore inaccessible jeudi soir. L'agence indique ne disposer d'« aucun élément sur l'identité des auteurs ». Cette attaque s'ajoute à une série de piratages visant des organisations en Europe ces dernières semaines.",
+   "perspective": "",
    "sources": [
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/planete/video/2026/11/26/les-images-du-med-emre-un-petrolier-charge-de-diesel-chavire-au-large-de-l-espagne_6815578_3244.html"
+     "url": "https://www.lemonde.fr/actualite-medias/article/2026/11/26/l-afp-dit-avoir-ete-visee-par-une-cyberattaque-qui-paralyse-l-une-de-ses-plateformes-de-mise-a-disposition-des-depeches-et-des-images_6815596_3236.html"
     },
     {
+     "name": "Libération",
+     "url": "https://www.liberation.fr/economie/medias/lagence-france-presse-ciblee-par-une-cyberattaque-lune-de-ses-plateformes-temporairement-inaccessible-20261126_N6Z3CSEIZBDLRANBZAR7T6UELY/"
+    }
+   ]
+  },
+  {
+   "title": "Le constructeur chinois BYD veut produire des voitures électriques en France",
+   "summary": "BYD, géant chinois de la voiture électrique, a choisi la France pour sa première usine en Europe de l'Ouest, après celle de Hongrie. Il cherche à racheter le site du constructeur britannique Ineos Automotive à Hambach, en Moselle. Les détails de l'opération ne sont pas encore connus. Dans le même temps, Stellantis réduit la production de ses usines de Rennes et de Mulhouse en cette fin d'année, tandis que celles de Renault tournent à plein régime.",
+   "perspective": "Une seule source (RFI) pour le projet de BYD à ce stade : l'opération n'est pas encore confirmée dans ses modalités.",
+   "sources": [
+    {
      "name": "RFI",
-     "url": "https://www.rfi.fr/fr/europe/20261126-naufrage-d-un-p%C3%A9trolier-au-large-d-ibiza-l-espagne-se-mobilise-pour-emp%C3%AAcher-une-mar%C3%A9e-noire"
+     "url": "https://www.rfi.fr/fr/france/20261127-automobile-byd-sp%C3%A9cialiste-chinois-de-l-%C3%A9lectrique-veut-acqu%C3%A9rir-une-usine-et-produire-en-france"
+    },
+    {
+     "name": "Libération",
+     "url": "https://www.liberation.fr/economie/social/les-usines-francaises-de-peugeot-et-citroen-calent-quand-celles-de-renault-tournent-a-plein-regime-20261126_PPNDJWXFWRFKZEDZBC22AEKBKM/"
     }
    ]
   }
  ],
  "figure": {
-  "value": "11 %",
-  "explanation": "La part du PIB que la France consacre aux dépenses de santé, ce qui la place au quatrième rang européen selon l'OCDE, derrière l'Allemagne notamment.",
+  "value": "89 %",
+  "explanation": "La part des 15-24 ans qui s'intéressent chaque jour à l'actualité, selon l'Arcom, même si leurs façons de s'informer diffèrent de celles de leurs aînés.",
   "sources": [
    {
-    "name": "franceinfo",
-    "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/la-france-quatrieme-en-europe-en-matiere-de-depenses-de-sante_8278487.html#xtor=RSS-3-%5Bsante%5D"
+    "name": "Le Monde",
+    "url": "https://www.lemonde.fr/economie/article/2026/11/27/les-jeunes-s-informent-meme-s-ils-n-en-ont-pas-toujours-conscience-comment-les-moins-de-25-ans-reinventent-leur-rapport-a-l-actualite-a-l-heure-de-tiktok-youtube-et-des-ia_6815805_3234.html"
    }
   ]
  },
@@ -85,47 +85,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Pablo Hernández de Cos va succéder à Christine Lagarde à la BCE",
-     "summary": "Les dirigeants de la zone euro ont désigné l'Espagnol Pablo Hernández de Cos pour présider la Banque centrale européenne après Christine Lagarde. Âgé de 55 ans, cet économiste dirige la Banque des règlements internationaux, après avoir été à la tête de la Banque d'Espagne. Il a été préféré au Néerlandais Klaas Knot. La Française Laurence Boone serait chargée des marchés financiers. La BCE fixe les taux d'intérêt de la zone euro, qui influencent crédits et épargne.",
-     "perspective": "La nomination est rapportée « selon des sources diplomatiques » (RFI, Le Monde) : l'annonce officielle reste à venir.",
+     "title": "La production de riz indien recule, les prix montent",
+     "summary": "L'Inde, premier exportateur mondial de riz, devrait voir sa production baisser pour la première fois depuis dix ans. Certaines variétés ont souffert du manque de pluie lié au phénomène climatique El Niño. Les prix mondiaux sont déjà orientés à la hausse. Pour les pays importateurs, notamment en Afrique et en Asie, cette baisse pourrait renchérir une denrée de base. En France, l'effet sur les rayons devrait rester limité à court terme.",
+     "perspective": "L'effet sur les prix en France n'est pas évalué par RFI : il s'agit d'une estimation prudente, le riz consommé en Europe venant aussi d'autres pays.",
      "sources": [
       {
        "name": "RFI",
-       "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261126-l-espagnol-pablo-hernandez-de-cos-va-%C3%AAtre-nomm%C3%A9-pr%C3%A9sident-de-la-banque-centrale-europ%C3%A9enne"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ex-gouverneur-de-la-banque-d-espagne-pablo-hernandez-de-cos-va-succeder-a-christine-lagarde-a-la-tete-de-la-banque-centrale-europeenne_8301510.html#xtor=RSS-3-[lestitres]"
-      },
-      {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/international/europe/christine-lagarde-va-etre-remplacee-par-lespagnol-pablo-hernandez-de-cos-a-la-tete-de-la-bce-20261126_GFSOMAAJCRFSFDBYP5KYFRNG54/"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/26/a-la-tete-de-la-bce-un-trio-fraichement-nomme-pour-proteger-l-europe-de-l-inflation-et-peut-etre-la-france-d-une-attaque-sur-les-marches_6815550_3234.html"
+       "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261127-le-march%C3%A9-mondial-va-t-il-bient%C3%B4t-devoir-se-priver-de-riz-indien"
       }
      ]
     },
     {
-     "title": "Le prix des boîtes de paracétamol va augmenter en 2027",
-     "summary": "L'État s'apprête à revaloriser le prix du paracétamol fabriqué en France, vendu notamment sous les marques Doliprane, Dafalgan et Efferalgan. La hausse s'appliquera à partir de juillet 2027 et met fin à plusieurs années de gel des tarifs. Le montant exact de l'augmentation et ses conséquences sur le remboursement ne sont pas encore précisés. Rien ne change donc pour l'instant à la pharmacie.",
-     "perspective": "Une seule source (franceinfo) à ce stade : les détails devront être confirmés par un texte officiel.",
+     "title": "L'enseigne Lapeyre passe sous pavillon italien",
+     "summary": "Lapeyre, spécialiste des produits d'aménagement de la maison (fenêtres, cuisines, salles de bains), change de propriétaire. Le groupe allemand Mutares, qui la détenait, a annoncé jeudi sa cession à un acquéreur italien. Il assure que l'enseigne conservera sa marque et son positionnement sur le marché français. L'enseigne, présente partout en France, reste donc sous son nom habituel pour ses clients.",
+     "perspective": "Une seule source (Libération), qui ne précise pas le nom de l'acquéreur ni le sort des salariés.",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/medicament/doliprane-dafalgan-et-efferalgan-pourquoi-la-boite-de-paracetamol-va-t-elle-augmenter_8301477.html#xtor=RSS-3-%5Beconomie%5D"
+       "name": "Libération",
+       "url": "https://www.liberation.fr/economie/lenseigne-lapeyre-passe-sous-pavillon-italien-20261126_BIYDHE2BLNHGRFVL3LNN3MUINE/"
       }
      ]
     },
     {
-     "title": "Rappel de sachets d'emmental râpé vendus chez Intermarché",
-     "summary": "Des sachets d'emmental râpé vendus dans les magasins Intermarché font l'objet d'un rappel dans toute la France. Un risque de présence de morceaux de verre a été détecté, susceptible de provoquer des blessures. Si vous en avez acheté récemment, ne les consommez pas et vérifiez les lots concernés sur le site officiel Rappel Conso. Les produits rappelés peuvent en général être rapportés en magasin pour être remboursés.",
+     "title": "À Shanghaï, les marques chinoises bousculent le luxe européen",
+     "summary": "Dans les rues de Shanghaï, de jeunes consommateurs délaissent les sacs Louis Vuitton ou Gucci au profit de marques chinoises récentes. La seconde main progresse aussi, avec des magasins de revente grands comme des supermarchés. Sur fond de crise de la consommation, ces clients ne veulent plus payer les prix des grandes maisons. Pour le luxe français, très dépendant du marché chinois, c'est un nouveau défi après celui connu par l'automobile.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conso/des-sachets-d-emmental-rape-rappeles-dans-toute-la-france-en-raison-de-la-presence-de-morceaux-de-verre-20261125"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/11/27/dans-les-rues-de-shanghai-l-essor-des-marques-chinoises-menace-les-champions-europeens-du-luxe_6815807_3234.html"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/11/27/a-shanghai-le-boom-de-la-seconde-main-bouscule-le-marche-du-luxe_6815800_3234.html"
       }
      ]
     }
@@ -137,35 +129,39 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "L'étoile Mira Ceti surprend les astronomes",
-     "summary": "Surnommée « la Merveilleuse » depuis 1662, l'étoile Mira Ceti vient d'être observée par le radiotélescope ALMA en train de projeter dans l'espace une structure de matière d'une ampleur inattendue. Mira est une étoile vieillissante dont l'éclat varie fortement au fil des mois. Selon Futura, cette observation remet en cause une partie de ce que l'on pensait savoir sur la manière dont ces étoiles perdent leur matière en fin de vie.",
-     "perspective": "Présenté par une seule source grand public, qui ne cite pas l'étude scientifique d'origine.",
+     "title": "Un million de satellites SpaceX autorisés : vers une saturation de l'orbite ?",
+     "summary": "L'autorité américaine des communications, la FCC, a autorisé SpaceX à lancer jusqu'à un million de satellites d'ici 2040 pour sa constellation. C'est un ordre de grandeur bien supérieur au nombre de satellites actifs aujourd'hui. Cette décision relance les questions sur l'encombrement de l'orbite basse : risques de collisions, multiplication des débris spatiaux et gêne pour les observations astronomiques depuis le sol.",
+     "perspective": "Il s'agit d'une autorisation maximale : le nombre de satellites réellement lancés dépendra des capacités industrielles de SpaceX.",
      "sources": [
       {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sciences/actualites/etoile-1662-ils-ont-appelee-merveilleuse-364-ans-plus-tard-cette-etoile-revele-phenomene-quils-nauraient-jamais-imagine-139668/#xtor%3DRSS-8"
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/high-tech/sciences/4265969-20261126-million-satellites-envoyes-espace-spacex-peut-arriver-saturation-orbite?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "title": "Des chercheurs créent un « supersolide », à la fois solide et liquide",
-     "summary": "Des chercheurs ont obtenu un état étonnant de la matière, baptisé « supersolide ». La matière s'y organise comme un cristal, avec des éléments rangés de façon régulière, tout en s'écoulant sans aucune résistance, comme un fluide parfait. Ce type d'état n'apparaît qu'à des températures extrêmement basses, proches du zéro absolu. Il intéresse les physiciens pour mieux comprendre les propriétés quantiques de la matière.",
-     "perspective": "Les supersolides sont étudiés en laboratoire depuis plusieurs années ; franceinfo ne précise ni l'équipe ni la publication à l'origine de ce résultat.",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sciences/ni-solide-ni-liquide-voici-le-supersolide-un-nouvel-etat-de-la-matiere_8299764.html#xtor=RSS-3-%5Bsciences%5D"
-      }
-     ]
-    },
-    {
-     "title": "Premier astronaute étranger à bord de la station chinoise Tiangong",
-     "summary": "La station spatiale chinoise Tiangong accueille pour la première fois un astronaute étranger, le Pakistanais Muhammad Zeeshan Ali. Il a décollé mercredi à bord d'une fusée transportant trois astronautes. Jusqu'ici, seuls des astronautes chinois avaient séjourné dans cette station, pièce maîtresse du programme spatial de la Chine. Cette mission marque une première ouverture de Tiangong à des partenaires internationaux.",
+     "title": "Une femme de l'âge du fer retrouvée dans une tourbière d'Irlande du Nord",
+     "summary": "Les restes d'une jeune femme décapitée il y a plus de 2 000 ans ont été retrouvés dans une tourbière d'Irlande du Nord. C'est le premier « corps des tourbières » jamais découvert dans cette région. Une enquête inédite tente de reconstituer son histoire. Les tourbières, pauvres en oxygène, conservent remarquablement les corps. Le public nord-irlandais s'est aussitôt pris d'affection pour cette lointaine ancêtre surgie du passé.",
      "perspective": "",
      "sources": [
       {
        "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/espace/exploration/un-astronaute-pakistanais-rejoint-la-station-chinoise-tiangong-une-premiere_196460?xtor=RSS-9"
+       "url": "https://www.sciencesetavenir.fr/archeo-paleo/une-femme-decapitee-il-y-a-plus-de-2000-ans-decouverte-en-irlande-du-nord_196584?xtor=RSS-4"
+      }
+     ]
+    },
+    {
+     "title": "Bouger un peu suffit à stimuler la créativité",
+     "summary": "Selon une étude scientifique, une activité physique modérée, même pratiquée sur une période relativement courte, a des effets positifs sur l'inventivité. Inutile donc de courir un marathon : une marche ou quelques exercices suffisent à stimuler l'imagination. Par ailleurs, des chercheurs qui ont comparé l'alimentation et l'activité physique concluent que bouger davantage pèse nettement dans l'espérance de vie, même avec une assiette déjà équilibrée.",
+     "perspective": "Les deux articles résument des travaux sans détailler leur méthode : ce sont des tendances, pas des recettes garanties.",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sciences/article/2026/11/27/comment-bouger-pour-booster-sa-creativite_6815798_1650684.html"
+      },
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sante/actualites/longevite-mieux-manger-bouger-davantage-vivre-plus-longtemps-chercheurs-ont-compare-deux-balance-penche-nettement-cote-139655/#xtor%3DRSS-8"
       }
      ]
     }
@@ -177,39 +173,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Une IA aurait percé le chiffrement d'Internet ? Une rumeur agite les chercheurs",
-     "summary": "La revue Nature fait état d'une rumeur qui agite la communauté scientifique : des algorithmes conçus par intelligence artificielle seraient sur le point de casser la cryptographie à clé publique. Cette technologie protège les paiements en ligne, les échanges bancaires et la confidentialité des communications. À ce stade, aucune démonstration n'a été publiée. Si elle se confirmait, il faudrait accélérer le passage à de nouvelles méthodes de chiffrement.",
-     "perspective": "Il s'agit d'une rumeur rapportée par Nature, pas d'un résultat publié et vérifié : à prendre avec prudence.",
+     "title": "Des chanteurs créés par IA cartonnent en ligne",
+     "summary": "Depuis quelques mois, des vidéos de faux concerts générés par intelligence artificielle accumulent des millions de vues sur les réseaux sociaux. Visages masqués, enfants en larmes : ces mises en scène trompent souvent le public sur leur nature. Les plateformes de musique et la Sacem, qui gère les droits des auteurs, appellent à davantage de régulation pour signaler clairement ces contenus et protéger la rémunération des artistes.",
+     "perspective": "",
      "sources": [
       {
-       "name": "Nature",
-       "url": "https://www.nature.com/articles/d41586-026-03875-6"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/enquete-visages-masques-enfants-en-larmes-qui-se-cache-derriere-les-chanteurs-ia-qui-cartonnent-en-ligne_8301870.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     },
     {
-     "title": "La FIFA confirme avoir été victime d'une cyberattaque",
-     "summary": "La Fédération internationale de football a confirmé une intrusion dans ses systèmes informatiques, au cours de laquelle des données personnelles et professionnelles ont été dérobées. L'attaque est revendiquée par un nouveau groupe spécialisé dans les rançongiciels. Ce piratage s'ajoute à une série de fuites de données en Europe, comme au Danemark où 11 000 personnes viennent d'être touchées. Prudence face aux e-mails suspects se réclamant de la FIFA.",
-     "perspective": "",
+     "title": "Free lance la traduction des appels téléphoniques en temps réel",
+     "summary": "L'opérateur Free vient de lancer un service de traduction des appels en temps réel grâce à l'intelligence artificielle : chaque interlocuteur peut parler sa langue et entendre l'autre dans la sienne. Ce type d'outil réduit la barrière de la langue au quotidien, pour les voyages, les démarches à l'étranger ou les échanges familiaux. Les conditions d'accès et les langues prises en charge restent à vérifier auprès de l'opérateur.",
+     "perspective": "Une seule source (BFMTV), dans une chronique : la qualité réelle des traductions reste à juger à l'usage.",
      "sources": [
       {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/la-fifa-a-ete-piratee-des-donnees-personnelles-et-professionnelles-ont-ete-compromises.html"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/pixels/article/2026/11/26/danemark-une-nouvelle-fuite-de-donnees-touche-11-000-personnes_6815509_4408996.html"
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/economie/replay-emissions/culture-geek/video-culture-ia-ia-la-fin-de-la-barriere-de-la-langue-par-anthony-morel-27-11_VN-202611270187.html"
       }
      ]
     },
     {
-     "title": "Le GPS français Roole Map planifie les recharges des voitures électriques",
-     "summary": "L'application de navigation française Roole Map lance un planificateur d'itinéraires pour voitures électriques, conçu avec IFP Énergies nouvelles. Elle calcule au plus juste les arrêts de recharge sur un long trajet, puis enchaîne directement sur le guidage, sans changer d'application. Elle propose un itinéraire unique plutôt qu'une liste d'options. La fonction est déjà disponible sur CarPlay, l'interface des iPhone dans la voiture.",
+     "title": "La future 2CV électrique sera conçue avec le chinois Leapmotor",
+     "summary": "Citroën prépare une 2CV électrique, attendue en 2028, qui devra rester sous la barre des 15 000 euros. Pour tenir ce prix, le constructeur chinois Leapmotor, partenaire de Stellantis, devrait participer activement à son développement. Le modèle, très attendu par les amateurs de la voiture mythique, sera donc en partie conçu en Chine. Un choix qui illustre la pression des coûts sur les petites voitures électriques européennes.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/roole-map-planificateur-voiture-electrique.html"
+       "url": "https://www.01net.com/actualites/citroen-2cv-electrique-mythe-francais-technologie-chinoise.html"
       }
      ]
     }
@@ -221,24 +213,32 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Le trajet du sang dans un rein humain visualisé pour la première fois",
-     "summary": "Une équipe de physiciens français a mis au point un dispositif d'imagerie qui permet de visualiser, pour la première fois, le trajet du sang dans l'intégralité d'un organe humain : le rein. Cette prouesse technique ouvre de nouvelles pistes pour étudier son fonctionnement en détail. Les chercheurs espèrent qu'elle aidera à mieux diagnostiquer certaines insuffisances rénales, lorsque les reins ne filtrent plus correctement le sang.",
-     "perspective": "Une seule source (Libération) : il s'agit d'une avancée de recherche, pas encore d'un examen disponible à l'hôpital.",
+     "title": "Des champignons hallucinogènes testés contre la dépression et l'addiction",
+     "summary": "Interdits en France comme stupéfiants, la psilocybine (extraite de certains champignons) et le LSD font l'objet de recherches médicales encadrées dans plusieurs hôpitaux, comme au CHU de Nîmes. Les essais visent à soigner des dépressions résistantes ou des addictions. Certains patients témoignent d'une amélioration. Ces traitements, administrés sous contrôle médical strict, pourraient à terme compléter les solutions existantes, si leur efficacité et leur sécurité sont confirmées.",
+     "perspective": "Il s'agit d'essais en cours : les témoignages de patients ne remplacent pas les résultats d'études complètes, encore attendus.",
      "sources": [
       {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/sciences/technologie-innovation/pour-la-premiere-fois-les-secrets-du-rein-sincarnent-a-limage-20261126_6FDWGCVVLZAONGD5MCBC43NHUM/"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-j-ai-vraiment-l-impression-de-pouvoir-aller-mieux-des-champignons-hallucinogenes-testes-pour-guerir-depression-et-addiction_8280263.html#xtor=RSS-3-%5Bsciences%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-j-ai-vraiment-l-impression-de-pouvoir-aller-mieux-des-champignons-hallucinogenes-testes-pour-guerir-depression-et-addiction_8280263.html#xtor=RSS-3-[lestitres]"
       }
      ]
     },
     {
-     "title": "Récupération cardiaque après l'effort : un indicateur simple de longévité",
-     "summary": "Des scientifiques ont montré que plus le cœur récupère vite après un effort, plus les chances de vivre longtemps sont grandes. Cet indicateur, la récupération de la fréquence cardiaque, se mesure facilement : on relève son pouls à la fin d'une séance, puis une minute plus tard, et on calcule la différence. Une baisse importante est bon signe. Un résultat faible n'est pas un diagnostic, mais peut justifier d'en parler à son médecin.",
-     "perspective": "Il s'agit d'une association statistique : un bon score ne garantit rien à lui seul, et l'article ne détaille pas l'étude d'origine.",
+     "title": "Les centres antipoison débordés par des appels conseillés par l'IA",
+     "summary": "Depuis l'été, les centres antipoison reçoivent de plus en plus d'appels qui ne relèvent pas de la toxicologie. Souvent, les personnes indiquent qu'une intelligence artificielle leur a conseillé d'appeler, même quand ce n'était pas nécessaire. Ces appels encombrent des lignes réservées aux urgences. Cette alerte s'ajoute à celle de l'Agence du médicament sur les surdosages liés à des conseils erronés d'IA.",
+     "perspective": "",
      "sources": [
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/leditiondusoir/2026-11-26/une-bonne-recuperation-cardiaque-apres-le-sport-diminue-le-risque-de-mourir-voici-comment-faire-le-test-simplement-e0f65141-2977-4604-8e78-fead2003f0b9?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/chatgpt-m-a-dit-de-vous-appeler-les-centres-antipoison-debordes-a-cause-de-l-ia_8302050.html#xtor=RSS-3-%5Bsante%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/conseils-de-l-ia-sur-les-medicaments-l-ansm-sonne-l-alerte_8301597.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
@@ -250,47 +250,47 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Biathlon : reprise difficile pour les Bleus, victoire surprise de Campbell Wright",
-     "summary": "La Coupe du monde de biathlon a repris jeudi à Kontiolahti, en Finlande, avec l'individuel messieurs. L'Américain Campbell Wright a créé la surprise en s'imposant. Les Français, tenants des classements généraux chez les hommes comme chez les femmes, ont connu une reprise mitigée : Émilien Claude, 8e, est le seul dans le top 8, et Éric Perrot termine 11e. La saison, longue de plusieurs mois, ne fait que commencer.",
+     "title": "Ligue Europa : soirée difficile pour Lyon et Rennes",
+     "summary": "Lyon n'a obtenu qu'un match nul jeudi face aux Norvégiens de Lilleström, et Rennes s'est lourdement incliné 3-1 sur la pelouse des Néerlandais de Nimègue. Les deux clubs manquent l'occasion d'intégrer le top 8 de la Ligue Europa, synonyme de qualification directe. À Rennes, les supporters ont exprimé leur mécontentement, tandis que l'entraîneur Franck Haise a refusé de remettre en cause l'investissement de ses joueurs.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/l-americain-campbell-wright-vainqueur-surprise-de-la-premiere-course-de-la-saison-l-individuel-de-kontiolahti-les-bleus-hors-du-coup_8301633.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.franceinfo.fr/sports/foot/ligue-europa/mauvaises-operations-pour-lyon-et-rennes-qui-manquent-de-rejoindre-le-top-8-de-la-ligue-europa_8302110.html#xtor=RSS-3-%5Bsports%5D"
       },
-      {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/sport/biathlon/4265881-20261126-direct-biathlon-perrot-part-faute-entree-bleus-tempo-suivez-individuel-kontiolahti?at_medium=display&at_campaign=149"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sport/article/2026/11/26/l-equipe-de-france-de-biathlon-lance-sa-saison-post-olympique-avec-un-statut-d-ultraleader_6815513_3242.html"
-      }
-     ]
-    },
-    {
-     "title": "Rugby : All Blacks-Angleterre samedi pour la troisième place",
-     "summary": "La Nouvelle-Zélande et l'Angleterre se retrouvent samedi 28 novembre pour la « petite finale » du Championnat des nations, une semaine après un premier affrontement conclu sur le score de 37-12. Le sélectionneur néo-zélandais Dave Rennie a procédé à de nombreux changements dans son XV de départ. Jordie Barrett sera capitaine des All Blacks pour la première fois de sa carrière internationale.",
-     "perspective": "Le Figaro compte sept changements dans l'équipe néo-zélandaise, Ouest-France six : les deux médias ne font pas le même décompte.",
-     "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/rugby-championnat-des-nations-dave-rennie-procede-a-de-nombreux-changements-pour-all-blacks-angleterre-20261126"
+       "url": "https://www.lefigaro.fr/sports/football/ligue-europa/ligue-europa-soiree-desastreuse-pour-le-stade-rennais-aux-pays-bas-20261126"
       },
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/sport/rugby/all-blacks/championnat-des-nations-six-changements-pour-les-all-blacks-face-aux-anglais-jordie-barrett-capitaine-pour-la-premiere-fois-en-selection-5c38559a-e9c1-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-europa/ligue-europa-franck-haise-ne-remet-pas-en-cause-l-investissement-des-rennais-apres-la-claque-aux-pays-bas-20261126"
+      },
+      {
+       "name": "BFMTV",
+       "url": "https://rmcsport.bfmtv.com/football/europa-league/nec-nimegue-rennes-la-colere-des-supporters-bretons-qui-jettent-des-gobelets-contre-leurs-joueurs_AV-202611261059.html"
       }
      ]
     },
     {
-     "title": "Benjamin Urdapilleta jouera samedi le dernier match de sa carrière",
-     "summary": "Le demi d'ouverture argentin de Perpignan, Benjamin Urdapilleta, a annoncé avec son club, l'USAP, que la rencontre de Top 14 à La Rochelle, samedi, serait la dernière de sa carrière. Vétéran du championnat de France, il tire ainsi sa révérence après de longues années sur les pelouses françaises. Son départ intervient en cours de saison, ce qui en fait une annonce rare.",
+     "title": "Les Bleues affrontent le Venezuela ce soir à Nancy",
+     "summary": "L'équipe de France féminine de football joue ce vendredi 27 novembre un match amical face au Venezuela, au stade Marcel-Picot de Nancy. Cette rencontre de préparation permet à la sélection de tester ses joueuses et ses schémas de jeu avant les prochaines échéances officielles. Le match est diffusé en direct à la télévision : consultez les programmes pour l'horaire et la chaîne.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-le-veteran-perpignanais-benjamin-urdapilleta-prendra-sa-retraite-samedi-a-la-rochelle-20261126"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/football/equipe-de-france-feminine/france-venezuela-a-quelle-heure-et-sur-quelle-chaine-suivre-le-match-des-bleues-en-direct-17415500-e998-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "title": "Ligue 1 : Brest, sur une bonne série, reçoit le Paris FC ce soir",
+     "summary": "Fort de trois victoires de suite en Ligue 1, le Stade Brestois accueille ce vendredi soir (20 h 45) le Paris FC, actuel deuxième du championnat. L'entraîneur brestois devrait miser sur la stabilité, avec Noah Edjouma de nouveau titulaire et le retour de blessure de Kamory Doumbia. Un match qui ouvre la journée de championnat et s'annonce disputé entre deux équipes en forme.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/football/stade-brestois/stade-brestois-paris-fc-capitaliser-sur-la-confiance-de-noah-edjouma-kamory-doumbia-de-retour-les-compositions-probables-6d16b342-e99f-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -302,40 +302,24 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Le Hellfest dévoile une affiche record pour sa 20e édition",
-     "summary": "Le festival de musiques extrêmes de Clisson, en Loire-Atlantique, a dévoilé la programmation de sa 20e édition, du 17 au 20 juin 2027. Elle réunit un nombre record de 308 groupes sur dix scènes, dont quatre nouvelles. Parmi les têtes d'affiche : les Français de Gojira, Blink-182, Evanescence, Mötley Crüe ou encore Judas Priest. Une scène dédiée aux artistes féminines fait aussi son apparition.",
-     "perspective": "",
+     "title": "« Quasimodo » revisité par Netflix avec Vincent Cassel",
+     "summary": "Avec « Quasimodo, l'âme de Paris », disponible sur Netflix à partir de ce vendredi 27 novembre, le réalisateur Jean-François Richet propose une vision inédite du célèbre personnage de Victor Hugo. Vincent Cassel, méconnaissable, y incarne le bossu de Notre-Dame. Selon Ouest-France, le film est rythmé mais pas complètement convaincant. De quoi se faire sa propre idée ce week-end.",
+     "perspective": "Un seul avis critique disponible (Ouest-France) : d'autres critiques pourraient être plus enthousiastes.",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/festival/gojira-turnstile-blink-182-le-hellfest-devoile-l-affiche-de-sa-20e-edition-avec-un-record-de-308-groupes_8301822.html#xtor=RSS-3-%5Bculture%5D"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/culture/article/2026/11/26/hellfest-2027-le-festival-fetera-ses-20-ans-avec-gojira-blink-182-evanescence-et-motley-crue-en-tete-d-affiche_6815586_3246.html"
-      },
-      {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/culture/musique/evanescence-motley-crue-et-blink-182-une-programmation-xxl-pour-la-20e-edition-du-hellfest_AD-202611260899.html"
+       "name": "Ouest-France",
+       "url": "https://programmetv.ouest-france.fr/plateformes/netflix/quasimodo-reinvente-revu-et-corrige-a-la-sauce-netflix-par-richet-et-cassel-laisse-une-impression-mitigee-ced62674-e8a2-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
-     "title": "Lilia Hassaine reçoit le prix Goncourt des lycéens pour « JE »",
-     "summary": "Le 39e prix Goncourt des lycéens a été attribué jeudi, à Rennes, à Lilia Hassaine pour son roman « JE », publié chez Gallimard. Le choix a été fait par douze délégués lycéens. L'autrice s'est dite très fière, évoquant sa longue histoire avec les lycéens et le plaisir de lecture exprimé par les jeunes jurés, qu'elle considère comme « la plus belle récompense ».",
+     "title": "« Singin' in the Rain » fait salle comble au Lido à Paris",
+     "summary": "La nouvelle production de la comédie musicale « Singin' in the Rain », adaptée du film culte de Gene Kelly et Stanley Donen, se joue actuellement au théâtre du Lido, à Paris. Mise en scène par Robert Carsen, elle séduit par ses numéros musicaux et sa joie communicative. Une idée de sortie pour les fêtes de fin d'année, pour petits et grands.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/le-prix-goncourt-des-lyceens-est-attribue-a-lilia-hassaine-pour-son-roman-je_8301882.html#xtor=RSS-3-%5Bculture%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/livres/prix-litteraires/je-suis-tres-fiere-j-ai-une-longue-histoire-avec-les-lyceens-reagit-la-laureate-du-prix-goncourt-des-lyceens-lilia-hassaine_8301555.html#xtor=RSS-3-%5Bculture%5D"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/livres/lilia-hassaine-goncourt-des-lyceens-des-jeunes-filles-de-15-16-ans-viennent-vous-dire-qu-elles-se-sont-reconnues-20261126"
+       "name": "Libération",
+       "url": "https://www.liberation.fr/culture/singin-in-the-rain-le-theatre-du-lido-fait-la-pluie-et-le-bon-temps-20261127_WYALSOBHXBBWPKJ52CXF6YOMMQ/"
       }
      ]
     }
@@ -347,13 +331,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Deux ans après une chute très grave, Cyprien Sarrazin retrouve la Coupe du monde",
-     "summary": "Fin décembre 2024, le skieur français Cyprien Sarrazin avait été victime d'une très lourde chute à l'entraînement à Bormio, en Italie, qui aurait pu le laisser paralysé. On lui avait alors dit qu'il pouvait oublier le ski. Près de deux ans plus tard, le descendeur fait partie des Français sélectionnés pour le super-G de Copper Mountain, aux États-Unis, le 28 novembre. Un retour au plus haut niveau après une longue reconstruction.",
+     "title": "À 72 ans, sourde et malvoyante, elle randonne dans le désert tunisien",
+     "summary": "Marie-Odile Le Viol, une Quimpéroise de 72 ans, est atteinte de surdicécité : elle est à la fois malentendante et malvoyante. Elle vient pourtant de passer une semaine à randonner dans le désert tunisien, avec d'autres personnes touchées par ce handicap rare. Elle raconte cette aventure comme une véritable bouffée d'oxygène, la preuve que le handicap n'empêche pas de découvrir le monde.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/le-ski-le-sport-ta-vie-tu-peux-oublier-deux-ans-apres-ce-terrible-diagnostic-cyprien-sarrazin-retrouve-la-coupe-du-monde-de-ski_8301534.html#xtor=RSS-3-%5Bsports%5D"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sante/handicaps/rencontre-a-72-ans-cette-bretonne-sourdaveugle-est-partie-randonner-dans-le-desert-tunisien-malgre-son-handicap-2fc28b0c-e430-11f1-9a72-32f9104dab1b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
