@@ -1,80 +1,84 @@
 {
- "date": "2026-11-27",
- "generated_at": "2026-11-27T06:49+01:00",
+ "date": "2026-11-28",
+ "generated_at": "2026-11-28T06:49+01:00",
  "reading_minutes": 9,
  "top": [
   {
-   "title": "Black Friday : comment repérer les vraies bonnes affaires",
-   "summary": "Le Black Friday a lieu ce vendredi 27 novembre, avec des rabais annoncés jusqu'à 80 %. Les commerçants n'ont pourtant pas le droit de vendre à perte, et des règles encadrent l'affichage des promotions : le prix de référence doit correspondre à un prix réellement pratiqué auparavant. Avant d'acheter, comparez le prix sur plusieurs sites et méfiez-vous des facilités de paiement fractionné, qui peuvent faire grimper la facture finale.",
-   "perspective": "Le Figaro souligne aux États-Unis le risque d'endettement lié au paiement fractionné : une mise en garde utile aussi en France, où ces offres se multiplient.",
+   "title": "La France en récession technique, S&P place sa note sous surveillance négative",
+   "summary": "Selon les chiffres actualisés de l'Insee publiés vendredi, la croissance française a été négative sur les trois derniers trimestres : le pays est en « récession technique ». Le même jour, l'agence de notation Standard & Poor's a maintenu la note de la dette française à A+, mais l'a assortie d'une perspective « négative ». Cela ouvre la voie à une possible dégradation à moyen terme, ce qui pourrait renchérir le coût des emprunts de l'État.",
+   "perspective": "Les médias divergent sur les causes mises en avant (contexte politique pour Le Figaro, dérapage du déficit pour Le Monde) ; les faits — note A+ maintenue, perspective négative, croissance négative — sont les mêmes partout.",
    "sources": [
     {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/11/27/l-agence-s-p-menace-de-degrader-encore-la-note-de-la-france-entree-en-recession_6815934_823448.html"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/conjoncture/dette-standard-poor-s-abaisse-la-perspective-de-la-note-francaise-a-negative-20261127"
+    },
+    {
+     "name": "Libération",
+     "url": "https://www.liberation.fr/economie/dette-sp-degrade-la-perspective-francaise-de-stable-a-negative-mais-maintient-sa-note-a-a-20261127_Z5M25BQXERGLXLJDRM5MDHTN5Q/"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/conjoncture/tombee-en-recession-technique-la-france-continue-de-payer-le-prix-de-la-dissolution-et-de-son-imprevoyance-20261127"
+    },
+    {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/economie/black-friday-comment-etre-sur-de-faire-de-bonnes-affaires_8302086.html#xtor=RSS-3-%5Beconomie%5D"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/flash-eco/black-friday-comment-les-marques-amortissent-leurs-enormes-promotions-20261126"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/conjoncture/black-friday-aux-etats-unis-le-piege-du-paiement-fractionne-du-credit-facile-et-des-fausses-promotions-20261126"
+     "url": "https://www.franceinfo.fr/economie/budget/l-agende-de-notation-standard-poor-s-menace-de-degrader-prochainement-la-note-de-la-france_8302788.html#xtor=RSS-3-%5Beconomie%5D"
     }
    ]
   },
   {
-   "title": "Une « colle » à chromosomes pour améliorer la fertilité des ovocytes âgés",
-   "summary": "Une équipe allemande a mis au point un système qui imite une protéine dont la quantité diminue avec l'âge dans les ovocytes. Cette « colle » aide à maintenir les chromosomes ensemble et à limiter les anomalies responsables d'échecs de grossesse ou de fausses couches lors des grossesses tardives. Testée chez la souris, l'approche pourrait à terme améliorer les traitements de l'infertilité, alors que la fertilité des couples baisse.",
-   "perspective": "Les résultats ont été obtenus chez la souris (Nature) : une application chez l'humain demandera encore des années d'essais.",
+   "title": "Une plante modifiée produit un médicament majeur contre le cancer",
+   "summary": "Des scientifiques ont réussi à faire fabriquer par une plante proche du tabac le paclitaxel, un médicament de chimiothérapie très utilisé contre plusieurs cancers. Ce produit est aujourd'hui extrait de l'if, un arbre à croissance lente, ou produit par des procédés complexes. Cette étude de preuve de concept, publiée dans Nature, ouvre la voie à une production plus simple et potentiellement moins coûteuse de ce traitement essentiel.",
+   "perspective": "Il s'agit d'une « preuve de concept » : la production à grande échelle par des plantes reste à démontrer.",
    "sources": [
     {
      "name": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03874-7"
+     "url": "https://www.nature.com/articles/d41586-026-03801-w"
     },
     {
-     "name": "Le Figaro",
-     "url": "https://sante.lefigaro.fr/medecine/offrir-une-cure-de-jouvence-aux-ovocytes-pour-diminuer-les-risques-des-grossesses-tardives-20261126"
+     "name": "Sciences et Avenir",
+     "url": "https://www.sciencesetavenir.fr/sante/cancer-les-lignes-bougent_196538?xtor=RSS-16"
     }
    ]
   },
   {
-   "title": "L'Agence France-Presse visée par une cyberattaque",
-   "summary": "L'AFP, la plus grande agence de presse française, a été victime jeudi d'une cyberattaque qui a paralysé AFP Forum, l'une de ses principales plateformes de diffusion des dépêches et des photos aux médias clients. Le site était encore inaccessible jeudi soir. L'agence indique ne disposer d'« aucun élément sur l'identité des auteurs ». Cette attaque s'ajoute à une série de piratages visant des organisations en Europe ces dernières semaines.",
+   "title": "Rugby : le XV de France affronte l'Afrique du Sud en finale dimanche",
+   "summary": "Le XV de France dispute dimanche 29 novembre (17 h 40) la finale du Championnat des nations face à l'Afrique du Sud, à Twickenham, près de Londres. L'arrière toulousain Thomas Ramos, écarté deux mois par une blessure, fait son retour comme titulaire. La rencontre sera arbitrée par l'Anglais Karl Dickson, désigné par World Rugby. Les Springboks, champions du monde en titre, s'annoncent comme un adversaire redoutable.",
    "perspective": "",
    "sources": [
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/actualite-medias/article/2026/11/26/l-afp-dit-avoir-ete-visee-par-une-cyberattaque-qui-paralyse-l-une-de-ses-plateformes-de-mise-a-disposition-des-depeches-et-des-images_6815596_3236.html"
+     "url": "https://www.lemonde.fr/sport/article/2026/11/27/championnat-des-nations-de-rugby-le-metronome-thomas-ramos-titulaire-en-finale-contre-l-afrique-du-sud_6815871_3242.html"
     },
     {
-     "name": "Libération",
-     "url": "https://www.liberation.fr/economie/medias/lagence-france-presse-ciblee-par-une-cyberattaque-lune-de-ses-plateformes-temporairement-inaccessible-20261126_N6Z3CSEIZBDLRANBZAR7T6UELY/"
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/sport/rugby/championnat-des-nations/france-afrique-du-sud-qui-est-karl-dickson-larbitre-de-la-finale-du-championnat-des-nations-90870b6e-e7ed-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
     }
    ]
   },
   {
-   "title": "Le constructeur chinois BYD veut produire des voitures électriques en France",
-   "summary": "BYD, géant chinois de la voiture électrique, a choisi la France pour sa première usine en Europe de l'Ouest, après celle de Hongrie. Il cherche à racheter le site du constructeur britannique Ineos Automotive à Hambach, en Moselle. Les détails de l'opération ne sont pas encore connus. Dans le même temps, Stellantis réduit la production de ses usines de Rennes et de Mulhouse en cette fin d'année, tandis que celles de Renault tournent à plein régime.",
-   "perspective": "Une seule source (RFI) pour le projet de BYD à ce stade : l'opération n'est pas encore confirmée dans ses modalités.",
+   "title": "MotoGP : Marc Márquez prend sa retraite après un huitième titre",
+   "summary": "Le pilote espagnol Marc Márquez, 33 ans, a annoncé vendredi dans une vidéo qu'il mettra fin à sa carrière à l'issue du dernier Grand Prix de la saison, dimanche à Valence, en Espagne. L'annonce intervient une semaine seulement après son huitième titre de champion du monde en MotoGP. Il quitte la compétition au sommet, après une carrière marquée par de nombreux records et de lourdes blessures.",
+   "perspective": "",
    "sources": [
     {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/fr/france/20261127-automobile-byd-sp%C3%A9cialiste-chinois-de-l-%C3%A9lectrique-veut-acqu%C3%A9rir-une-usine-et-produire-en-france"
-    },
-    {
-     "name": "Libération",
-     "url": "https://www.liberation.fr/economie/social/les-usines-francaises-de-peugeot-et-citroen-calent-quand-celles-de-renault-tournent-a-plein-regime-20261126_PPNDJWXFWRFKZEDZBC22AEKBKM/"
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/11/27/marc-marquez-annonce-sa-retraite-une-semaine-apres-son-huitieme-sacre-en-motogp_6815878_3242.html"
     }
    ]
   }
  ],
  "figure": {
-  "value": "89 %",
-  "explanation": "La part des 15-24 ans qui s'intéressent chaque jour à l'actualité, selon l'Arcom, même si leurs façons de s'informer diffèrent de celles de leurs aînés.",
+  "value": "4,5 millions",
+  "explanation": "Le nombre de sapins de Noël naturels achetés par les Français l'an dernier ; un quart provient du Morvan, en Bourgogne-Franche-Comté.",
   "sources": [
    {
-    "name": "Le Monde",
-    "url": "https://www.lemonde.fr/economie/article/2026/11/27/les-jeunes-s-informent-meme-s-ils-n-en-ont-pas-toujours-conscience-comment-les-moins-de-25-ans-reinventent-leur-rapport-a-l-actualite-a-l-heure-de-tiktok-youtube-et-des-ia_6815805_3234.html"
+    "name": "franceinfo",
+    "url": "https://www.franceinfo.fr/economie/les-sapins-de-noel-arrivent_8303352.html#xtor=RSS-3-%5Beconomie%5D"
    }
   ]
  },
@@ -85,39 +89,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "La production de riz indien recule, les prix montent",
-     "summary": "L'Inde, premier exportateur mondial de riz, devrait voir sa production baisser pour la première fois depuis dix ans. Certaines variétés ont souffert du manque de pluie lié au phénomène climatique El Niño. Les prix mondiaux sont déjà orientés à la hausse. Pour les pays importateurs, notamment en Afrique et en Asie, cette baisse pourrait renchérir une denrée de base. En France, l'effet sur les rayons devrait rester limité à court terme.",
-     "perspective": "L'effet sur les prix en France n'est pas évalué par RFI : il s'agit d'une estimation prudente, le riz consommé en Europe venant aussi d'autres pays.",
+     "title": "Le ticket de métro en carton disparaît le 15 décembre",
+     "summary": "Après 126 ans d'existence, le célèbre ticket de métro parisien en carton ne sera plus utilisable à partir du 15 décembre. Utilisé depuis 1900 par des générations de Franciliens et de touristes, il est remplacé par des supports dématérialisés ou rechargeables. Si vous en avez encore dans un tiroir, pensez à les utiliser avant cette date ou renseignez-vous auprès de la RATP sur les possibilités d'échange.",
+     "perspective": "Une seule source (Le Figaro) : vérifiez les modalités d'échange des tickets restants auprès de la RATP.",
      "sources": [
       {
-       "name": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261127-le-march%C3%A9-mondial-va-t-il-bient%C3%B4t-devoir-se-priver-de-riz-indien"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/actualite-france/apres-126-ans-d-existence-le-ticket-de-metro-parisien-tire-sa-reverence-20261128"
       }
      ]
     },
     {
-     "title": "L'enseigne Lapeyre passe sous pavillon italien",
-     "summary": "Lapeyre, spécialiste des produits d'aménagement de la maison (fenêtres, cuisines, salles de bains), change de propriétaire. Le groupe allemand Mutares, qui la détenait, a annoncé jeudi sa cession à un acquéreur italien. Il assure que l'enseigne conservera sa marque et son positionnement sur le marché français. L'enseigne, présente partout en France, reste donc sous son nom habituel pour ses clients.",
-     "perspective": "Une seule source (Libération), qui ne précise pas le nom de l'acquéreur ni le sort des salariés.",
-     "sources": [
-      {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/economie/lenseigne-lapeyre-passe-sous-pavillon-italien-20261126_BIYDHE2BLNHGRFVL3LNN3MUINE/"
-      }
-     ]
-    },
-    {
-     "title": "À Shanghaï, les marques chinoises bousculent le luxe européen",
-     "summary": "Dans les rues de Shanghaï, de jeunes consommateurs délaissent les sacs Louis Vuitton ou Gucci au profit de marques chinoises récentes. La seconde main progresse aussi, avec des magasins de revente grands comme des supermarchés. Sur fond de crise de la consommation, ces clients ne veulent plus payer les prix des grandes maisons. Pour le luxe français, très dépendant du marché chinois, c'est un nouveau défi après celui connu par l'automobile.",
+     "title": "La hausse du kérosène fragilise les compagnies low cost",
+     "summary": "La flambée des prix du kérosène, le carburant des avions, met en difficulté les compagnies aériennes à bas prix. La norvégienne Norse Atlantic Airways a annulé jeudi l'ensemble de ses vols. Ces compagnies, aux marges réduites, absorbent mal la hausse de leurs coûts. Pour les voyageurs, cela peut se traduire par des billets plus chers ou des annulations : mieux vaut vérifier ses réservations pour les fêtes.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/27/dans-les-rues-de-shanghai-l-essor-des-marques-chinoises-menace-les-champions-europeens-du-luxe_6815807_3234.html"
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261128-la-flamb%C3%A9e-des-prix-du-k%C3%A9ros%C3%A8ne-met-%C3%A0-mal-les-compagnies-a%C3%A9riennes-low-cost"
+      }
+     ]
+    },
+    {
+     "title": "Malgré l'inflation, le marché du jouet vise une année record",
+     "summary": "Selon un premier bilan, 267 millions de jouets ont été vendus cette année en France, pour un prix moyen de 17,97 euros. Le secteur se dirige vers une nouvelle année record, avec un chiffre d'affaires proche de 5 milliards d'euros. Malgré l'inflation, les Français continuent de se faire plaisir pour les fêtes. À l'inverse, l'affluence du Black Friday était faible vendredi dans certains centres commerciaux parisiens.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/les-francais-veulent-se-faire-plaisir-malgre-l-inflation-le-secteur-du-jouet-en-route-vers-une-nouvelle-annee-record-20261124"
       },
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/27/a-shanghai-le-boom-de-la-seconde-main-bouscule-le-marche-du-luxe_6815800_3234.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/on-pensait-qu-il-allait-y-avoir-trop-de-monde-mais-pas-du-tout-a-paris-les-promos-du-black-friday-peinent-a-convaincre-20261127"
       }
      ]
     }
@@ -129,39 +133,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Un million de satellites SpaceX autorisés : vers une saturation de l'orbite ?",
-     "summary": "L'autorité américaine des communications, la FCC, a autorisé SpaceX à lancer jusqu'à un million de satellites d'ici 2040 pour sa constellation. C'est un ordre de grandeur bien supérieur au nombre de satellites actifs aujourd'hui. Cette décision relance les questions sur l'encombrement de l'orbite basse : risques de collisions, multiplication des débris spatiaux et gêne pour les observations astronomiques depuis le sol.",
-     "perspective": "Il s'agit d'une autorisation maximale : le nombre de satellites réellement lancés dépendra des capacités industrielles de SpaceX.",
+     "title": "Le rôle mystérieux d'une zone du cerveau dans la parole enfin décodé",
+     "summary": "L'aire de Wernicke est connue depuis le XIXe siècle pour son rôle dans la compréhension des mots entendus. Grâce à des enregistrements de l'activité cérébrale, des chercheurs montrent qu'elle contribue aussi de façon cruciale à une tâche voisine liée à la production du langage. Ces travaux, présentés par Nature, affinent la carte du langage dans le cerveau et pourraient aider à mieux comprendre certains troubles de la parole.",
+     "perspective": "Le résumé de Nature ne précise pas la tâche exacte étudiée : détails à confirmer dans l'article scientifique.",
      "sources": [
       {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/high-tech/sciences/4265969-20261126-million-satellites-envoyes-espace-spacex-peut-arriver-saturation-orbite?at_medium=display&at_campaign=149"
+       "name": "Nature",
+       "url": "https://www.nature.com/articles/d41586-026-03800-x"
       }
      ]
     },
     {
-     "title": "Une femme de l'âge du fer retrouvée dans une tourbière d'Irlande du Nord",
-     "summary": "Les restes d'une jeune femme décapitée il y a plus de 2 000 ans ont été retrouvés dans une tourbière d'Irlande du Nord. C'est le premier « corps des tourbières » jamais découvert dans cette région. Une enquête inédite tente de reconstituer son histoire. Les tourbières, pauvres en oxygène, conservent remarquablement les corps. Le public nord-irlandais s'est aussitôt pris d'affection pour cette lointaine ancêtre surgie du passé.",
+     "title": "Un trou record dans la couche d'ozone, mais pas d'inquiétude majeure",
+     "summary": "En 2026, le trou de la couche d'ozone au-dessus de l'Antarctique a atteint sa plus grande taille depuis 2015, et compte parmi les plus étendus en 48 ans de mesures. Pourtant, selon les spécialistes interrogés par Numerama, la situation n'est pas si grave : la taille du trou varie fortement d'une année à l'autre, et ce pic ponctuel ne remet pas en cause la tendance de fond à la reconstitution de la couche d'ozone.",
+     "perspective": "Une seule source (Numerama) : les explications détaillées de ce pic restent à confirmer par les organismes de mesure.",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/sciences/2386087-un-trou-de-la-couche-dozone-record-et-pourtant-la-situation-nest-pas-si-grave-comment-est-ce-possible.html"
+      }
+     ]
+    },
+    {
+     "title": "Près de neuf Français sur dix font confiance à la science",
+     "summary": "Selon la 9e édition de l'enquête « Les Français et la science », l'un des plus anciens dispositifs de suivi au monde, près de 9 Français sur 10 continuent de faire confiance à la science. Ce niveau reste élevé malgré les débats de ces dernières années. L'enquête suit depuis longtemps l'image des sciences et des technologies dans la population, ce qui permet de mesurer l'évolution de cette confiance dans le temps.",
      "perspective": "",
      "sources": [
       {
-       "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/archeo-paleo/une-femme-decapitee-il-y-a-plus-de-2000-ans-decouverte-en-irlande-du-nord_196584?xtor=RSS-4"
-      }
-     ]
-    },
-    {
-     "title": "Bouger un peu suffit à stimuler la créativité",
-     "summary": "Selon une étude scientifique, une activité physique modérée, même pratiquée sur une période relativement courte, a des effets positifs sur l'inventivité. Inutile donc de courir un marathon : une marche ou quelques exercices suffisent à stimuler l'imagination. Par ailleurs, des chercheurs qui ont comparé l'alimentation et l'activité physique concluent que bouger davantage pèse nettement dans l'espérance de vie, même avec une assiette déjà équilibrée.",
-     "perspective": "Les deux articles résument des travaux sans détailler leur méthode : ce sont des tendances, pas des recettes garanties.",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sciences/article/2026/11/27/comment-bouger-pour-booster-sa-creativite_6815798_1650684.html"
-      },
-      {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sante/actualites/longevite-mieux-manger-bouger-davantage-vivre-plus-longtemps-chercheurs-ont-compare-deux-balance-penche-nettement-cote-139655/#xtor%3DRSS-8"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sciences/pres-de-9-francais-sur-10-continuent-de-faire-confiance-a-la-science-selon-une-etude_8302779.html#xtor=RSS-3-%5Bsciences%5D"
       }
      ]
     }
@@ -173,35 +173,39 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Des chanteurs créés par IA cartonnent en ligne",
-     "summary": "Depuis quelques mois, des vidéos de faux concerts générés par intelligence artificielle accumulent des millions de vues sur les réseaux sociaux. Visages masqués, enfants en larmes : ces mises en scène trompent souvent le public sur leur nature. Les plateformes de musique et la Sacem, qui gère les droits des auteurs, appellent à davantage de régulation pour signaler clairement ces contenus et protéger la rémunération des artistes.",
-     "perspective": "",
+     "title": "OpenAI et Apple s'accusent mutuellement de vol de secrets",
+     "summary": "Les anciens partenaires Apple et OpenAI s'affrontent désormais devant la justice américaine. OpenAI accuse Apple de vol de secrets industriels et de pressions sur ses fournisseurs, en réponse à des accusations similaires d'Apple. En toile de fond : la rivalité naissante sur le marché des objets connectés, où OpenAI prépare ses propres appareils. Ce conflit pourrait peser sur l'intégration des outils d'OpenAI dans les iPhone.",
+     "perspective": "Ce sont des accusations croisées devant la justice : aucune n'a encore été tranchée par un tribunal.",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/enquete-visages-masques-enfants-en-larmes-qui-se-cache-derriere-les-chanteurs-ia-qui-cartonnent-en-ligne_8301870.html#xtor=RSS-3-%5Bculture%5D"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html"
+      },
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/high-tech/4266439-20261128-accusee-apple-vol-secrets-industriels-openai-contre-attaque-justice?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "title": "Free lance la traduction des appels téléphoniques en temps réel",
-     "summary": "L'opérateur Free vient de lancer un service de traduction des appels en temps réel grâce à l'intelligence artificielle : chaque interlocuteur peut parler sa langue et entendre l'autre dans la sienne. Ce type d'outil réduit la barrière de la langue au quotidien, pour les voyages, les démarches à l'étranger ou les échanges familiaux. Les conditions d'accès et les langues prises en charge restent à vérifier auprès de l'opérateur.",
-     "perspective": "Une seule source (BFMTV), dans une chronique : la qualité réelle des traductions reste à juger à l'usage.",
-     "sources": [
-      {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/culture-geek/video-culture-ia-ia-la-fin-de-la-barriere-de-la-langue-par-anthony-morel-27-11_VN-202611270187.html"
-      }
-     ]
-    },
-    {
-     "title": "La future 2CV électrique sera conçue avec le chinois Leapmotor",
-     "summary": "Citroën prépare une 2CV électrique, attendue en 2028, qui devra rester sous la barre des 15 000 euros. Pour tenir ce prix, le constructeur chinois Leapmotor, partenaire de Stellantis, devrait participer activement à son développement. Le modèle, très attendu par les amateurs de la voiture mythique, sera donc en partie conçu en Chine. Un choix qui illustre la pression des coûts sur les petites voitures électriques européennes.",
+     "title": "Google Wallet remplit désormais automatiquement le code CVV",
+     "summary": "Sur Android, l'application Google Wallet peut maintenant remplir automatiquement le cryptogramme de sécurité de votre carte bancaire, le code CVV à trois chiffres, lors de certains paiements en ligne. Jusqu'ici, il fallait le saisir à la main à chaque achat. Ce changement simplifie les paiements, mais suppose de bien protéger l'accès à son téléphone, par exemple avec un code ou une empreinte digitale.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/citroen-2cv-electrique-mythe-francais-technologie-chinoise.html"
+       "url": "https://www.01net.com/actualites/google-wallet-fait-un-petit-changement-qui-facilite-encore-plus-le-paiement-par-carte-bancaire.html"
+      }
+     ]
+    },
+    {
+     "title": "Objets connectés : la sécurité des cadeaux de Noël en question",
+     "summary": "Montres connectées et robots caméras figurent parmi les cadeaux populaires de fin d'année. Or ces appareils recueillent des données personnelles, parfois des images de l'intérieur du domicile, via une box ou une application. Leur niveau de sécurité est inégal. Avant d'en offrir un, vérifiez la réputation du fabricant, changez le mot de passe par défaut et installez les mises à jour dès la mise en service.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/robots-cameras-alerte-sur-la-securite-de-nos-objets-connectes_8303745.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     }
@@ -213,32 +217,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Des champignons hallucinogènes testés contre la dépression et l'addiction",
-     "summary": "Interdits en France comme stupéfiants, la psilocybine (extraite de certains champignons) et le LSD font l'objet de recherches médicales encadrées dans plusieurs hôpitaux, comme au CHU de Nîmes. Les essais visent à soigner des dépressions résistantes ou des addictions. Certains patients témoignent d'une amélioration. Ces traitements, administrés sous contrôle médical strict, pourraient à terme compléter les solutions existantes, si leur efficacité et leur sécurité sont confirmées.",
-     "perspective": "Il s'agit d'essais en cours : les témoignages de patients ne remplacent pas les résultats d'études complètes, encore attendus.",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-j-ai-vraiment-l-impression-de-pouvoir-aller-mieux-des-champignons-hallucinogenes-testes-pour-guerir-depression-et-addiction_8280263.html#xtor=RSS-3-%5Bsciences%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-j-ai-vraiment-l-impression-de-pouvoir-aller-mieux-des-champignons-hallucinogenes-testes-pour-guerir-depression-et-addiction_8280263.html#xtor=RSS-3-[lestitres]"
-      }
-     ]
-    },
-    {
-     "title": "Les centres antipoison débordés par des appels conseillés par l'IA",
-     "summary": "Depuis l'été, les centres antipoison reçoivent de plus en plus d'appels qui ne relèvent pas de la toxicologie. Souvent, les personnes indiquent qu'une intelligence artificielle leur a conseillé d'appeler, même quand ce n'était pas nécessaire. Ces appels encombrent des lignes réservées aux urgences. Cette alerte s'ajoute à celle de l'Agence du médicament sur les surdosages liés à des conseils erronés d'IA.",
+     "title": "Black Friday : des faux médicaments anti-obésité vendus en ligne",
+     "summary": "À l'occasion du Black Friday, des centaines d'annonces proposant de faux médicaments contre l'obésité sont apparues sur Internet, selon une enquête de Radio France. Les laboratoires pharmaceutiques alertent : commander ce type de produit et le prendre sans avis médical est illégal et potentiellement dangereux. Ces traitements ne s'obtiennent que sur ordonnance, en pharmacie, après une consultation médicale.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/chatgpt-m-a-dit-de-vous-appeler-les-centres-antipoison-debordes-a-cause-de-l-ia_8302050.html#xtor=RSS-3-%5Bsante%5D"
-      },
+       "url": "https://www.franceinfo.fr/sante/medicament/info-radio-france-a-l-occasion-du-black-friday-des-centaines-d-annonces-proposant-des-faux-medicaments-anti-obesite-fleurissent-sur-internet_8302473.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    },
+    {
+     "title": "Vaccin contre le papillomavirus : la couverture reste loin de l'objectif",
+     "summary": "Selon Santé publique France, la campagne de vaccination 2025-2026 au collège affiche un bilan stable. Dans la génération née en 2013, 53 % des filles et 45 % des garçons ont reçu au moins une dose du vaccin contre le papillomavirus, principale cause du cancer du col de l'utérus. L'objectif fixé est de 80 % d'ici 2030. Le vaccin est recommandé pour les filles et les garçons dès 11 ans.",
+     "perspective": "",
+     "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/conseils-de-l-ia-sur-les-medicaments-l-ansm-sonne-l-alerte_8301597.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/sante/vaccins/la-couverture-vaccinale-des-adolescents-contre-le-papillomavirus-reste-loin-de-l-objectif-apres-une-campagne-2025-2026-au-bilan-stable-selon-sante-publique-france_8303136.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
@@ -250,47 +246,39 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Ligue Europa : soirée difficile pour Lyon et Rennes",
-     "summary": "Lyon n'a obtenu qu'un match nul jeudi face aux Norvégiens de Lilleström, et Rennes s'est lourdement incliné 3-1 sur la pelouse des Néerlandais de Nimègue. Les deux clubs manquent l'occasion d'intégrer le top 8 de la Ligue Europa, synonyme de qualification directe. À Rennes, les supporters ont exprimé leur mécontentement, tandis que l'entraîneur Franck Haise a refusé de remettre en cause l'investissement de ses joueurs.",
+     "title": "Les Bleues battent le Venezuela 4-2 en match amical",
+     "summary": "L'équipe de France féminine s'est imposée 4-2 face au Venezuela vendredi soir à Nancy, en match amical. Les buts français ont été inscrits par Clara Mateo, Griedge Mbock, Delphine Cascarino et Kadidiatou Diani. Les Bleues affronteront le Maroc le 5 décembre, dans leur préparation pour la Coupe du monde 2027 au Brésil, où l'attaquante Vicki Becho s'affirme comme l'un des atouts offensifs.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/foot/ligue-europa/mauvaises-operations-pour-lyon-et-rennes-qui-manquent-de-rejoindre-le-top-8-de-la-ligue-europa_8302110.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.franceinfo.fr/sports/foot/l-equipe-de-france-feminine-renversent-le-venezuela-4-2-en-match-amical_8303850.html#xtor=RSS-3-%5Bsports%5D"
       },
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/ligue-europa/ligue-europa-soiree-desastreuse-pour-le-stade-rennais-aux-pays-bas-20261126"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/ligue-europa/ligue-europa-franck-haise-ne-remet-pas-en-cause-l-investissement-des-rennais-apres-la-claque-aux-pays-bas-20261126"
-      },
-      {
-       "name": "BFMTV",
-       "url": "https://rmcsport.bfmtv.com/football/europa-league/nec-nimegue-rennes-la-colere-des-supporters-bretons-qui-jettent-des-gobelets-contre-leurs-joueurs_AV-202611261059.html"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/11/27/vicki-becho-l-ancienne-espoir-devenue-l-une-des-principales-forces-offensives-de-l-equipe-de-france-de-football_6815888_3242.html"
       }
      ]
     },
     {
-     "title": "Les Bleues affrontent le Venezuela ce soir à Nancy",
-     "summary": "L'équipe de France féminine de football joue ce vendredi 27 novembre un match amical face au Venezuela, au stade Marcel-Picot de Nancy. Cette rencontre de préparation permet à la sélection de tester ses joueuses et ses schémas de jeu avant les prochaines échéances officielles. Le match est diffusé en direct à la télévision : consultez les programmes pour l'horaire et la chaîne.",
+     "title": "Brest bat le Paris FC et monte sur le podium de la Ligue 1",
+     "summary": "Le Stade Brestois a battu le Paris FC 1-0 vendredi soir, grâce à un but de Luck Zogbé en première période. C'est sa quatrième victoire d'affilée en championnat. Brest grimpe provisoirement sur le podium de la Ligue 1, devant Lille à la différence de buts. Un parcours remarquable pour le club breton, qui confirme sa bonne forme du moment.",
      "perspective": "",
      "sources": [
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/sport/football/equipe-de-france-feminine/france-venezuela-a-quelle-heure-et-sur-quelle-chaine-suivre-le-match-des-bleues-en-direct-17415500-e998-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/brest-bat-le-paris-fc-1-0-et-grimpe-provisoirement-sur-le-podium-de-la-ligue-1_8303847.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     },
     {
-     "title": "Ligue 1 : Brest, sur une bonne série, reçoit le Paris FC ce soir",
-     "summary": "Fort de trois victoires de suite en Ligue 1, le Stade Brestois accueille ce vendredi soir (20 h 45) le Paris FC, actuel deuxième du championnat. L'entraîneur brestois devrait miser sur la stabilité, avec Noah Edjouma de nouveau titulaire et le retour de blessure de Kamory Doumbia. Un match qui ouvre la journée de championnat et s'annonce disputé entre deux équipes en forme.",
+     "title": "SaintéLyon : 20 000 coureurs de nuit entre Saint-Étienne et Lyon",
+     "summary": "Dans la nuit de samedi à dimanche, près de 20 000 participants s'élancent pour la 72e édition de la SaintéLyon, entre Saint-Étienne et Lyon. Départ de nuit, boue, vent, parfois neige et fort dénivelé : cette course nature est l'une des plus singulières de France. Elle attire aussi bien des coureurs aguerris que des amateurs venus vivre une expérience hors du commun.",
      "perspective": "",
      "sources": [
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/sport/football/stade-brestois/stade-brestois-paris-fc-capitaliser-sur-la-confiance-de-noah-edjouma-kamory-doumbia-de-retour-les-compositions-probables-6d16b342-e99f-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/ultra-trail/depart-de-nuit-boue-vent-neige-denivele-pourquoi-la-saintelyon-est-une-course-a-pied-si-particuliere_8286683.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     }
@@ -302,24 +290,28 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "« Quasimodo » revisité par Netflix avec Vincent Cassel",
-     "summary": "Avec « Quasimodo, l'âme de Paris », disponible sur Netflix à partir de ce vendredi 27 novembre, le réalisateur Jean-François Richet propose une vision inédite du célèbre personnage de Victor Hugo. Vincent Cassel, méconnaissable, y incarne le bossu de Notre-Dame. Selon Ouest-France, le film est rythmé mais pas complètement convaincant. De quoi se faire sa propre idée ce week-end.",
-     "perspective": "Un seul avis critique disponible (Ouest-France) : d'autres critiques pourraient être plus enthousiastes.",
-     "sources": [
-      {
-       "name": "Ouest-France",
-       "url": "https://programmetv.ouest-france.fr/plateformes/netflix/quasimodo-reinvente-revu-et-corrige-a-la-sauce-netflix-par-richet-et-cassel-laisse-une-impression-mitigee-ced62674-e8a2-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "title": "« Singin' in the Rain » fait salle comble au Lido à Paris",
-     "summary": "La nouvelle production de la comédie musicale « Singin' in the Rain », adaptée du film culte de Gene Kelly et Stanley Donen, se joue actuellement au théâtre du Lido, à Paris. Mise en scène par Robert Carsen, elle séduit par ses numéros musicaux et sa joie communicative. Une idée de sortie pour les fêtes de fin d'année, pour petits et grands.",
+     "title": "Kanal, le nouveau grand centre d'art de Bruxelles, ouvre ce samedi",
+     "summary": "Le nouveau centre d'art bruxellois Kanal ouvre ses portes ce samedi 28 novembre, dans une ancienne usine automobile. Pour son inauguration, il propose une dizaine d'expositions et une traversée des collections du Centre Pompidou, son partenaire. Libération salue une programmation enthousiasmante qui bouscule les codes du musée. Une idée d'escapade culturelle, à moins de deux heures de Paris en train.",
      "perspective": "",
      "sources": [
       {
        "name": "Libération",
-       "url": "https://www.liberation.fr/culture/singin-in-the-rain-le-theatre-du-lido-fait-la-pluie-et-le-bon-temps-20261127_WYALSOBHXBBWPKJ52CXF6YOMMQ/"
+       "url": "https://www.liberation.fr/culture/kanal-a-bruxelles-dix-expos-pour-des-debuts-plein-pot-20261128_ASUHEE7MAZF73BA62RXEF37664/"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/culture/kanal-brussels-paper-tiger-et-peter-gabriel-les-conseils-de-la-redaction-culture-du-figaro-pour-ce-week-end-20261127"
+      }
+     ]
+    },
+    {
+     "title": "MC Solaar et Youssoupha réunis sur scène dans « Supersonic Social Club »",
+     "summary": "Les rappeurs MC Solaar et Youssoupha partagent la scène dans un spectacle commun, « Supersonic Social Club ». Ils y rendent hommage au rap, mais aussi à l'afrobeat, à la rumba congolaise et à la soul. Leur complicité est née lors d'un voyage en bus en Géorgie. Le spectacle célèbre leur amitié et la richesse des musiques noires à travers les générations.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2026/11/27/mc-solaar-et-youssoupha-celebrent-leur-amitie-et-la-musique-noire-dans-supersonic-social-club_6815917_3246.html"
       }
      ]
     }
@@ -331,13 +323,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "À 72 ans, sourde et malvoyante, elle randonne dans le désert tunisien",
-     "summary": "Marie-Odile Le Viol, une Quimpéroise de 72 ans, est atteinte de surdicécité : elle est à la fois malentendante et malvoyante. Elle vient pourtant de passer une semaine à randonner dans le désert tunisien, avec d'autres personnes touchées par ce handicap rare. Elle raconte cette aventure comme une véritable bouffée d'oxygène, la preuve que le handicap n'empêche pas de découvrir le monde.",
+     "title": "Lancer de menhir, cri de la mouette : la France adore les concours loufoques",
+     "summary": "Lancer de cruches, imitation du cri de la mouette, course en sabots sur la vase : partout en France, des villages organisent des concours aussi insolites que joyeux pour célébrer leur terroir. Des compétiteurs traversent même le pays pour décrocher un titre improbable. Au-delà des records, ces rendez-vous sont surtout l'occasion de se retrouver et de faire la fête ensemble.",
      "perspective": "",
      "sources": [
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/sante/handicaps/rencontre-a-72-ans-cette-bretonne-sourdaveugle-est-partie-randonner-dans-le-desert-tunisien-malgre-son-handicap-2fc28b0c-e430-11f1-9a72-32f9104dab1b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/m-perso/article/2026/11/28/on-lance-un-menhir-et-puis-on-fait-la-fete-la-france-s-enthousiasme-pour-les-concours-loufoques_6816062_4497916.html"
       }
      ]
     }

@@ -1,0 +1,339 @@
+{
+ "date": "2026-11-28",
+ "generated_at": "2026-11-28T06:49+01:00",
+ "reading_minutes": 9,
+ "top": [
+  {
+   "title": "La France en récession technique, S&P place sa note sous surveillance négative",
+   "summary": "Selon les chiffres actualisés de l'Insee publiés vendredi, la croissance française a été négative sur les trois derniers trimestres : le pays est en « récession technique ». Le même jour, l'agence de notation Standard & Poor's a maintenu la note de la dette française à A+, mais l'a assortie d'une perspective « négative ». Cela ouvre la voie à une possible dégradation à moyen terme, ce qui pourrait renchérir le coût des emprunts de l'État.",
+   "perspective": "Les médias divergent sur les causes mises en avant (contexte politique pour Le Figaro, dérapage du déficit pour Le Monde) ; les faits — note A+ maintenue, perspective négative, croissance négative — sont les mêmes partout.",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/11/27/l-agence-s-p-menace-de-degrader-encore-la-note-de-la-france-entree-en-recession_6815934_823448.html"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/conjoncture/dette-standard-poor-s-abaisse-la-perspective-de-la-note-francaise-a-negative-20261127"
+    },
+    {
+     "name": "Libération",
+     "url": "https://www.liberation.fr/economie/dette-sp-degrade-la-perspective-francaise-de-stable-a-negative-mais-maintient-sa-note-a-a-20261127_Z5M25BQXERGLXLJDRM5MDHTN5Q/"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/conjoncture/tombee-en-recession-technique-la-france-continue-de-payer-le-prix-de-la-dissolution-et-de-son-imprevoyance-20261127"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/budget/l-agende-de-notation-standard-poor-s-menace-de-degrader-prochainement-la-note-de-la-france_8302788.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+   ]
+  },
+  {
+   "title": "Une plante modifiée produit un médicament majeur contre le cancer",
+   "summary": "Des scientifiques ont réussi à faire fabriquer par une plante proche du tabac le paclitaxel, un médicament de chimiothérapie très utilisé contre plusieurs cancers. Ce produit est aujourd'hui extrait de l'if, un arbre à croissance lente, ou produit par des procédés complexes. Cette étude de preuve de concept, publiée dans Nature, ouvre la voie à une production plus simple et potentiellement moins coûteuse de ce traitement essentiel.",
+   "perspective": "Il s'agit d'une « preuve de concept » : la production à grande échelle par des plantes reste à démontrer.",
+   "sources": [
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03801-w"
+    },
+    {
+     "name": "Sciences et Avenir",
+     "url": "https://www.sciencesetavenir.fr/sante/cancer-les-lignes-bougent_196538?xtor=RSS-16"
+    }
+   ]
+  },
+  {
+   "title": "Rugby : le XV de France affronte l'Afrique du Sud en finale dimanche",
+   "summary": "Le XV de France dispute dimanche 29 novembre (17 h 40) la finale du Championnat des nations face à l'Afrique du Sud, à Twickenham, près de Londres. L'arrière toulousain Thomas Ramos, écarté deux mois par une blessure, fait son retour comme titulaire. La rencontre sera arbitrée par l'Anglais Karl Dickson, désigné par World Rugby. Les Springboks, champions du monde en titre, s'annoncent comme un adversaire redoutable.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/11/27/championnat-des-nations-de-rugby-le-metronome-thomas-ramos-titulaire-en-finale-contre-l-afrique-du-sud_6815871_3242.html"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/sport/rugby/championnat-des-nations/france-afrique-du-sud-qui-est-karl-dickson-larbitre-de-la-finale-du-championnat-des-nations-90870b6e-e7ed-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+    }
+   ]
+  },
+  {
+   "title": "MotoGP : Marc Márquez prend sa retraite après un huitième titre",
+   "summary": "Le pilote espagnol Marc Márquez, 33 ans, a annoncé vendredi dans une vidéo qu'il mettra fin à sa carrière à l'issue du dernier Grand Prix de la saison, dimanche à Valence, en Espagne. L'annonce intervient une semaine seulement après son huitième titre de champion du monde en MotoGP. Il quitte la compétition au sommet, après une carrière marquée par de nombreux records et de lourdes blessures.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/11/27/marc-marquez-annonce-sa-retraite-une-semaine-apres-son-huitieme-sacre-en-motogp_6815878_3242.html"
+    }
+   ]
+  }
+ ],
+ "figure": {
+  "value": "4,5 millions",
+  "explanation": "Le nombre de sapins de Noël naturels achetés par les Français l'an dernier ; un quart provient du Morvan, en Bourgogne-Franche-Comté.",
+  "sources": [
+   {
+    "name": "franceinfo",
+    "url": "https://www.franceinfo.fr/economie/les-sapins-de-noel-arrivent_8303352.html#xtor=RSS-3-%5Beconomie%5D"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "eco",
+   "name": "Économie & conso",
+   "color": "#0F7A4A",
+   "items": [
+    {
+     "title": "Le ticket de métro en carton disparaît le 15 décembre",
+     "summary": "Après 126 ans d'existence, le célèbre ticket de métro parisien en carton ne sera plus utilisable à partir du 15 décembre. Utilisé depuis 1900 par des générations de Franciliens et de touristes, il est remplacé par des supports dématérialisés ou rechargeables. Si vous en avez encore dans un tiroir, pensez à les utiliser avant cette date ou renseignez-vous auprès de la RATP sur les possibilités d'échange.",
+     "perspective": "Une seule source (Le Figaro) : vérifiez les modalités d'échange des tickets restants auprès de la RATP.",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/actualite-france/apres-126-ans-d-existence-le-ticket-de-metro-parisien-tire-sa-reverence-20261128"
+      }
+     ]
+    },
+    {
+     "title": "La hausse du kérosène fragilise les compagnies low cost",
+     "summary": "La flambée des prix du kérosène, le carburant des avions, met en difficulté les compagnies aériennes à bas prix. La norvégienne Norse Atlantic Airways a annulé jeudi l'ensemble de ses vols. Ces compagnies, aux marges réduites, absorbent mal la hausse de leurs coûts. Pour les voyageurs, cela peut se traduire par des billets plus chers ou des annulations : mieux vaut vérifier ses réservations pour les fêtes.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261128-la-flamb%C3%A9e-des-prix-du-k%C3%A9ros%C3%A8ne-met-%C3%A0-mal-les-compagnies-a%C3%A9riennes-low-cost"
+      }
+     ]
+    },
+    {
+     "title": "Malgré l'inflation, le marché du jouet vise une année record",
+     "summary": "Selon un premier bilan, 267 millions de jouets ont été vendus cette année en France, pour un prix moyen de 17,97 euros. Le secteur se dirige vers une nouvelle année record, avec un chiffre d'affaires proche de 5 milliards d'euros. Malgré l'inflation, les Français continuent de se faire plaisir pour les fêtes. À l'inverse, l'affluence du Black Friday était faible vendredi dans certains centres commerciaux parisiens.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/les-francais-veulent-se-faire-plaisir-malgre-l-inflation-le-secteur-du-jouet-en-route-vers-une-nouvelle-annee-record-20261124"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/on-pensait-qu-il-allait-y-avoir-trop-de-monde-mais-pas-du-tout-a-paris-les-promos-du-black-friday-peinent-a-convaincre-20261127"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences & planète",
+   "color": "#7A3FD1",
+   "items": [
+    {
+     "title": "Le rôle mystérieux d'une zone du cerveau dans la parole enfin décodé",
+     "summary": "L'aire de Wernicke est connue depuis le XIXe siècle pour son rôle dans la compréhension des mots entendus. Grâce à des enregistrements de l'activité cérébrale, des chercheurs montrent qu'elle contribue aussi de façon cruciale à une tâche voisine liée à la production du langage. Ces travaux, présentés par Nature, affinent la carte du langage dans le cerveau et pourraient aider à mieux comprendre certains troubles de la parole.",
+     "perspective": "Le résumé de Nature ne précise pas la tâche exacte étudiée : détails à confirmer dans l'article scientifique.",
+     "sources": [
+      {
+       "name": "Nature",
+       "url": "https://www.nature.com/articles/d41586-026-03800-x"
+      }
+     ]
+    },
+    {
+     "title": "Un trou record dans la couche d'ozone, mais pas d'inquiétude majeure",
+     "summary": "En 2026, le trou de la couche d'ozone au-dessus de l'Antarctique a atteint sa plus grande taille depuis 2015, et compte parmi les plus étendus en 48 ans de mesures. Pourtant, selon les spécialistes interrogés par Numerama, la situation n'est pas si grave : la taille du trou varie fortement d'une année à l'autre, et ce pic ponctuel ne remet pas en cause la tendance de fond à la reconstitution de la couche d'ozone.",
+     "perspective": "Une seule source (Numerama) : les explications détaillées de ce pic restent à confirmer par les organismes de mesure.",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/sciences/2386087-un-trou-de-la-couche-dozone-record-et-pourtant-la-situation-nest-pas-si-grave-comment-est-ce-possible.html"
+      }
+     ]
+    },
+    {
+     "title": "Près de neuf Français sur dix font confiance à la science",
+     "summary": "Selon la 9e édition de l'enquête « Les Français et la science », l'un des plus anciens dispositifs de suivi au monde, près de 9 Français sur 10 continuent de faire confiance à la science. Ce niveau reste élevé malgré les débats de ces dernières années. L'enquête suit depuis longtemps l'image des sciences et des technologies dans la population, ce qui permet de mesurer l'évolution de cette confiance dans le temps.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sciences/pres-de-9-francais-sur-10-continuent-de-faire-confiance-a-la-science-selon-une-etude_8302779.html#xtor=RSS-3-%5Bsciences%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "#1E46C8",
+   "items": [
+    {
+     "title": "OpenAI et Apple s'accusent mutuellement de vol de secrets",
+     "summary": "Les anciens partenaires Apple et OpenAI s'affrontent désormais devant la justice américaine. OpenAI accuse Apple de vol de secrets industriels et de pressions sur ses fournisseurs, en réponse à des accusations similaires d'Apple. En toile de fond : la rivalité naissante sur le marché des objets connectés, où OpenAI prépare ses propres appareils. Ce conflit pourrait peser sur l'intégration des outils d'OpenAI dans les iPhone.",
+     "perspective": "Ce sont des accusations croisées devant la justice : aucune n'a encore été tranchée par un tribunal.",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html"
+      },
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/high-tech/4266439-20261128-accusee-apple-vol-secrets-industriels-openai-contre-attaque-justice?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "title": "Google Wallet remplit désormais automatiquement le code CVV",
+     "summary": "Sur Android, l'application Google Wallet peut maintenant remplir automatiquement le cryptogramme de sécurité de votre carte bancaire, le code CVV à trois chiffres, lors de certains paiements en ligne. Jusqu'ici, il fallait le saisir à la main à chaque achat. Ce changement simplifie les paiements, mais suppose de bien protéger l'accès à son téléphone, par exemple avec un code ou une empreinte digitale.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/google-wallet-fait-un-petit-changement-qui-facilite-encore-plus-le-paiement-par-carte-bancaire.html"
+      }
+     ]
+    },
+    {
+     "title": "Objets connectés : la sécurité des cadeaux de Noël en question",
+     "summary": "Montres connectées et robots caméras figurent parmi les cadeaux populaires de fin d'année. Or ces appareils recueillent des données personnelles, parfois des images de l'intérieur du domicile, via une box ou une application. Leur niveau de sécurité est inégal. Avant d'en offrir un, vérifiez la réputation du fabricant, changez le mot de passe par défaut et installez les mises à jour dès la mise en service.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/robots-cameras-alerte-sur-la-securite-de-nos-objets-connectes_8303745.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "name": "Santé & bien-être",
+   "color": "#0E7C86",
+   "items": [
+    {
+     "title": "Black Friday : des faux médicaments anti-obésité vendus en ligne",
+     "summary": "À l'occasion du Black Friday, des centaines d'annonces proposant de faux médicaments contre l'obésité sont apparues sur Internet, selon une enquête de Radio France. Les laboratoires pharmaceutiques alertent : commander ce type de produit et le prendre sans avis médical est illégal et potentiellement dangereux. Ces traitements ne s'obtiennent que sur ordonnance, en pharmacie, après une consultation médicale.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/medicament/info-radio-france-a-l-occasion-du-black-friday-des-centaines-d-annonces-proposant-des-faux-medicaments-anti-obesite-fleurissent-sur-internet_8302473.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    },
+    {
+     "title": "Vaccin contre le papillomavirus : la couverture reste loin de l'objectif",
+     "summary": "Selon Santé publique France, la campagne de vaccination 2025-2026 au collège affiche un bilan stable. Dans la génération née en 2013, 53 % des filles et 45 % des garçons ont reçu au moins une dose du vaccin contre le papillomavirus, principale cause du cancer du col de l'utérus. L'objectif fixé est de 80 % d'ici 2030. Le vaccin est recommandé pour les filles et les garçons dès 11 ans.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/vaccins/la-couverture-vaccinale-des-adolescents-contre-le-papillomavirus-reste-loin-de-l-objectif-apres-une-campagne-2025-2026-au-bilan-stable-selon-sante-publique-france_8303136.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "#C0306A",
+   "items": [
+    {
+     "title": "Les Bleues battent le Venezuela 4-2 en match amical",
+     "summary": "L'équipe de France féminine s'est imposée 4-2 face au Venezuela vendredi soir à Nancy, en match amical. Les buts français ont été inscrits par Clara Mateo, Griedge Mbock, Delphine Cascarino et Kadidiatou Diani. Les Bleues affronteront le Maroc le 5 décembre, dans leur préparation pour la Coupe du monde 2027 au Brésil, où l'attaquante Vicki Becho s'affirme comme l'un des atouts offensifs.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/l-equipe-de-france-feminine-renversent-le-venezuela-4-2-en-match-amical_8303850.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/11/27/vicki-becho-l-ancienne-espoir-devenue-l-une-des-principales-forces-offensives-de-l-equipe-de-france-de-football_6815888_3242.html"
+      }
+     ]
+    },
+    {
+     "title": "Brest bat le Paris FC et monte sur le podium de la Ligue 1",
+     "summary": "Le Stade Brestois a battu le Paris FC 1-0 vendredi soir, grâce à un but de Luck Zogbé en première période. C'est sa quatrième victoire d'affilée en championnat. Brest grimpe provisoirement sur le podium de la Ligue 1, devant Lille à la différence de buts. Un parcours remarquable pour le club breton, qui confirme sa bonne forme du moment.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/brest-bat-le-paris-fc-1-0-et-grimpe-provisoirement-sur-le-podium-de-la-ligue-1_8303847.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    },
+    {
+     "title": "SaintéLyon : 20 000 coureurs de nuit entre Saint-Étienne et Lyon",
+     "summary": "Dans la nuit de samedi à dimanche, près de 20 000 participants s'élancent pour la 72e édition de la SaintéLyon, entre Saint-Étienne et Lyon. Départ de nuit, boue, vent, parfois neige et fort dénivelé : cette course nature est l'une des plus singulières de France. Elle attire aussi bien des coureurs aguerris que des amateurs venus vivre une expérience hors du commun.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/ultra-trail/depart-de-nuit-boue-vent-neige-denivele-pourquoi-la-saintelyon-est-une-course-a-pied-si-particuliere_8286683.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture & sorties",
+   "color": "#A07400",
+   "items": [
+    {
+     "title": "Kanal, le nouveau grand centre d'art de Bruxelles, ouvre ce samedi",
+     "summary": "Le nouveau centre d'art bruxellois Kanal ouvre ses portes ce samedi 28 novembre, dans une ancienne usine automobile. Pour son inauguration, il propose une dizaine d'expositions et une traversée des collections du Centre Pompidou, son partenaire. Libération salue une programmation enthousiasmante qui bouscule les codes du musée. Une idée d'escapade culturelle, à moins de deux heures de Paris en train.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/culture/kanal-a-bruxelles-dix-expos-pour-des-debuts-plein-pot-20261128_ASUHEE7MAZF73BA62RXEF37664/"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/culture/kanal-brussels-paper-tiger-et-peter-gabriel-les-conseils-de-la-redaction-culture-du-figaro-pour-ce-week-end-20261127"
+      }
+     ]
+    },
+    {
+     "title": "MC Solaar et Youssoupha réunis sur scène dans « Supersonic Social Club »",
+     "summary": "Les rappeurs MC Solaar et Youssoupha partagent la scène dans un spectacle commun, « Supersonic Social Club ». Ils y rendent hommage au rap, mais aussi à l'afrobeat, à la rumba congolaise et à la soul. Leur complicité est née lors d'un voyage en bus en Géorgie. Le spectacle célèbre leur amitié et la richesse des musiques noires à travers les générations.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2026/11/27/mc-solaar-et-youssoupha-celebrent-leur-amitie-et-la-musique-noire-dans-supersonic-social-club_6815917_3246.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonne",
+   "name": "Bonne nouvelle",
+   "color": "#E8590C",
+   "items": [
+    {
+     "title": "Lancer de menhir, cri de la mouette : la France adore les concours loufoques",
+     "summary": "Lancer de cruches, imitation du cri de la mouette, course en sabots sur la vase : partout en France, des villages organisent des concours aussi insolites que joyeux pour célébrer leur terroir. Des compétiteurs traversent même le pays pour décrocher un titre improbable. Au-delà des records, ces rendez-vous sont surtout l'occasion de se retrouver et de faire la fête ensemble.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/m-perso/article/2026/11/28/on-lance-un-menhir-et-puis-on-fait-la-fete-la-france-s-enthousiasme-pour-les-concours-loufoques_6816062_4497916.html"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
