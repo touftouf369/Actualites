@@ -1,84 +1,88 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T06:49+01:00",
- "reading_minutes": 9,
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T06:49+01:00",
+ "reading_minutes": 8,
  "top": [
   {
-   "title": "La France en récession technique, S&P place sa note sous surveillance négative",
-   "summary": "Selon les chiffres actualisés de l'Insee publiés vendredi, la croissance française a été négative sur les trois derniers trimestres : le pays est en « récession technique ». Le même jour, l'agence de notation Standard & Poor's a maintenu la note de la dette française à A+, mais l'a assortie d'une perspective « négative ». Cela ouvre la voie à une possible dégradation à moyen terme, ce qui pourrait renchérir le coût des emprunts de l'État.",
-   "perspective": "Les médias divergent sur les causes mises en avant (contexte politique pour Le Figaro, dérapage du déficit pour Le Monde) ; les faits — note A+ maintenue, perspective négative, croissance négative — sont les mêmes partout.",
+   "title": "La sonde Hera découvre un cratère hors norme sur l'astéroïde Dimorphos",
+   "summary": "En 2022, la NASA avait volontairement percuté le petit astéroïde Dimorphos pour tester une méthode de déviation des astéroïdes menaçants. La sonde européenne Hera, arrivée sur place, l'observe enfin de près. Elle confirme un cratère d'une taille hors norme et repère un détail inattendu autour de l'astéroïde. Ces mesures doivent permettre d'évaluer précisément l'efficacité de cette technique de défense planétaire.",
+   "perspective": "Une seule source (01net) à ce stade : les résultats détaillés seront précisés par l'Agence spatiale européenne.",
    "sources": [
     {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/politique/article/2026/11/27/l-agence-s-p-menace-de-degrader-encore-la-note-de-la-france-entree-en-recession_6815934_823448.html"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/conjoncture/dette-standard-poor-s-abaisse-la-perspective-de-la-note-francaise-a-negative-20261127"
-    },
-    {
-     "name": "Libération",
-     "url": "https://www.liberation.fr/economie/dette-sp-degrade-la-perspective-francaise-de-stable-a-negative-mais-maintient-sa-note-a-a-20261127_Z5M25BQXERGLXLJDRM5MDHTN5Q/"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/conjoncture/tombee-en-recession-technique-la-france-continue-de-payer-le-prix-de-la-dissolution-et-de-son-imprevoyance-20261127"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/economie/budget/l-agende-de-notation-standard-poor-s-menace-de-degrader-prochainement-la-note-de-la-france_8302788.html#xtor=RSS-3-%5Beconomie%5D"
+     "name": "01net",
+     "url": "https://www.01net.com/actualites/la-sonde-hera-decouvre-un-detail-inattendu-autour-de-lasteroide-percute-par-la-nasa.html"
     }
    ]
   },
   {
-   "title": "Une plante modifiée produit un médicament majeur contre le cancer",
-   "summary": "Des scientifiques ont réussi à faire fabriquer par une plante proche du tabac le paclitaxel, un médicament de chimiothérapie très utilisé contre plusieurs cancers. Ce produit est aujourd'hui extrait de l'if, un arbre à croissance lente, ou produit par des procédés complexes. Cette étude de preuve de concept, publiée dans Nature, ouvre la voie à une production plus simple et potentiellement moins coûteuse de ce traitement essentiel.",
-   "perspective": "Il s'agit d'une « preuve de concept » : la production à grande échelle par des plantes reste à démontrer.",
-   "sources": [
-    {
-     "name": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03801-w"
-    },
-    {
-     "name": "Sciences et Avenir",
-     "url": "https://www.sciencesetavenir.fr/sante/cancer-les-lignes-bougent_196538?xtor=RSS-16"
-    }
-   ]
-  },
-  {
-   "title": "Rugby : le XV de France affronte l'Afrique du Sud en finale dimanche",
-   "summary": "Le XV de France dispute dimanche 29 novembre (17 h 40) la finale du Championnat des nations face à l'Afrique du Sud, à Twickenham, près de Londres. L'arrière toulousain Thomas Ramos, écarté deux mois par une blessure, fait son retour comme titulaire. La rencontre sera arbitrée par l'Anglais Karl Dickson, désigné par World Rugby. Les Springboks, champions du monde en titre, s'annoncent comme un adversaire redoutable.",
-   "perspective": "",
+   "title": "Mort de Mike Love, cofondateur des Beach Boys",
+   "summary": "Mike Love, cofondateur et chanteur principal des Beach Boys, est mort à l'âge de 85 ans. Visage emblématique du groupe de pop-rock américain pendant des décennies, il avait coécrit et interprété des classiques comme « Surfin' USA », « California Girls » ou « I Get Around ». Avec les Beach Boys, il a incarné le son ensoleillé de la Californie des années 1960, qui a influencé des générations de musiciens.",
+   "perspective": "BFMTV situe le décès samedi 28 novembre, Ouest-France écrit « samedi 18 novembre » : la date exacte reste à confirmer.",
    "sources": [
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/article/2026/11/27/championnat-des-nations-de-rugby-le-metronome-thomas-ramos-titulaire-en-finale-contre-l-afrique-du-sud_6815871_3242.html"
+     "url": "https://www.lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/culture/musique/mike-love-cofondateur-des-celebres-beach-boys-est-mort-a-85-ans_AN-202611290100.html"
     },
     {
      "name": "Ouest-France",
-     "url": "https://www.ouest-france.fr/sport/rugby/championnat-des-nations/france-afrique-du-sud-qui-est-karl-dickson-larbitre-de-la-finale-du-championnat-des-nations-90870b6e-e7ed-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+     "url": "https://www.ouest-france.fr/culture/musiques/mike-love-le-dernier-fondateur-des-beach-boys-est-decede-a-85-ans-ce1a1a1a-ebb3-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
     }
    ]
   },
   {
-   "title": "MotoGP : Marc Márquez prend sa retraite après un huitième titre",
-   "summary": "Le pilote espagnol Marc Márquez, 33 ans, a annoncé vendredi dans une vidéo qu'il mettra fin à sa carrière à l'issue du dernier Grand Prix de la saison, dimanche à Valence, en Espagne. L'annonce intervient une semaine seulement après son huitième titre de champion du monde en MotoGP. Il quitte la compétition au sommet, après une carrière marquée par de nombreux records et de lourdes blessures.",
-   "perspective": "",
+   "title": "Binance, géant des cryptomonnaies, prépare sa sortie de l'Europe",
+   "summary": "La plateforme d'échange de cryptomonnaies Binance n'a pas obtenu l'agrément désormais indispensable pour opérer dans l'Union européenne. Elle prépare donc son départ et doit fermer ses serveurs européens à la fin de l'année. Les utilisateurs français qui détiennent des cryptoactifs sur Binance doivent anticiper : transférer leurs fonds vers une plateforme agréée ou vers un portefeuille personnel avant l'échéance.",
+   "perspective": "Une seule source (Le Monde) : vérifiez la date exacte de fermeture dans les communications officielles de Binance.",
    "sources": [
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/article/2026/11/27/marc-marquez-annonce-sa-retraite-une-semaine-apres-son-huitieme-sacre-en-motogp_6815878_3242.html"
+     "url": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html"
+    }
+   ]
+  },
+  {
+   "title": "Ligue 1 : le PSG creuse l'écart, quintuplé historique d'Abdallah Sima",
+   "summary": "Vainqueur de Lorient 2-0 samedi, le PSG compte désormais six points d'avance en tête de la Ligue 1, profitant des revers du Paris FC et de Lille, battu par Le Mans. Le même jour, l'attaquant sénégalais de Lens Abdallah Sima a marqué les cinq buts de son équipe lors de la victoire à Angers (5-2). C'est le premier quintuplé en Ligue 1 depuis 2014.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/foot/psg/le-psg-s-envole-en-tete-de-la-ligue-1-grace-a-sa-victoire-appliquee-contre-lorient_8305119.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/sports/football/ligue-1/psg-lorient-malgre-les-blessures-paris-reste-l-unique-patron-de-la-ligue-1-20261129"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/sport/football/fc-lorient/ligue-1-un-fc-lorient-trop-inoffensif-sincline-logiquement-face-au-psg-fdd531ac-eb65-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/11/28/ligue-1-abdallah-sima-inscrit-un-quintuple-a-angers-et-permet-a-lens-de-se-relancer_6816140_3242.html"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/sport/football/4266544-20261129-football-sima-gratifie-rc-lens-premier-quintuple-ligue-1-depuis-2014?at_medium=display&at_campaign=149"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-ancelotti-pointe-le-manque-de-maturite-de-lille-20261129"
     }
    ]
   }
  ],
  "figure": {
-  "value": "4,5 millions",
-  "explanation": "Le nombre de sapins de Noël naturels achetés par les Français l'an dernier ; un quart provient du Morvan, en Bourgogne-Franche-Comté.",
+  "value": "83,2 %",
+  "explanation": "La part des conducteurs qui roulent seuls dans leur voiture aux heures de pointe du matin, selon le 9e baromètre de l'autosolisme de Vinci Autoroutes.",
   "sources": [
    {
-    "name": "franceinfo",
-    "url": "https://www.franceinfo.fr/economie/les-sapins-de-noel-arrivent_8303352.html#xtor=RSS-3-%5Beconomie%5D"
+    "name": "BFMTV",
+    "url": "https://www.bfmtv.com/societe/video-covoiturage-8-automobilistes-sur-10-roulent-encore-seuls-aux-heures-de-pointe_VN-202611290105.html"
    }
   ]
  },
@@ -89,39 +93,35 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Le ticket de métro en carton disparaît le 15 décembre",
-     "summary": "Après 126 ans d'existence, le célèbre ticket de métro parisien en carton ne sera plus utilisable à partir du 15 décembre. Utilisé depuis 1900 par des générations de Franciliens et de touristes, il est remplacé par des supports dématérialisés ou rechargeables. Si vous en avez encore dans un tiroir, pensez à les utiliser avant cette date ou renseignez-vous auprès de la RATP sur les possibilités d'échange.",
-     "perspective": "Une seule source (Le Figaro) : vérifiez les modalités d'échange des tickets restants auprès de la RATP.",
+     "title": "Uber vend des billets de train à partir de lundi",
+     "summary": "À partir du lundi 30 novembre, les utilisateurs d'Uber pourront réserver leurs billets de train directement depuis l'application. Le géant américain des VTC veut diversifier ses activités et devenir incontournable pour tous les déplacements. Pour les voyageurs, c'est une option de plus à côté de SNCF Connect et des autres revendeurs : comparez les prix et les frais de service avant de réserver.",
+     "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/actualite-france/apres-126-ans-d-existence-le-ticket-de-metro-parisien-tire-sa-reverence-20261128"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/nouveau-monde/vente-de-billets-de-train-la-strategie-d-uber-pour-devenir-incontournable_8281853.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     },
     {
-     "title": "La hausse du kérosène fragilise les compagnies low cost",
-     "summary": "La flambée des prix du kérosène, le carburant des avions, met en difficulté les compagnies aériennes à bas prix. La norvégienne Norse Atlantic Airways a annulé jeudi l'ensemble de ses vols. Ces compagnies, aux marges réduites, absorbent mal la hausse de leurs coûts. Pour les voyageurs, cela peut se traduire par des billets plus chers ou des annulations : mieux vaut vérifier ses réservations pour les fêtes.",
+     "title": "À Noël, les emballages festifs font grimper les prix",
+     "summary": "À l'approche des fêtes, les supermarchés multiplient les éditions limitées aux emballages de Noël. Mais derrière ces boîtes décorées, certains produits coûtent nettement plus cher que leur version habituelle, à quantité égale. Pour éviter de payer l'emballage, le bon réflexe est de comparer le prix au kilo ou au litre affiché sur l'étiquette, plutôt que le prix du produit.",
      "perspective": "",
      "sources": [
       {
-       "name": "RFI",
-       "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261128-la-flamb%C3%A9e-des-prix-du-k%C3%A9ros%C3%A8ne-met-%C3%A0-mal-les-compagnies-a%C3%A9riennes-low-cost"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/on-se-fait-tous-un-peu-avoir-a-noel-les-emballages-festifs-font-grimper-les-prix-en-rayon_8305122.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     },
     {
-     "title": "Malgré l'inflation, le marché du jouet vise une année record",
-     "summary": "Selon un premier bilan, 267 millions de jouets ont été vendus cette année en France, pour un prix moyen de 17,97 euros. Le secteur se dirige vers une nouvelle année record, avec un chiffre d'affaires proche de 5 milliards d'euros. Malgré l'inflation, les Français continuent de se faire plaisir pour les fêtes. À l'inverse, l'affluence du Black Friday était faible vendredi dans certains centres commerciaux parisiens.",
+     "title": "Arnaques bancaires : quand les victimes sont-elles remboursées ?",
+     "summary": "Fraude au faux conseiller, faux investissements, fraude au président : les escroqueries bancaires se multiplient. Le remboursement des victimes dépend du statut de l'opération : un paiement que vous n'avez pas autorisé est en principe remboursé par la banque, alors qu'un virement que vous avez validé vous-même, même sous la tromperie, l'est beaucoup plus difficilement. La jurisprudence s'adapte peu à peu aux nouvelles méthodes des escrocs.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conso/les-francais-veulent-se-faire-plaisir-malgre-l-inflation-le-secteur-du-jouet-en-route-vers-une-nouvelle-annee-record-20261124"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conso/on-pensait-qu-il-allait-y-avoir-trop-de-monde-mais-pas-du-tout-a-paris-les-promos-du-black-friday-peinent-a-convaincre-20261127"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/argent/article/2026/11/29/arnaques-bancaires-a-quelles-conditions-les-victimes-sont-elles-remboursees_6816238_1657007.html"
       }
      ]
     }
@@ -133,35 +133,39 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Le rôle mystérieux d'une zone du cerveau dans la parole enfin décodé",
-     "summary": "L'aire de Wernicke est connue depuis le XIXe siècle pour son rôle dans la compréhension des mots entendus. Grâce à des enregistrements de l'activité cérébrale, des chercheurs montrent qu'elle contribue aussi de façon cruciale à une tâche voisine liée à la production du langage. Ces travaux, présentés par Nature, affinent la carte du langage dans le cerveau et pourraient aider à mieux comprendre certains troubles de la parole.",
-     "perspective": "Le résumé de Nature ne précise pas la tâche exacte étudiée : détails à confirmer dans l'article scientifique.",
-     "sources": [
-      {
-       "name": "Nature",
-       "url": "https://www.nature.com/articles/d41586-026-03800-x"
-      }
-     ]
-    },
-    {
-     "title": "Un trou record dans la couche d'ozone, mais pas d'inquiétude majeure",
-     "summary": "En 2026, le trou de la couche d'ozone au-dessus de l'Antarctique a atteint sa plus grande taille depuis 2015, et compte parmi les plus étendus en 48 ans de mesures. Pourtant, selon les spécialistes interrogés par Numerama, la situation n'est pas si grave : la taille du trou varie fortement d'une année à l'autre, et ce pic ponctuel ne remet pas en cause la tendance de fond à la reconstitution de la couche d'ozone.",
-     "perspective": "Une seule source (Numerama) : les explications détaillées de ce pic restent à confirmer par les organismes de mesure.",
-     "sources": [
-      {
-       "name": "Numerama",
-       "url": "https://www.numerama.com/sciences/2386087-un-trou-de-la-couche-dozone-record-et-pourtant-la-situation-nest-pas-si-grave-comment-est-ce-possible.html"
-      }
-     ]
-    },
-    {
-     "title": "Près de neuf Français sur dix font confiance à la science",
-     "summary": "Selon la 9e édition de l'enquête « Les Français et la science », l'un des plus anciens dispositifs de suivi au monde, près de 9 Français sur 10 continuent de faire confiance à la science. Ce niveau reste élevé malgré les débats de ces dernières années. L'enquête suit depuis longtemps l'image des sciences et des technologies dans la population, ce qui permet de mesurer l'évolution de cette confiance dans le temps.",
+     "title": "Les arbres ont un « sens caché » pour pousser droit",
+     "summary": "Des chercheurs de l'INRAE ont mieux compris comment les arbres parviennent à pousser toujours droit vers le haut. Ils utilisent la proprioception : la capacité de percevoir leur propre forme, la courbure de leur tronc ou de leurs branches. Grâce à ce sens, ils corrigent en permanence leur croissance. Une découverte qui éclaire le fonctionnement des végétaux et pourrait intéresser la sylviculture.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sciences/pres-de-9-francais-sur-10-continuent-de-faire-confiance-a-la-science-selon-une-etude_8302779.html#xtor=RSS-3-%5Bsciences%5D"
+       "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/pourquoi-les-arbres-poussent-en-hauteur_8281841.html#xtor=RSS-3-%5Bsciences%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sciences/et-si-les-arbres-avaient-un-sens-cache_8303682.html#xtor=RSS-3-%5Bsciences%5D"
+      }
+     ]
+    },
+    {
+     "title": "Un « super El Niño » provoque une sécheresse record dans le Pacifique Sud",
+     "summary": "Dans le Pacifique Sud, le phénomène climatique El Niño s'annonce d'une intensité exceptionnelle et pourrait battre tous les records. Les Fidji et les Tonga ont pris des mesures d'urgence les 18 et 19 novembre face aux pénuries d'eau, et le nord-ouest de la Nouvelle-Calédonie est aussi touché. El Niño, réchauffement périodique des eaux du Pacifique, perturbe la météo mondiale pendant plusieurs mois.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/planete/article/2026/11/28/dans-le-pacifique-sud-un-super-el-nino-menace-de-battre-tous-les-records-et-provoque-une-secheresse-exceptionnelle_6816106_3244.html"
+      }
+     ]
+    },
+    {
+     "title": "Seize ans après Deepwater Horizon, les grands fonds inquiètent",
+     "summary": "Le 20 avril 2010, l'explosion de la plateforme pétrolière Deepwater Horizon, dans le golfe du Mexique, avait tué onze travailleurs et libéré entre 4 et 4,9 millions de barils de pétrole. Seize ans plus tard, des scientifiques s'inquiètent de ce qu'ils observent dans les grands fonds marins, encore marqués par la pollution. Une preuve que les effets d'une marée noire peuvent durer des décennies en profondeur.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/maree-noire-16-ans-apres-maree-noire-ce-passe-grands-fonds-golfe-mexique-inquiete-scientifiques-k8p9-139665/#xtor%3DRSS-8"
       }
      ]
     }
@@ -173,39 +177,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "OpenAI et Apple s'accusent mutuellement de vol de secrets",
-     "summary": "Les anciens partenaires Apple et OpenAI s'affrontent désormais devant la justice américaine. OpenAI accuse Apple de vol de secrets industriels et de pressions sur ses fournisseurs, en réponse à des accusations similaires d'Apple. En toile de fond : la rivalité naissante sur le marché des objets connectés, où OpenAI prépare ses propres appareils. Ce conflit pourrait peser sur l'intégration des outils d'OpenAI dans les iPhone.",
-     "perspective": "Ce sont des accusations croisées devant la justice : aucune n'a encore été tranchée par un tribunal.",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html"
-      },
-      {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/high-tech/4266439-20261128-accusee-apple-vol-secrets-industriels-openai-contre-attaque-justice?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "title": "Google Wallet remplit désormais automatiquement le code CVV",
-     "summary": "Sur Android, l'application Google Wallet peut maintenant remplir automatiquement le cryptogramme de sécurité de votre carte bancaire, le code CVV à trois chiffres, lors de certains paiements en ligne. Jusqu'ici, il fallait le saisir à la main à chaque achat. Ce changement simplifie les paiements, mais suppose de bien protéger l'accès à son téléphone, par exemple avec un code ou une empreinte digitale.",
+     "title": "Fuite de 2 milliards de mots de passe : les Français visés",
+     "summary": "Le chercheur en cybersécurité Jeremiah Fowler a découvert une base de données de 2 milliards de mots de passe volés. Il alerte particulièrement les Français, qu'il juge être « une cible plus rentable » pour les pirates. Le bon réflexe : changer les mots de passe réutilisés sur plusieurs sites, utiliser un gestionnaire de mots de passe et activer la double authentification sur ses comptes importants.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/google-wallet-fait-un-petit-changement-qui-facilite-encore-plus-le-paiement-par-carte-bancaire.html"
+       "url": "https://www.01net.com/actualites/fuite-geante-de-2-milliards-de-mots-de-passe-le-chercheur-alerte-les-francais-une-cible-plus-rentable-pour-les-pirates.html"
       }
      ]
     },
     {
-     "title": "Objets connectés : la sécurité des cadeaux de Noël en question",
-     "summary": "Montres connectées et robots caméras figurent parmi les cadeaux populaires de fin d'année. Or ces appareils recueillent des données personnelles, parfois des images de l'intérieur du domicile, via une box ou une application. Leur niveau de sécurité est inégal. Avant d'en offrir un, vérifiez la réputation du fabricant, changez le mot de passe par défaut et installez les mises à jour dès la mise en service.",
+     "title": "Le Galaxy S25 Ultra menacé d'interdiction aux États-Unis",
+     "summary": "Une agence fédérale américaine estime que certains Galaxy S25 de Samsung enfreignent un brevet photo détenu par le japonais Maxell. Samsung a jusqu'à fin janvier 2027 pour trouver une solution, faute de quoi l'importation de ces téléphones aux États-Unis pourrait être interdite. En France, rien ne change pour les acheteurs : la décision ne concerne que le marché américain.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/robots-cameras-alerte-sur-la-securite-de-nos-objets-connectes_8303745.html#xtor=RSS-3-%5Beconomie%5D"
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/marques/samsung/3344793_pourquoi-le-galaxy-s25-ultra-risque-de-disparaitre-des-magasins-americains"
+      }
+     ]
+    },
+    {
+     "title": "Les lunettes connectées soulèvent des questions de vie privée",
+     "summary": "Derrière leur apparence de lunettes ordinaires, certaines lunettes connectées peuvent filmer discrètement. Des femmes témoignent avoir été filmées à leur insu, et des spécialistes alertent sur une véritable question d'atteinte à la vie privée. En France, filmer quelqu'un sans son consentement dans un cadre privé est interdit. Ces appareils posent la question de signaler clairement quand un enregistrement est en cours.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/high-tech/les-lunettes-connectees-posent-une-veritable-question-datteinte-a-la-vie-privee-pourquoi-ces-objets-inquietent-94c75b16-e8b5-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -217,24 +217,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Black Friday : des faux médicaments anti-obésité vendus en ligne",
-     "summary": "À l'occasion du Black Friday, des centaines d'annonces proposant de faux médicaments contre l'obésité sont apparues sur Internet, selon une enquête de Radio France. Les laboratoires pharmaceutiques alertent : commander ce type de produit et le prendre sans avis médical est illégal et potentiellement dangereux. Ces traitements ne s'obtiennent que sur ordonnance, en pharmacie, après une consultation médicale.",
-     "perspective": "",
+     "title": "Moisissures à la maison : une étude confirme un risque pour la santé",
+     "summary": "Présentes dans près d'un logement sur quatre en France, les moisissures sont souvent banalisées. Une vaste étude française révèle pourtant un risque pour la santé, notamment respiratoire. Leurs causes sont bien connues : dégâts des eaux, mauvaise isolation, manque d'aération. Aérer chaque jour, chauffer suffisamment et traiter rapidement les fuites permet de limiter leur apparition, surtout en hiver.",
+     "perspective": "Futura ne détaille pas les résultats chiffrés de l'étude : l'ampleur exacte du risque reste à préciser.",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/medicament/info-radio-france-a-l-occasion-du-black-friday-des-centaines-d-annonces-proposant-des-faux-medicaments-anti-obesite-fleurissent-sur-internet_8302473.html#xtor=RSS-3-%5Bsante%5D"
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sante/actualites/asthme-vous-avez-traces-moisissures-chez-vous-vaste-etude-francaise-revele-risque-votre-sante-139601/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "Vaccin contre le papillomavirus : la couverture reste loin de l'objectif",
-     "summary": "Selon Santé publique France, la campagne de vaccination 2025-2026 au collège affiche un bilan stable. Dans la génération née en 2013, 53 % des filles et 45 % des garçons ont reçu au moins une dose du vaccin contre le papillomavirus, principale cause du cancer du col de l'utérus. L'objectif fixé est de 80 % d'ici 2030. Le vaccin est recommandé pour les filles et les garçons dès 11 ans.",
+     "title": "Intolérance au lactose : et si on pouvait réapprendre à le digérer ?",
+     "summary": "Beaucoup de Français supportent mal le lait, au point de supprimer tous les produits laitiers de leur alimentation. Ce n'est peut-être pas la meilleure solution : selon Sciences et Avenir, en consommer régulièrement en petites quantités pourrait améliorer progressivement la tolérance. Les fromages affinés et les yaourts, pauvres en lactose, sont souvent mieux digérés. Un avis médical reste conseillé en cas de troubles importants.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/vaccins/la-couverture-vaccinale-des-adolescents-contre-le-papillomavirus-reste-loin-de-l-objectif-apres-une-campagne-2025-2026-au-bilan-stable-selon-sante-publique-france_8303136.html#xtor=RSS-3-%5Bsante%5D"
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/nutrition/reapprendre-a-digerer-le-lactose_196283?xtor=RSS-28"
       }
      ]
     }
@@ -246,39 +246,43 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Les Bleues battent le Venezuela 4-2 en match amical",
-     "summary": "L'équipe de France féminine s'est imposée 4-2 face au Venezuela vendredi soir à Nancy, en match amical. Les buts français ont été inscrits par Clara Mateo, Griedge Mbock, Delphine Cascarino et Kadidiatou Diani. Les Bleues affronteront le Maroc le 5 décembre, dans leur préparation pour la Coupe du monde 2027 au Brésil, où l'attaquante Vicki Becho s'affirme comme l'un des atouts offensifs.",
-     "perspective": "",
+     "title": "Rugby : France-Afrique du Sud en finale ce dimanche à Twickenham",
+     "summary": "C'est aujourd'hui, à 17 h 40 : le XV de France affronte l'Afrique du Sud, championne du monde en titre, en finale du premier Championnat des nations, à Twickenham. Quinze jours après leur victoire face aux Springboks au Stade de France, les Bleus visent le premier titre de cette compétition qui réunit douze des meilleures sélections mondiales, à moins d'un an de la Coupe du monde.",
+     "perspective": "20 Minutes et franceinfo s'interrogent sur la valeur réelle de ce nouveau titre, si proche de la Coupe du monde.",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/foot/l-equipe-de-france-feminine-renversent-le-venezuela-4-2-en-match-amical_8303850.html#xtor=RSS-3-%5Bsports%5D"
+       "name": "Libération",
+       "url": "https://www.liberation.fr/sports/rugby/finale-france-afrique-du-sud-cest-reparti-pour-un-round-de-boks-20261128_ZGRHN7T465FK5FXVCMH55VH4TM/"
       },
       {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/rugby/quelle-valeur-accorder-a-un-titre-en-championnat-des-nations-dont-la-france-dispute-la-premiere-finale-contre-l-afrique-du-sud_8301642.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/sport/rugby/4265874-20261129-france-afrique-sud-vraiment-envie-gagner-championnat-nations-avant-coupe-monde?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "title": "Vélo d'or 2026 : Pogačar et Vollering sacrés",
+     "summary": "La cérémonie du Vélo d'or 2026 s'est déroulée samedi à Monaco. Elle a couronné Tadej Pogačar et Demi Vollering, les deux vainqueurs du Tour de France cette année. Les jeunes coureurs français Paul Seixas et Mathys Géry ont également été récompensés, signe du renouveau du cyclisme tricolore. Le Vélo d'or distingue chaque année les meilleurs coureurs de la saison.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/cyclisme/vollering-et-pogacar-sacres-seixas-et-gery-recompenses-decouvrez-le-palmares-du-velo-d-or-2026_8305077.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    },
+    {
+     "title": "Handball : les Bleues accrochent l'Allemagne avant l'Euro",
+     "summary": "Deux jours après une lourde défaite face aux Allemandes, l'équipe de France féminine de handball les a tenues en échec (34-34) samedi, en match de préparation. Un résultat rassurant à une semaine du début de l'Euro. Les Bleues, habituées des podiums internationaux, abordent la compétition avec l'ambition de retrouver leur meilleur niveau.",
+     "perspective": "",
+     "sources": [
+      {
        "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sport/article/2026/11/27/vicki-becho-l-ancienne-espoir-devenue-l-une-des-principales-forces-offensives-de-l-equipe-de-france-de-football_6815888_3242.html"
-      }
-     ]
-    },
-    {
-     "title": "Brest bat le Paris FC et monte sur le podium de la Ligue 1",
-     "summary": "Le Stade Brestois a battu le Paris FC 1-0 vendredi soir, grâce à un but de Luck Zogbé en première période. C'est sa quatrième victoire d'affilée en championnat. Brest grimpe provisoirement sur le podium de la Ligue 1, devant Lille à la différence de buts. Un parcours remarquable pour le club breton, qui confirme sa bonne forme du moment.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/foot/brest-bat-le-paris-fc-1-0-et-grimpe-provisoirement-sur-le-podium-de-la-ligue-1_8303847.html#xtor=RSS-3-%5Bsports%5D"
-      }
-     ]
-    },
-    {
-     "title": "SaintéLyon : 20 000 coureurs de nuit entre Saint-Étienne et Lyon",
-     "summary": "Dans la nuit de samedi à dimanche, près de 20 000 participants s'élancent pour la 72e édition de la SaintéLyon, entre Saint-Étienne et Lyon. Départ de nuit, boue, vent, parfois neige et fort dénivelé : cette course nature est l'une des plus singulières de France. Elle attire aussi bien des coureurs aguerris que des amateurs venus vivre une expérience hors du commun.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/ultra-trail/depart-de-nuit-boue-vent-neige-denivele-pourquoi-la-saintelyon-est-une-course-a-pied-si-particuliere_8286683.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.lemonde.fr/sport/article/2026/11/28/l-equipe-de-france-feminine-de-handball-se-rassure-en-accrochant-le-match-nul-face-a-l-allemagne-a-une-semaine-du-debut-de-l-euro_6816150_3242.html"
       }
      ]
     }
@@ -290,28 +294,24 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Kanal, le nouveau grand centre d'art de Bruxelles, ouvre ce samedi",
-     "summary": "Le nouveau centre d'art bruxellois Kanal ouvre ses portes ce samedi 28 novembre, dans une ancienne usine automobile. Pour son inauguration, il propose une dizaine d'expositions et une traversée des collections du Centre Pompidou, son partenaire. Libération salue une programmation enthousiasmante qui bouscule les codes du musée. Une idée d'escapade culturelle, à moins de deux heures de Paris en train.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/culture/kanal-a-bruxelles-dix-expos-pour-des-debuts-plein-pot-20261128_ASUHEE7MAZF73BA62RXEF37664/"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/culture/kanal-brussels-paper-tiger-et-peter-gabriel-les-conseils-de-la-redaction-culture-du-figaro-pour-ce-week-end-20261127"
-      }
-     ]
-    },
-    {
-     "title": "MC Solaar et Youssoupha réunis sur scène dans « Supersonic Social Club »",
-     "summary": "Les rappeurs MC Solaar et Youssoupha partagent la scène dans un spectacle commun, « Supersonic Social Club ». Ils y rendent hommage au rap, mais aussi à l'afrobeat, à la rumba congolaise et à la soul. Leur complicité est née lors d'un voyage en bus en Géorgie. Le spectacle célèbre leur amitié et la richesse des musiques noires à travers les générations.",
+     "title": "Mort de Jean-Claude Vannier, arrangeur de « Melody Nelson »",
+     "summary": "Le compositeur et arrangeur Jean-Claude Vannier est mort. Figure parmi les plus imaginatives de la musique des années 1960 et 1970, il avait notamment travaillé aux côtés de Serge Gainsbourg sur l'album-concept « Histoire de Melody Nelson », devenu culte. Il a aussi collaboré avec Michel Polnareff et Johnny Hallyday. Ses arrangements, mêlant cordes et rock, ont marqué durablement la chanson française.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Monde",
-       "url": "https://www.lemonde.fr/culture/article/2026/11/27/mc-solaar-et-youssoupha-celebrent-leur-amitie-et-la-musique-noire-dans-supersonic-social-club_6815917_3246.html"
+       "url": "https://www.lemonde.fr/disparitions/article/2026/11/28/la-mort-de-jean-claude-vannier-un-des-plus-imaginatifs-arrangeurs-et-compositeurs-des-annees-1960-et-1970_6816148_3382.html"
+      }
+     ]
+    },
+    {
+     "title": "Les romans à succès deviennent des jeux de société",
+     "summary": "Des best-sellers signés Michel Bussi, Morgane Moncomble ou Ken Follett quittent les bibliothèques pour devenir des jeux de société. Enquête policière, romance ou fresque historique : l'idée est de « transformer les lecteurs en joueurs », en leur faisant vivre l'histoire de l'intérieur. Une idée de cadeau pour les fêtes, entre lecture et soirée en famille ou entre amis.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/gaming/4262350-20261128-transformer-lecteurs-joueurs-policier-romance-jeux-societe-mettent-page?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -323,13 +323,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Lancer de menhir, cri de la mouette : la France adore les concours loufoques",
-     "summary": "Lancer de cruches, imitation du cri de la mouette, course en sabots sur la vase : partout en France, des villages organisent des concours aussi insolites que joyeux pour célébrer leur terroir. Des compétiteurs traversent même le pays pour décrocher un titre improbable. Au-delà des records, ces rendez-vous sont surtout l'occasion de se retrouver et de faire la fête ensemble.",
+     "title": "Dans cette résidence, les seniors gardent leur animal de compagnie",
+     "summary": "Quitter sa maison pour une résidence senior est souvent difficile, surtout s'il faut se séparer de son animal. Dans une résidence présentée par Ouest-France, les seniors peuvent continuer à vivre avec leur chien ou leur chat. Une résidente témoigne avoir arrêté les somnifères grâce à la présence de son compagnon à quatre pattes. La preuve que ce lien apporte réconfort et équilibre au grand âge.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/m-perso/article/2026/11/28/on-lance-un-menhir-et-puis-on-fait-la-fete-la-france-s-enthousiasme-pour-les-concours-loufoques_6816062_4497916.html"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/societe/seniors/jai-arrete-les-somniferes-grace-a-lui-dans-cette-residence-les-seniors-peuvent-continuer-a-vivre-avec-leur-animal-de-compagnie-dff1aae8-e292-11f1-a3b1-0c6de532ce7d?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
