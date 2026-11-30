@@ -1,0 +1,343 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T06:49+01:00",
+ "reading_minutes": 9,
+ "top": [
+  {
+   "title": "Rugby : le XV de France remporte le premier Championnat des nations",
+   "summary": "Le XV de France a battu l'Afrique du Sud 40-34 dimanche à Twickenham, en finale de la première édition du Championnat des nations. En tête à la pause puis bousculés en début de seconde période, les Bleus d'Antoine Dupont ont arraché la victoire grâce à un essai marqué après la sirène, que Fabien Galthié a qualifié d'« essai de survivants ». Ils battent ainsi les champions du monde pour la deuxième fois en quinze jours.",
+   "perspective": "Libération qualifie ce titre d'« honorifique » : à un an de la Coupe du monde en Australie, sa valeur sportive réelle fait débat.",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/11/29/grace-a-un-essai-de-survivants-le-xv-de-france-terrasse-l-afrique-du-sud-en-finale-du-championnat-des-nations_6816418_3242.html"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/11/29/france-afrique-du-sud-le-resume-du-sacre-des-bleus-dans-le-championnat-des-nations_6816383_3242.html"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/live/2026/11/29/en-direct-france-afrique-du-sud-suivez-la-finale-du-championnat-des-nations-de-rugby_6816350_3242.html"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/fabien-galthie-on-a-marque-un-essai-de-survivant-20261129"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/championnat-des-nations-exceptionnel-xv-de-france-qui-domine-l-afrique-du-sud-a-la-derniere-seconde-20261129"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/fr/sports/20261129-rugby-la-france-gagne-son-combat-face-%C3%A0-l-afrique-du-sud-et-remporte-le-premier-championnat-des-nations"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/on-est-la-pour-repousser-les-limites-le-xv-de-france-savoure-et-prend-rendez-vous-apres-son-sacre-lors-du-championnat-des-nations_8306151.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "title": "Smic, gaz, prime de Noël : ce qui change au 1er décembre",
+   "summary": "Plusieurs changements entrent en vigueur ce mardi 1er décembre. Le smic est revalorisé et la prime de Noël est versée aux bénéficiaires de certains minima sociaux. À l'inverse, le prix repère du gaz, publié chaque mois par la Commission de régulation de l'énergie, augmente de 5,8 %. Ce prix sert de référence pour comparer les offres : c'est le bon moment pour vérifier son contrat de gaz.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/revalorisation-du-smic-hausse-du-prix-du-gaz-versement-de-la-prime-de-noel-ce-qui-change-a-partir-du-1er-decembre_8305683.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-energie-le-prix-repere-du-gaz-augmente-de-5-8-au-1er-decembre-2026_VN-202611300101.html"
+    }
+   ]
+  },
+  {
+   "title": "Alerte au tsunami après un séisme de magnitude 7,4 en Alaska",
+   "summary": "Un violent séisme de magnitude 7,4 a frappé l'ouest de l'Alaska dimanche soir. Une alerte au tsunami a été déclenchée pour les îles Aléoutiennes, un archipel volcanique peu peuplé situé entre l'Alaska et la Russie. Cette région, à la jonction de plaques tectoniques, connaît régulièrement de forts tremblements de terre. Aucun bilan humain n'était encore communiqué au moment de l'alerte.",
+   "perspective": "Les premières informations datent de la nuit : bilan et ampleur d'un éventuel tsunami restent à confirmer.",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/catastrophes/tsunami/alerte-au-tsunami-apres-un-seisme-de-magnitude-7-4-dans-louest-de-lalaska-45dc3290-ec7c-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/une-alerte-tsunami-declenchee-apres-une-violent-seisme-de-magnitude-7-4-pres-de-l-alaska_AD-202611300082.html"
+    }
+   ]
+  },
+  {
+   "title": "Ebola en RDC : plus de 6 000 morts, des essais de vaccins commencent",
+   "summary": "L'épidémie d'Ebola en République démocratique du Congo a fait plus de 6 000 morts. Les essais de deux vaccins expérimentaux doivent commencer ce lundi dans l'est du pays. Ils se déroulent dans un climat difficile : une partie de la population se méfie des hôpitaux, ce qui complique la prise en charge des malades. La réussite de ces essais est essentielle pour freiner la propagation du virus.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html"
+    }
+   ]
+  }
+ ],
+ "figure": {
+  "value": "40 %",
+  "explanation": "L'autonomie que peuvent perdre les batteries électriques en dessous de 5 °C : par grand froid, mieux vaut recharger plus souvent téléphone, vélo ou voiture.",
+  "sources": [
+   {
+    "name": "franceinfo",
+    "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/en-dessous-de-5-degres-on-a-40-d-autonomie-en-moins-quand-nos-batteries-prennent-froid_8305791.html#xtor=RSS-3-%5Beconomie%5D"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "eco",
+   "name": "Économie & conso",
+   "color": "#0F7A4A",
+   "items": [
+    {
+     "title": "Les prix des carburants continuent de baisser",
+     "summary": "Suivant la baisse des cours du pétrole brent, les prix de tous les carburants reculent depuis plusieurs semaines. Ils retrouvent leurs niveaux de début juillet et pourraient encore baisser. Une bonne nouvelle pour les automobilistes avant les déplacements des fêtes. Pour payer le moins cher, comparez les stations sur le site officiel prix-carburants.gouv.fr, les écarts pouvant atteindre plusieurs centimes par litre.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/economie/video-le-prix-des-carburants-poursuit-sa-chutes-pour-le-plus-grand-bonheur-des-automobilistes_VN-202611300103.html"
+      }
+     ]
+    },
+    {
+     "title": "Les ventes de pompes à chaleur bondissent de 43 %",
+     "summary": "En septembre et octobre, les ventes de pompes à chaleur ont progressé de 43 % par rapport à la même période l'an dernier, selon Uniclima, le groupement des industriels du génie climatique. Après un recul, le marché repart nettement. Ces équipements, qui chauffent en puisant les calories de l'air ou du sol, permettent de réduire la facture de chauffage par rapport à une chaudière au fioul ou au gaz.",
+     "perspective": "Chiffres publiés par le groupement des industriels du secteur, qui a intérêt à valoriser la reprise.",
+     "sources": [
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-en-septembre-et-octobre-les-ventes-de-pompes-a-chaleur-ont-progresse-de-43-par-rapport-a-l-an-dernier_VN-202611300098.html"
+      }
+     ]
+    },
+    {
+     "title": "Après Blablacar Bus, deux nouveaux autocars longue distance en janvier",
+     "summary": "Après le retrait de Blablacar Bus, deux nouvelles sociétés françaises vont lancer des lignes d'autocars longue distance en janvier. Elles desserviront respectivement une vingtaine et une quinzaine de villes en France. Une bonne nouvelle pour les voyageurs qui cherchent une alternative moins chère au train ou à la voiture. Les détails des lignes et des tarifs restent à découvrir.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/transports/apres-le-retrait-de-blablacar-bus-deux-nouveaux-operateurs-francais-vont-se-lancer-en-janvier_8305776.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences & planète",
+   "color": "#7A3FD1",
+   "items": [
+    {
+     "title": "Les chênes aideraient à prévoir le risque de maladie de Lyme",
+     "summary": "Des chercheurs de l'Institut des écosystèmes Cary, près de New York, ont trouvé un moyen de prévoir les risques de maladie de Lyme en étudiant les forêts. Les années de forte production de glands par les chênes nourrissent davantage de rongeurs, qui transportent les tiques. On peut ainsi anticiper les années à risque. Un outil utile pour mieux cibler la prévention auprès des promeneurs.",
+     "perspective": "Les résultats portent sur des forêts américaines : leur application aux forêts françaises reste à vérifier.",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/et-si-le-chene-favorisait-la-multiplication-des-tiques_8250514.html#xtor=RSS-3-%5Bsciences%5D"
+      }
+     ]
+    },
+    {
+     "title": "Certains tardigrades transforment leur ancienne peau en berceau",
+     "summary": "Les tardigrades, ces animaux microscopiques réputés presque indestructibles, n'ont pas fini de surprendre. Des chercheurs ont observé que certaines espèces pondent leurs œufs dans leur ancienne cuticule, la « peau » qu'ils abandonnent lors de la mue. Cette enveloppe sert alors de berceau protecteur. Une stratégie étonnante qui illustre l'inventivité de ces organismes capables de survivre au froid extrême comme au vide spatial.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/biodiversite-tardigrades-nont-pas-fini-nous-surprendre-certains-transforment-leur-ancienne-peau-berceau-139709/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Les dirigeables, géants du ciel, font leur retour",
+     "summary": "Désormais gonflés à l'hélium, un gaz non inflammable contrairement à l'hydrogène utilisé autrefois, les dirigeables reviennent sur le devant de la scène. Ces aéronefs plus légers que l'air consomment beaucoup moins d'énergie que les avions. Ils intéressent pour le transport de charges lourdes vers des zones difficiles d'accès et pour certaines formes de tourisme. Une solution présentée comme écologique, malgré leur lenteur.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/high-tech/les-geants-flottants-a-la-conquete-du-ciel_196510?xtor=RSS-12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "#1E46C8",
+   "items": [
+    {
+     "title": "Les IA trouvent tant de failles que Firefox y consacre un quart de ses efforts",
+     "summary": "Les modèles d'intelligence artificielle d'Anthropic et d'OpenAI détectent désormais les failles de sécurité du navigateur Firefox par centaines : l'un d'eux en avait trouvé 271 il y a sept mois. Résultat, la correction de ces vulnérabilités occupe une part record du temps des développeurs, environ un quart de leurs efforts. Pour les utilisateurs, le réflexe reste le même : installer les mises à jour dès qu'elles sont proposées.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html"
+      }
+     ]
+    },
+    {
+     "title": "« Noël », « ski » : les mots de passe festifs que les pirates connaissent par cœur",
+     "summary": "Un éditeur suédois de cybersécurité a analysé plus de 260 millions de mots de passe compromis cette année. Les références à Noël et à l'hiver, comme « noel », « ski » ou « chocolat », y sont très fréquentes. Les pirates les testent donc en priorité. Pour se protéger, mieux vaut utiliser des mots de passe longs et uniques, idéalement générés par un gestionnaire de mots de passe.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/noel-ski-chocolat-les-pirates-connaissent-ces-mots-de-passe-aussi-bien-que-le-pere-noel.html"
+      }
+     ]
+    },
+    {
+     "title": "Une fausse carte d'identité sur smartphone pour voler un colis",
+     "summary": "Dans un point relais de La Rochelle, un inconnu est reparti avec l'iPhone commandé par un autre client en présentant une fausse pièce d'identité affichée sur son smartphone, possiblement générée par IA. Cette affaire illustre une nouvelle forme de fraude. Si vous attendez un colis de valeur, privilégiez si possible la livraison à domicile contre signature ou un casier sécurisé avec code.",
+     "perspective": "Le recours à l'IA pour fabriquer la fausse pièce n'est pas formellement établi par l'article.",
+     "sources": [
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/os/ios/3345367_fausse-carte-didentite-par-ia-comment-un-iphone-a-disparu-dun-point-relais"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "name": "Santé & bien-être",
+   "color": "#0E7C86",
+   "items": [
+    {
+     "title": "Grippe : 500 000 seniors vaccinés de moins que l'an dernier",
+     "summary": "Selon les derniers chiffres, près de 9,2 millions de Français sont vaccinés contre la grippe, une campagne en légère hausse. Mais chez les plus de 65 ans, les plus exposés aux formes graves, on compte 500 000 vaccinations de moins qu'à la même période l'an dernier. Alors que l'épidémie progresse, la vaccination reste possible en pharmacie, chez le médecin ou l'infirmier, jusqu'à la fin de la campagne.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/maladie/grippe/info-franceinfo-grippe-500-000-vaccinations-en-moins-chez-les-plus-de-65-ans-par-rapport-a-l-annee-2025-a-la-meme-periode_8305998.html#xtor=RSS-3-%5Bsante%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/maladie/grippe/info-franceinfo-grippe-500-000-vaccinations-en-moins-chez-les-plus-de-65-ans-par-rapport-a-l-annee-2025-a-la-meme-periode_8305998.html#xtor=RSS-3-[lestitres]"
+      }
+     ]
+    },
+    {
+     "title": "Mal de dos : se muscler n'est peut-être pas la solution miracle",
+     "summary": "Une vaste étude utilisant l'intelligence artificielle a exploré une idée répandue : les douleurs de dos seraient favorisées par un manque de muscles. Ses résultats nuancent fortement ce lien. Le renforcement musculaire n'est donc pas forcément la réponse à tous les maux de dos. L'activité physique régulière reste recommandée, mais la prise en charge doit être adaptée à chaque cas, avec un professionnel de santé.",
+     "perspective": "Le Figaro résume une seule étude : il faudra d'autres travaux pour modifier les recommandations médicales.",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://sante.lefigaro.fr/mieux-etre/faut-il-vraiment-se-muscler-pour-soulager-son-mal-de-dos-20261123"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "#C0306A",
+   "items": [
+    {
+     "title": "Coupe Davis : l'Italie s'impose pour la quatrième année de suite",
+     "summary": "L'Italie a battu l'Espagne de Carlos Alcaraz 2-1 dimanche à Bologne et remporte la Coupe Davis pour la quatrième année consécutive, un exploit inédit depuis plus d'un demi-siècle. Lorenzo Musetti, 27e joueur mondial, a été le grand artisan de ce succès à domicile, aux côtés de Flavio Cobolli et Andrea Vavassori. L'Italie confirme sa domination sur le tennis mondial par équipes.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/11/30/coupe-davis-a-bologne-l-italie-domine-l-espagne-d-alcaraz-et-decroche-un-quatrieme-titre-consecutif_6816593_3242.html"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/tennis/coupe-davis/l-italie-domine-l-espagne-de-carlos-alcaraz-et-remporte-la-coupe-davis-pour-la-quatrieme-annee-d-affilee_8306202.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/tennis/tennis-l-italie-conserve-son-trone-malgre-alcaraz-et-s-offre-un-quatrieme-sacre-consecutif-20261129"
+      }
+     ]
+    },
+    {
+     "title": "Biathlon : Éric Perrot offre à la France sa première victoire de la saison",
+     "summary": "Tenant du gros globe de cristal, le Savoyard Éric Perrot, 25 ans, a remporté dimanche le sprint de Kontiolahti, en Finlande. C'est la première victoire française de la saison de Coupe du monde, après une reprise mitigée en début de semaine. Les Bleus, leaders du biathlon mondial ces dernières saisons, lancent ainsi pour de bon leur hiver.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/11/29/biathlon-eric-perrot-s-impose-sur-le-sprint-et-decroche-la-premiere-victoire-francaise-de-la-saison-de-coupe-du-monde_6816349_3242.html"
+      }
+     ]
+    },
+    {
+     "title": "Natation : Léon Marchand vise des records aux Mondiaux en petit bassin",
+     "summary": "Léon Marchand dispute à Pékin, du 1er au 6 décembre, ses premiers championnats du monde de natation en petit bassin (25 mètres). Le nageur français se concentre sur ses courses fétiches, en particulier le 400 m quatre nages, où son entourage l'estime capable de battre le record du monde. Une compétition à suivre de près cette semaine.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/sur-le-400-m-4-nages-il-devrait-aller-chercher-le-record-du-monde-leon-marchand-concentre-sur-ses-courses-fetiches-pour-mieux-regner-aux-mondiaux-en-petit-bassin_8301360.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture & sorties",
+   "color": "#A07400",
+   "items": [
+    {
+     "title": "Lucky Luke fête ses 80 ans",
+     "summary": "Le cow-boy qui tire plus vite que son ombre a 80 ans. Pour l'occasion, le dessinateur Achdé et le scénariste Jul, qui ont succédé à Morris et Goscinny, reviennent sur l'évolution du personnage au fil des décennies. Ils soulignent son caractère rassembleur, qui le fait lire par toutes les générations. Une bonne occasion de redécouvrir les albums ou d'en offrir un pour les fêtes.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/bd-bande-dessinee/lucky-luke-fete-ses-80-ans_8303202.html#xtor=RSS-3-%5Bculture%5D"
+      }
+     ]
+    },
+    {
+     "title": "Jacques Villeglé et ses affiches lacérées au musée Carnavalet",
+     "summary": "Le musée Carnavalet, à Paris, consacre l'exposition « Paris à l'arraché » à Jacques Villeglé, figure du nouveau réalisme français. Une cinquantaine d'œuvres y sont réunies : des affiches arrachées dans les rues de la capitale, transformées en œuvres d'art. L'exposition met en lumière l'esprit ironique de l'artiste et son lien avec l'art urbain. Une sortie à prévoir pour les amateurs d'histoire de Paris.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2026/11/30/au-musee-carnavalet-l-esprit-ironique-de-jacques-villegle-s-affiche_6816592_3246.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonne",
+   "name": "Bonne nouvelle",
+   "color": "#E8590C",
+   "items": [
+    {
+     "title": "De Chanteloup-les-Vignes à Harvard et au MIT, il veut vaincre le cancer",
+     "summary": "Rien ne semblait destiner Abdallah Lamane, originaire de Chanteloup-les-Vignes, dans les Yvelines, aux plus prestigieux laboratoires américains. À 26 ans, il poursuit pourtant un double rêve à Harvard et au MIT : faire avancer la lutte contre le cancer et inspirer les plus jeunes. Il parle de son parcours comme d'« une revanche sur la vie », la preuve que les trajectoires ne sont jamais écrites d'avance.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/batisseurs-demain-revanche-vie-26-ans-abdallah-lamane-poursuit-double-reve-harvard-mit-combattre-cancer-inspirer-plus-jeunes-138524/#xtor%3DRSS-8"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
