@@ -1,92 +1,80 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-11-30T06:49+01:00",
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T06:49+01:00",
  "reading_minutes": 9,
  "top": [
   {
-   "title": "Rugby : le XV de France remporte le premier Championnat des nations",
-   "summary": "Le XV de France a battu l'Afrique du Sud 40-34 dimanche à Twickenham, en finale de la première édition du Championnat des nations. En tête à la pause puis bousculés en début de seconde période, les Bleus d'Antoine Dupont ont arraché la victoire grâce à un essai marqué après la sirène, que Fabien Galthié a qualifié d'« essai de survivants ». Ils battent ainsi les champions du monde pour la deuxième fois en quinze jours.",
-   "perspective": "Libération qualifie ce titre d'« honorifique » : à un an de la Coupe du monde en Australie, sa valeur sportive réelle fait débat.",
+   "title": "Cryptographie : Anthropic annonce une avancée, des experts s'organisent",
+   "summary": "La société d'intelligence artificielle Anthropic a dévoilé lundi une avancée dans le domaine de la cryptographie, la technologie qui protège paiements et communications en ligne. Selon les médias qui l'ont analysée, elle ne présente pas de risque à court terme pour la sécurité des données. En parallèle, 21 cryptographes reconnus, dont Dan Boneh (Stanford), ont créé un collectif pour gérer une éventuelle crise si l'IA venait un jour à casser les systèmes de chiffrement actuels.",
+   "perspective": "BFMTV parle d'un progrès « sans percée fulgurante pour l'instant » ; Numerama évoque une possible « bombe » à terme. Les deux lectures portent sur des horizons de temps différents.",
    "sources": [
     {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/article/2026/11/29/grace-a-un-essai-de-survivants-le-xv-de-france-terrasse-l-afrique-du-sud-en-finale-du-championnat-des-nations_6816418_3242.html"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/article/2026/11/29/france-afrique-du-sud-le-resume-du-sacre-des-bleus-dans-le-championnat-des-nations_6816383_3242.html"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/live/2026/11/29/en-direct-france-afrique-du-sud-suivez-la-finale-du-championnat-des-nations-de-rugby_6816350_3242.html"
-    },
-    {
      "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/fabien-galthie-on-a-marque-un-essai-de-survivant-20261129"
+     "url": "https://www.lefigaro.fr/secteur/high-tech/intelligence-artificielle-anthropic-annonce-une-avancee-dans-le-domaine-de-la-cryptographie-20261201"
     },
     {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/championnat-des-nations-exceptionnel-xv-de-france-qui-domine-l-afrique-du-sud-a-la-derniere-seconde-20261129"
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/economie/c-est-la-prochaine-revolution-de-l-ia-dans-le-domaine-du-cyber-anthropic-avance-dans-la-cryptographie-post-quantique-mais-sans-percee-fulgurante-pour-l-instant_AD-202612010135.html"
     },
     {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/fr/sports/20261129-rugby-la-france-gagne-son-combat-face-%C3%A0-l-afrique-du-sud-et-remporte-le-premier-championnat-des-nations"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/on-est-la-pour-repousser-les-limites-le-xv-de-france-savoure-et-prend-rendez-vous-apres-son-sacre-lors-du-championnat-des-nations_8306151.html#xtor=RSS-3-%5Bsports%5D"
+     "name": "Numerama",
+     "url": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html"
     }
    ]
   },
   {
-   "title": "Smic, gaz, prime de Noël : ce qui change au 1er décembre",
-   "summary": "Plusieurs changements entrent en vigueur ce mardi 1er décembre. Le smic est revalorisé et la prime de Noël est versée aux bénéficiaires de certains minima sociaux. À l'inverse, le prix repère du gaz, publié chaque mois par la Commission de régulation de l'énergie, augmente de 5,8 %. Ce prix sert de référence pour comparer les offres : c'est le bon moment pour vérifier son contrat de gaz.",
+   "title": "Le CHU de Bordeaux victime d'une cyberattaque, des données médicales volées",
+   "summary": "Le CHU de Bordeaux a été victime d'une cyberattaque au cours de laquelle des données médicales et administratives de patients ont été consultées et copiées. L'établissement appelle à la vigilance face aux courriels, appels ou messages inhabituels qui pourraient exploiter ces informations. Si vous avez été soigné dans cet hôpital, ne communiquez aucune donnée personnelle ou bancaire à un interlocuteur qui vous contacte sans y avoir été invité.",
    "perspective": "",
    "sources": [
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/economie/revalorisation-du-smic-hausse-du-prix-du-gaz-versement-de-la-prime-de-noel-ce-qui-change-a-partir-du-1er-decembre_8305683.html#xtor=RSS-3-%5Beconomie%5D"
-    },
-    {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-energie-le-prix-repere-du-gaz-augmente-de-5-8-au-1er-decembre-2026_VN-202611300101.html"
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-medicales-et-administratives-consultees-et-exfiltrees_8306634.html#xtor=RSS-3-%5Bsante%5D"
     }
    ]
   },
   {
-   "title": "Alerte au tsunami après un séisme de magnitude 7,4 en Alaska",
-   "summary": "Un violent séisme de magnitude 7,4 a frappé l'ouest de l'Alaska dimanche soir. Une alerte au tsunami a été déclenchée pour les îles Aléoutiennes, un archipel volcanique peu peuplé situé entre l'Alaska et la Russie. Cette région, à la jonction de plaques tectoniques, connaît régulièrement de forts tremblements de terre. Aucun bilan humain n'était encore communiqué au moment de l'alerte.",
-   "perspective": "Les premières informations datent de la nuit : bilan et ampleur d'un éventuel tsunami restent à confirmer.",
+   "title": "Sida : les diagnostics chez les jeunes ont bondi de 41 % en dix ans",
+   "summary": "À l'occasion de la Journée mondiale de lutte contre le sida, ce 1er décembre, les associations françaises s'inquiètent de la persistance des contaminations au VIH et de moyens de prévention en baisse. Le nombre de diagnostics chez les jeunes a augmenté de 41 % en dix ans. Le dépistage est gratuit et sans ordonnance en laboratoire, et un traitement préventif, la PrEP, est disponible pour les personnes exposées.",
+   "perspective": "La hausse des diagnostics peut refléter à la fois davantage de contaminations et davantage de dépistages : Le Monde ne distingue pas les deux.",
    "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/ou-en-est-l-epidemie-du-sida-en-france_6816982_4355770.html"
+    }
+   ]
+  },
+  {
+   "title": "Natation : Léon Marchand se lance dans ses premiers Mondiaux en petit bassin",
+   "summary": "Les championnats du monde de natation en petit bassin (25 mètres) commencent ce mardi à Pékin. Le quadruple champion olympique Léon Marchand y participe pour la première fois et doit disputer six courses, dont quatre en individuel. Il vise en particulier le 400 m quatre nages, où son entourage l'estime capable de battre le record du monde. Les épreuves sont diffusées en direct toute la semaine.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/leon-marchand-aux-mondiaux-de-pekin_8307321.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/sport/natation/4266924-20261201-piscine-mythique-nouveaux-rivaux-mater-pourquoi-faut-suivre-leon-marchand-mondiaux-petit-bassin?at_medium=display&at_campaign=149"
+    },
     {
      "name": "Ouest-France",
-     "url": "https://www.ouest-france.fr/catastrophes/tsunami/alerte-au-tsunami-apres-un-seisme-de-magnitude-7-4-dans-louest-de-lalaska-45dc3290-ec7c-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+     "url": "https://www.ouest-france.fr/sport/natation/leon-marchand-attendu-pour-ses-premiers-championnats-du-monde-en-petit-bassin-le-programme-du-direct-sport-douest-france-du-1er-decembre-bd8efa92-ed04-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
     },
     {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/une-alerte-tsunami-declenchee-apres-une-violent-seisme-de-magnitude-7-4-pres-de-l-alaska_AD-202611300082.html"
-    }
-   ]
-  },
-  {
-   "title": "Ebola en RDC : plus de 6 000 morts, des essais de vaccins commencent",
-   "summary": "L'épidémie d'Ebola en République démocratique du Congo a fait plus de 6 000 morts. Les essais de deux vaccins expérimentaux doivent commencer ce lundi dans l'est du pays. Ils se déroulent dans un climat difficile : une partie de la population se méfie des hôpitaux, ce qui complique la prise en charge des malades. La réussite de ces essais est essentielle pour freiner la propagation du virus.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html"
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/sport/natation/leon-marchand/natation-a-quelle-heure-et-sur-quelle-chaine-tv-voir-la-premiere-epreuve-de-leon-marchand-aux-championnats-du-monde-petit-bassin-8b02f098-ecc7-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
     }
    ]
   }
  ],
  "figure": {
-  "value": "40 %",
-  "explanation": "L'autonomie que peuvent perdre les batteries électriques en dessous de 5 °C : par grand froid, mieux vaut recharger plus souvent téléphone, vélo ou voiture.",
+  "value": "144",
+  "explanation": "Le nombre de fois qu'un automobiliste est passé au péage de l'A9, dans l'Hérault, sans payer, en dissimulant sa plaque d'immatriculation.",
   "sources": [
    {
     "name": "franceinfo",
-    "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/en-dessous-de-5-degres-on-a-40-d-autonomie-en-moins-quand-nos-batteries-prennent-froid_8305791.html#xtor=RSS-3-%5Beconomie%5D"
+    "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/fausses-plaques-d-immatriculation-lever-la-barriere-qui-sont-les-resquilleurs-de-l-autoroute_8307570.html#xtor=RSS-3-%5Beconomie%5D"
    }
   ]
  },
@@ -97,35 +85,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Les prix des carburants continuent de baisser",
-     "summary": "Suivant la baisse des cours du pétrole brent, les prix de tous les carburants reculent depuis plusieurs semaines. Ils retrouvent leurs niveaux de début juillet et pourraient encore baisser. Une bonne nouvelle pour les automobilistes avant les déplacements des fêtes. Pour payer le moins cher, comparez les stations sur le site officiel prix-carburants.gouv.fr, les écarts pouvant atteindre plusieurs centimes par litre.",
-     "perspective": "",
+     "title": "Immobilier : huit biens sur dix vendus sous le prix affiché",
+     "summary": "Selon le baromètre du site d'annonces SeLoger, près de huit biens immobiliers sur dix sont vendus en France à un prix inférieur à celui affiché au départ. La négociation est donc devenue la règle sur le marché. Pour les acheteurs, c'est le moment de proposer une offre en dessous du prix annoncé ; pour les vendeurs, mieux vaut fixer d'emblée un prix réaliste pour éviter que le bien ne reste longtemps en vente.",
+     "perspective": "Chiffres issus d'un site d'annonces, et non des notaires : ils portent sur les biens passés par cette plateforme.",
      "sources": [
       {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/economie/video-le-prix-des-carburants-poursuit-sa-chutes-pour-le-plus-grand-bonheur-des-automobilistes_VN-202611300103.html"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/sur-le-marche-de-l-immobilier-pres-de-huit-biens-sur-dix-sont-vendus-en-france-a-un-prix-plus-bas-que-celui-affiche-au-depart_8308011.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     },
     {
-     "title": "Les ventes de pompes à chaleur bondissent de 43 %",
-     "summary": "En septembre et octobre, les ventes de pompes à chaleur ont progressé de 43 % par rapport à la même période l'an dernier, selon Uniclima, le groupement des industriels du génie climatique. Après un recul, le marché repart nettement. Ces équipements, qui chauffent en puisant les calories de l'air ou du sol, permettent de réduire la facture de chauffage par rapport à une chaudière au fioul ou au gaz.",
-     "perspective": "Chiffres publiés par le groupement des industriels du secteur, qui a intérêt à valoriser la reprise.",
-     "sources": [
-      {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-en-septembre-et-octobre-les-ventes-de-pompes-a-chaleur-ont-progresse-de-43-par-rapport-a-l-an-dernier_VN-202611300098.html"
-      }
-     ]
-    },
-    {
-     "title": "Après Blablacar Bus, deux nouveaux autocars longue distance en janvier",
-     "summary": "Après le retrait de Blablacar Bus, deux nouvelles sociétés françaises vont lancer des lignes d'autocars longue distance en janvier. Elles desserviront respectivement une vingtaine et une quinzaine de villes en France. Une bonne nouvelle pour les voyageurs qui cherchent une alternative moins chère au train ou à la voiture. Les détails des lignes et des tarifs restent à découvrir.",
+     "title": "Lessive, savon : les éco-recharges sont-elles vraiment moins chères ?",
+     "summary": "Pour la lessive ou le savon, les éco-recharges permettent d'utiliser moins de plastique. Mais sont-elles vraiment un bon plan pour le portefeuille ? Un comparatif de France Télévisions montre que, à quantité égale, ce n'est pas toujours le cas. Le réflexe à adopter : comparer le prix au litre ou au kilo affiché sur l'étiquette, entre la recharge et le flacon classique.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/transports/apres-le-retrait-de-blablacar-bus-deux-nouveaux-operateurs-francais-vont-se-lancer-en-janvier_8305776.html#xtor=RSS-3-%5Beconomie%5D"
+       "url": "https://www.franceinfo.fr/economie/lessive-savon-les-eco-recharges-sont-elles-vraiment-un-bon-plan_8307576.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    },
+    {
+     "title": "Les start-up tech européennes lèvent sept fois moins que les américaines",
+     "summary": "L'investissement dans les start-up technologiques européennes a progressé de 62 % entre 2025 et 2026. Pourtant, elles ont levé sept fois moins d'argent que leurs homologues américaines cette année, un écart record. Une situation qui pèse sur la capacité de l'Europe à faire émerger des géants, notamment dans l'intelligence artificielle. Un rapport remis à la Commission européenne prône d'ailleurs d'accélérer l'usage de l'IA dans l'industrie et l'agriculture.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/secteur/high-tech/les-start-up-europeennes-de-la-tech-ont-leve-7-fois-moins-d-argent-que-leurs-homologues-americaines-en-2026-un-ecart-record-20261130"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/11/30/un-rapport-remis-a-la-commission-prone-une-acceleration-de-l-usage-de-l-ia-dans-l-industrie-ou-l-agriculture_6816678_3234.html"
       }
      ]
     }
@@ -137,35 +129,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Les chênes aideraient à prévoir le risque de maladie de Lyme",
-     "summary": "Des chercheurs de l'Institut des écosystèmes Cary, près de New York, ont trouvé un moyen de prévoir les risques de maladie de Lyme en étudiant les forêts. Les années de forte production de glands par les chênes nourrissent davantage de rongeurs, qui transportent les tiques. On peut ainsi anticiper les années à risque. Un outil utile pour mieux cibler la prévention auprès des promeneurs.",
-     "perspective": "Les résultats portent sur des forêts américaines : leur application aux forêts françaises reste à vérifier.",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/et-si-le-chene-favorisait-la-multiplication-des-tiques_8250514.html#xtor=RSS-3-%5Bsciences%5D"
-      }
-     ]
-    },
-    {
-     "title": "Certains tardigrades transforment leur ancienne peau en berceau",
-     "summary": "Les tardigrades, ces animaux microscopiques réputés presque indestructibles, n'ont pas fini de surprendre. Des chercheurs ont observé que certaines espèces pondent leurs œufs dans leur ancienne cuticule, la « peau » qu'ils abandonnent lors de la mue. Cette enveloppe sert alors de berceau protecteur. Une stratégie étonnante qui illustre l'inventivité de ces organismes capables de survivre au froid extrême comme au vide spatial.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/planete/actualites/biodiversite-tardigrades-nont-pas-fini-nous-surprendre-certains-transforment-leur-ancienne-peau-berceau-139709/#xtor%3DRSS-8"
-      }
-     ]
-    },
-    {
-     "title": "Les dirigeables, géants du ciel, font leur retour",
-     "summary": "Désormais gonflés à l'hélium, un gaz non inflammable contrairement à l'hydrogène utilisé autrefois, les dirigeables reviennent sur le devant de la scène. Ces aéronefs plus légers que l'air consomment beaucoup moins d'énergie que les avions. Ils intéressent pour le transport de charges lourdes vers des zones difficiles d'accès et pour certaines formes de tourisme. Une solution présentée comme écologique, malgré leur lenteur.",
+     "title": "Un sursaut gamma record défie les astrophysiciens",
+     "summary": "Un sursaut gamma, l'une des explosions les plus puissantes de l'Univers, détecté en juillet 2022, a pulvérisé tous les records de durée connus. Ces flashs de rayonnement ne durent habituellement que quelques secondes à quelques minutes. L'origine et la longévité exceptionnelles de celui-ci défient les modèles actuels. Les astrophysiciens cherchent encore quel type d'objet céleste a pu produire un tel phénomène.",
      "perspective": "",
      "sources": [
       {
        "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/high-tech/les-geants-flottants-a-la-conquete-du-ciel_196510?xtor=RSS-12"
+       "url": "https://www.sciencesetavenir.fr/espace/astrophysique/un-sursaut-gamma-bat-tous-les-records-de-longevite_196240?xtor=RSS-9"
+      }
+     ]
+    },
+    {
+     "title": "La chasse à une neuvième planète du Système solaire est relancée",
+     "summary": "De récentes simulations informatiques de l'évolution du Système solaire relancent l'hypothèse d'une neuvième planète, qui se cacherait bien au-delà de Neptune. Sa présence expliquerait certaines orbites étranges d'objets lointains. Aucune observation directe ne l'a encore confirmée. Les astronomes vont pouvoir orienter leurs recherches vers les zones du ciel indiquées par ces modèles.",
+     "perspective": "Il s'agit de simulations : l'existence de cette planète reste une hypothèse non confirmée par l'observation.",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/espace/systeme-solaire/reprise-de-la-chasse-a-la-neuvieme-planete-au-dela-de-neptune_196368?xtor=RSS-9"
+      }
+     ]
+    },
+    {
+     "title": "Un signal d'une heure évoque un trou noir primordial",
+     "summary": "En surveillant des millions d'étoiles, des astronomes ont détecté en 2019 un mystérieux phénomène de microlentille gravitationnelle d'une heure : un objet invisible a brièvement amplifié la lumière d'une étoile. Selon une nouvelle analyse, il pourrait s'agir d'un trou noir primordial, formé juste après le Big Bang. Ce type d'objet, jamais observé, pourrait expliquer une partie de la mystérieuse matière noire.",
+     "perspective": "Une seule détection, interprétée avec prudence : d'autres explications restent possibles.",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/trou-noir-astronomes-surveillaient-millions-etoiles-lorsquun-signal-heure-leur-fait-envisager-existence-trou-noir-primordial-139745/#xtor%3DRSS-8"
       }
      ]
     }
@@ -177,35 +169,43 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Les IA trouvent tant de failles que Firefox y consacre un quart de ses efforts",
-     "summary": "Les modèles d'intelligence artificielle d'Anthropic et d'OpenAI détectent désormais les failles de sécurité du navigateur Firefox par centaines : l'un d'eux en avait trouvé 271 il y a sept mois. Résultat, la correction de ces vulnérabilités occupe une part record du temps des développeurs, environ un quart de leurs efforts. Pour les utilisateurs, le réflexe reste le même : installer les mises à jour dès qu'elles sont proposées.",
-     "perspective": "",
+     "title": "Anthropic retarde de six semaines son prochain modèle d'IA",
+     "summary": "Anthropic, l'entreprise qui développe l'IA Claude, repousse d'au moins six semaines, jusqu'en janvier 2027, l'entraînement de son prochain grand modèle, a annoncé son PDG Dario Amodei. Dans un essai publié lundi, il défend cinq principes pour imposer un rythme commun aux géants de l'IA et garantir le respect des règles de sécurité. Une démarche rare dans un secteur marqué par une course effrénée.",
+     "perspective": "Il s'agit de l'annonce de l'entreprise elle-même : ses concurrents n'ont pas pris d'engagement similaire.",
      "sources": [
       {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html"
+      },
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/culture-tech/3347403_anthropic-appuie-sur-le-frein-le-successeur-de-claude-fable-5-2-prend-au-moins-six-semaines-de-retard"
+      },
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html"
       }
      ]
     },
     {
-     "title": "« Noël », « ski » : les mots de passe festifs que les pirates connaissent par cœur",
-     "summary": "Un éditeur suédois de cybersécurité a analysé plus de 260 millions de mots de passe compromis cette année. Les références à Noël et à l'hiver, comme « noel », « ski » ou « chocolat », y sont très fréquentes. Les pirates les testent donc en priorité. Pour se protéger, mieux vaut utiliser des mots de passe longs et uniques, idéalement générés par un gestionnaire de mots de passe.",
+     "title": "Quatre nouveaux panneaux de signalisation arrivent sur les routes",
+     "summary": "Un arrêté publié au Journal officiel le 24 novembre crée quatre nouveaux panneaux de signalisation routière, qui vont être installés progressivement sur les routes françaises. Ils accompagnent de nouvelles consignes du Code de la route. Mieux vaut apprendre leur signification dès maintenant pour ne pas être surpris au volant : 01net en détaille la liste et le sens de chacun.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/noel-ski-chocolat-les-pirates-connaissent-ces-mots-de-passe-aussi-bien-que-le-pere-noel.html"
+       "url": "https://www.01net.com/actualites/4-nouveaux-panneaux-signalisation-arrivent-sur-nos-routes-voici-ce-quils-signifient.html"
       }
      ]
     },
     {
-     "title": "Une fausse carte d'identité sur smartphone pour voler un colis",
-     "summary": "Dans un point relais de La Rochelle, un inconnu est reparti avec l'iPhone commandé par un autre client en présentant une fausse pièce d'identité affichée sur son smartphone, possiblement générée par IA. Cette affaire illustre une nouvelle forme de fraude. Si vous attendez un colis de valeur, privilégiez si possible la livraison à domicile contre signature ou un casier sécurisé avec code.",
-     "perspective": "Le recours à l'IA pour fabriquer la fausse pièce n'est pas formellement établi par l'article.",
+     "title": "IA sur smartphone : des écarts de vitesse du simple au quadruple",
+     "summary": "Un test de Frandroid a comparé les performances d'une même intelligence artificielle fonctionnant directement sur le téléphone, sans passer par Internet, sur l'iPhone 18 Pro, le Pixel 11 Pro et le Galaxy S26 Ultra. Le temps de réponse varie presque du simple au quadruple selon l'appareil. L'IA locale protège mieux la vie privée, mais sa rapidité dépend fortement de la puissance du processeur.",
+     "perspective": "",
      "sources": [
       {
        "name": "Frandroid",
-       "url": "https://www.frandroid.com/os/ios/3345367_fausse-carte-didentite-par-ia-comment-un-iphone-a-disparu-dun-point-relais"
+       "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3347417_iphone-18-pro-pixel-11-pro-galaxy-s26-ultra-avec-la-meme-ia-locale-le-temps-de-reponse-va-presque-du-simple-au-quadruple"
       }
      ]
     }
@@ -217,28 +217,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Grippe : 500 000 seniors vaccinés de moins que l'an dernier",
-     "summary": "Selon les derniers chiffres, près de 9,2 millions de Français sont vaccinés contre la grippe, une campagne en légère hausse. Mais chez les plus de 65 ans, les plus exposés aux formes graves, on compte 500 000 vaccinations de moins qu'à la même période l'an dernier. Alors que l'épidémie progresse, la vaccination reste possible en pharmacie, chez le médecin ou l'infirmier, jusqu'à la fin de la campagne.",
-     "perspective": "",
+     "title": "Dépistage en pharmacie : des mélanomes pris pour des grains de beauté",
+     "summary": "Trois signalements sont parvenus aux autorités sanitaires ces douze derniers mois : des patients dépistés en pharmacie ont été rassurés à tort, alors que leur grain de beauté était un mélanome, un cancer de la peau. Ces cas révèlent des failles dans ce dépistage rapide. En cas de doute sur une tache qui change de forme, de couleur ou de taille, consultez un médecin ou un dermatologue.",
+     "perspective": "Trois cas signalés ne permettent pas de mesurer la fiabilité globale de ces dépistages, mais justifient la prudence.",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/maladie/grippe/info-franceinfo-grippe-500-000-vaccinations-en-moins-chez-les-plus-de-65-ans-par-rapport-a-l-annee-2025-a-la-meme-periode_8305998.html#xtor=RSS-3-%5Bsante%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/maladie/grippe/info-franceinfo-grippe-500-000-vaccinations-en-moins-chez-les-plus-de-65-ans-par-rapport-a-l-annee-2025-a-la-meme-periode_8305998.html#xtor=RSS-3-[lestitres]"
+       "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-des-melanomes-pris-pour-des-grains-de-beaute-benins-les-failles-du-depistage-cutane-en-pharmacie_8303397.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     },
     {
-     "title": "Mal de dos : se muscler n'est peut-être pas la solution miracle",
-     "summary": "Une vaste étude utilisant l'intelligence artificielle a exploré une idée répandue : les douleurs de dos seraient favorisées par un manque de muscles. Ses résultats nuancent fortement ce lien. Le renforcement musculaire n'est donc pas forcément la réponse à tous les maux de dos. L'activité physique régulière reste recommandée, mais la prise en charge doit être adaptée à chaque cas, avec un professionnel de santé.",
-     "perspective": "Le Figaro résume une seule étude : il faudra d'autres travaux pour modifier les recommandations médicales.",
+     "title": "Pourquoi un simple rhume peut déclencher une crise d'asthme",
+     "summary": "Chez les personnes asthmatiques, un rhume banal peut se transformer en crise d'asthme, avec gêne respiratoire la nuit. Des chercheurs comprennent mieux ce qui se joue dans les bronches : le virus provoque une inflammation qui rend les voies respiratoires plus réactives. En cette saison, les asthmatiques ont intérêt à bien suivre leur traitement de fond et à consulter si les symptômes s'aggravent.",
+     "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://sante.lefigaro.fr/mieux-etre/faut-il-vraiment-se-muscler-pour-soulager-son-mal-de-dos-20261123"
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sante/actualites/asthme-simple-rhume-peut-declencher-crise-asthme-chercheurs-comprennent-mieux-ce-joue-bronches-139749/#xtor%3DRSS-8"
       }
      ]
     }
@@ -250,43 +246,43 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Coupe Davis : l'Italie s'impose pour la quatrième année de suite",
-     "summary": "L'Italie a battu l'Espagne de Carlos Alcaraz 2-1 dimanche à Bologne et remporte la Coupe Davis pour la quatrième année consécutive, un exploit inédit depuis plus d'un demi-siècle. Lorenzo Musetti, 27e joueur mondial, a été le grand artisan de ce succès à domicile, aux côtés de Flavio Cobolli et Andrea Vavassori. L'Italie confirme sa domination sur le tennis mondial par équipes.",
+     "title": "XV de France : fracture du péroné pour Louis Bielle-Biarrey",
+     "summary": "L'ailier du XV de France Louis Bielle-Biarrey souffre d'une fracture du péroné, après un choc lors de la finale victorieuse contre l'Afrique du Sud dimanche. Il avait dû céder sa place après trente minutes de jeu. Une absence de plusieurs semaines est à prévoir pour ce joueur clé des Bleus. Le sélectionneur Fabien Galthié a salué une équipe « formatée pour y croire jusqu'à la fin ».",
      "perspective": "",
      "sources": [
       {
        "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sport/article/2026/11/30/coupe-davis-a-bologne-l-italie-domine-l-espagne-d-alcaraz-et-decroche-un-quatrieme-titre-consecutif_6816593_3242.html"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/tennis/coupe-davis/l-italie-domine-l-espagne-de-carlos-alcaraz-et-remporte-la-coupe-davis-pour-la-quatrieme-annee-d-affilee_8306202.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.lemonde.fr/sport/article/2026/11/30/louis-bielle-biarrey-victime-d-une-fracture-du-perone-apres-son-choc-lors-de-france-afrique-du-sud_6816634_3242.html"
       },
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/tennis/tennis-l-italie-conserve-son-trone-malgre-alcaraz-et-s-offre-un-quatrieme-sacre-consecutif-20261129"
+       "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/xv-de-france-on-est-formate-pour-y-croire-jusqu-a-la-fin-fabien-galthie-revient-sur-le-sacre-historique-des-bleus-20261130"
       }
      ]
     },
     {
-     "title": "Biathlon : Éric Perrot offre à la France sa première victoire de la saison",
-     "summary": "Tenant du gros globe de cristal, le Savoyard Éric Perrot, 25 ans, a remporté dimanche le sprint de Kontiolahti, en Finlande. C'est la première victoire française de la saison de Coupe du monde, après une reprise mitigée en début de semaine. Les Bleus, leaders du biathlon mondial ces dernières saisons, lancent ainsi pour de bon leur hiver.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sport/article/2026/11/29/biathlon-eric-perrot-s-impose-sur-le-sprint-et-decroche-la-premiere-victoire-francaise-de-la-saison-de-coupe-du-monde_6816349_3242.html"
-      }
-     ]
-    },
-    {
-     "title": "Natation : Léon Marchand vise des records aux Mondiaux en petit bassin",
-     "summary": "Léon Marchand dispute à Pékin, du 1er au 6 décembre, ses premiers championnats du monde de natation en petit bassin (25 mètres). Le nageur français se concentre sur ses courses fétiches, en particulier le 400 m quatre nages, où son entourage l'estime capable de battre le record du monde. Une compétition à suivre de près cette semaine.",
+     "title": "Coupe de France : le PSG face aux amateurs de Saint-Pierre-de-Milizac",
+     "summary": "Le tirage au sort des 32es de finale de la Coupe de France a eu lieu lundi soir. Le PSG affrontera les amateurs bretons de Saint-Pierre-de-Milizac, club de National 2. Lens, tenant du titre, se déplacera à Reipertswiller, et un choc entre clubs de Ligue 1 opposera Nice à Toulouse. La Coupe de France reste la compétition des petits poucets, capables de créer des exploits.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/sur-le-400-m-4-nages-il-devrait-aller-chercher-le-record-du-monde-leon-marchand-concentre-sur-ses-courses-fetiches-pour-mieux-regner-aux-mondiaux-en-petit-bassin_8301360.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.franceinfo.fr/sports/foot/le-psg-contre-une-equipe-de-n2-choc-de-ligue-1-entre-nice-et-toulouse-decouvrez-le-tirage-au-sort-des-32es-de-finale-de-la-coupe-de-france_8307486.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/coupe-de-france/coupe-de-france-le-psg-herite-d-un-club-de-national-2-le-petit-poucet-face-a-une-ligue-1-les-affiches-des-32es-de-finale-sont-connues-20261130"
+      }
+     ]
+    },
+    {
+     "title": "Top 14 : Castres change d'entraîneur pour se sauver",
+     "summary": "Avant-dernier du Top 14, le Castres Olympique se sépare de son manager Xavier Sadourny et le remplace par Laussucq. Le club tarnais, champion de France en 2018, veut ainsi provoquer un électrochoc pour assurer son maintien dans l'élite. Les prochaines semaines seront décisives pour éviter une descente en Pro D2 en fin de saison.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-a-la-derive-castres-se-separe-de-son-manager-sadourny-et-le-remplace-par-laussucq-20261130"
       }
      ]
     }
@@ -298,24 +294,24 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Lucky Luke fête ses 80 ans",
-     "summary": "Le cow-boy qui tire plus vite que son ombre a 80 ans. Pour l'occasion, le dessinateur Achdé et le scénariste Jul, qui ont succédé à Morris et Goscinny, reviennent sur l'évolution du personnage au fil des décennies. Ils soulignent son caractère rassembleur, qui le fait lire par toutes les générations. Une bonne occasion de redécouvrir les albums ou d'en offrir un pour les fêtes.",
+     "title": "Le musée d'Orsay fête ses 40 ans",
+     "summary": "Le musée d'Orsay, installé dans une ancienne gare parisienne, fête ses 40 ans ce mardi. Depuis son ouverture en 1986, il est devenu l'un des musées les plus visités au monde, connu pour ses collections impressionnistes : Monet, Renoir, Van Gogh. En quatre décennies, il a connu bien des transformations. Un anniversaire qui donne une bonne raison de le (re)découvrir pendant les fêtes.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/bd-bande-dessinee/lucky-luke-fete-ses-80-ans_8303202.html#xtor=RSS-3-%5Bculture%5D"
+       "url": "https://www.franceinfo.fr/culture/arts-expos/musee-orsay/il-etait-une-fois-le-musee-d-orsay-six-dates-pour-retracer-l-histoire-etonnante-du-monument-qui-fete-ses-40-ans-mardi_8286722.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     },
     {
-     "title": "Jacques Villeglé et ses affiches lacérées au musée Carnavalet",
-     "summary": "Le musée Carnavalet, à Paris, consacre l'exposition « Paris à l'arraché » à Jacques Villeglé, figure du nouveau réalisme français. Une cinquantaine d'œuvres y sont réunies : des affiches arrachées dans les rues de la capitale, transformées en œuvres d'art. L'exposition met en lumière l'esprit ironique de l'artiste et son lien avec l'art urbain. Une sortie à prévoir pour les amateurs d'histoire de Paris.",
+     "title": "Une planche d'Astérix vendue près de 470 000 euros",
+     "summary": "Une planche originale d'Astérix, issue de l'album « Le Cadeau de César » et prépubliée dans Le Monde en 1974, a été adjugée près de 470 000 euros aux enchères. Elle était estimée entre 60 000 et 80 000 euros. Lors de la même vente, une couverture de Gotlib a atteint 96 000 euros. La bande dessinée confirme son statut d'art très recherché par les collectionneurs.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/culture/article/2026/11/30/au-musee-carnavalet-l-esprit-ironique-de-jacques-villegle-s-affiche_6816592_3246.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/culture/encheres/une-planche-d-asterix-s-envole-a-pres-de-470-000-euros-une-couverture-de-gotlib-a-96-000-20261130"
       }
      ]
     }
@@ -327,13 +323,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "De Chanteloup-les-Vignes à Harvard et au MIT, il veut vaincre le cancer",
-     "summary": "Rien ne semblait destiner Abdallah Lamane, originaire de Chanteloup-les-Vignes, dans les Yvelines, aux plus prestigieux laboratoires américains. À 26 ans, il poursuit pourtant un double rêve à Harvard et au MIT : faire avancer la lutte contre le cancer et inspirer les plus jeunes. Il parle de son parcours comme d'« une revanche sur la vie », la preuve que les trajectoires ne sont jamais écrites d'avance.",
+     "title": "À Roubaix, des footballeuses vivent dans une résidence seniors",
+     "summary": "À Roubaix, dans le Nord, des joueuses de football professionnelles ont pris leurs quartiers dans une résidence pour seniors. Les deux générations partagent le quotidien, les repas et les discussions. « Ça fait plaisir, toutes ces jeunes filles », sourit une résidente. Une initiative qui rompt l'isolement des aînés et offre aux sportives un logement et un cadre chaleureux.",
      "perspective": "",
      "sources": [
       {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sciences/actualites/batisseurs-demain-revanche-vie-26-ans-abdallah-lamane-poursuit-double-reve-harvard-mit-combattre-cancer-inspirer-plus-jeunes-138524/#xtor%3DRSS-8"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/ca-fait-plaisir-toutes-ces-jeunes-filles-a-roubaix-une-equipe-de-football-feminine-s-est-installee-dans-une-residence-seniors_8307069.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     }
