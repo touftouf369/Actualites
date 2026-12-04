@@ -1,72 +1,64 @@
 {
- "date": "2026-12-03",
- "generated_at": "2026-12-03T06:49+01:00",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T06:49+01:00",
  "reading_minutes": 8,
  "top": [
   {
-   "title": "Climat : novembre 2026 pulvérise tous les records de chaleur",
-   "summary": "Les températures mondiales de novembre 2026 ont dépassé de plus de 2 °C les niveaux préindustriels, une première depuis le début des relevés. Ce mois devient ainsi le plus chaud jamais mesuré pour un mois de novembre. Ce record intervient alors qu'un épisode El Niño très intense est en cours dans le Pacifique. Il franchit symboliquement le seuil de 2 °C, que l'accord de Paris vise à ne pas dépasser durablement.",
-   "perspective": "Un mois au-dessus de 2 °C ne signifie pas que le seuil de l'accord de Paris est franchi : celui-ci porte sur une moyenne de long terme.",
-   "sources": [
-    {
-     "name": "Sciences et Avenir",
-     "url": "https://www.sciencesetavenir.fr/nature-environnement/climat/rechauffement-climatique-novembre-2026-pulverise-tous-les-records_196645?xtor=RSS-15"
-    }
-   ]
-  },
-  {
-   "title": "Mort d'Alain Carpentier, pionnier du cœur artificiel",
-   "summary": "Le chirurgien cardiaque Alain Carpentier est mort à 93 ans. À la fin des années 1960, il avait inventé des valves cardiaques biologiques, utilisées depuis chez des millions de patients dans le monde. Il avait ensuite développé le cœur artificiel Carmat, un projet qui a suscité un immense espoir sans atteindre le succès commercial espéré. Ses proches saluent un chercheur dans l'âme, dont le rêve est resté inachevé.",
+   "title": "La sonde Gaia dévoile la carte la plus précise de notre galaxie",
+   "summary": "La mission spatiale européenne Gaia a publié mercredi la première moitié de ses plus de dix ans d'observation de la Voie lactée. Sa carte recense la position, la distance et le mouvement de plus d'un milliard d'étoiles avec une précision inédite. Ces données, ouvertes à tous les chercheurs, permettent de mieux comprendre la formation et l'évolution de notre galaxie, et serviront aux astronomes pendant des décennies.",
    "perspective": "",
    "sources": [
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/la-mort-d-alain-carpentier-pionnier-de-la-chirurgie-cardiaque-et-du-c-ur-artificiel_6817564_3382.html"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/soigner/coeur-artificiel/c-etait-un-chercheur-dans-l-ame-ce-qu-alain-carpentier-a-apporte-a-la-medecine_8311044.html#xtor=RSS-3-%5Bsciences%5D"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://sante.lefigaro.fr/medecine/carmat-c-est-son-reve-inacheve-le-pr-alain-carpentier-bien-plus-qu-un-coeur-artificiel-20261202"
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/03/grace-a-la-sonde-gaia-notre-propre-galaxie-comme-vous-ne-l-avez-jamais-vue_6817923_1650684.html"
     }
    ]
   },
   {
-   "title": "La BRED Banque Populaire victime d'une cyberattaque",
-   "summary": "La BRED Banque Populaire confirme avoir été victime d'une cyberattaque au cours de laquelle des données ont été volées. Par précaution, la banque a suspendu certains services. Si vous êtes client, soyez particulièrement vigilant : votre banque ne vous demandera jamais vos codes par téléphone, SMS ou e-mail. Méfiez-vous des messages inhabituels qui pourraient exploiter les informations dérobées.",
-   "perspective": "Une seule source (01net) : la nature exacte des données volées n'est pas encore précisée.",
-   "sources": [
-    {
-     "name": "01net",
-     "url": "https://www.01net.com/actualites/une-nouvelle-banque-francaise-a-ete-piratee-des-donnees-ont-ete-volees-ors-dune-cyberattaque.html"
-    }
-   ]
-  },
-  {
-   "title": "Grippe, Covid et bronchiolite progressent : masque obligatoire à l'AP-HP",
-   "summary": "Selon le dernier bulletin de Santé publique France, la grippe, le Covid-19 et la bronchiolite gagnent du terrain dans tout le pays à l'approche de l'hiver. Face à l'épidémie de bronchiolite en Île-de-France, le port du masque est désormais obligatoire dans tous les hôpitaux publics de Paris. Gestes simples pour se protéger : se laver les mains, aérer, porter un masque en cas de symptômes et éviter d'embrasser les nourrissons.",
+   "title": "Air France-KLM change de nom et devient Aravel",
+   "summary": "Vingt-deux ans après sa création en 2004, le groupe Air France-KLM change de nom et devient Aravel Group. Objectif affiché : mieux grossir en accueillant d'autres compagnies. Pour les voyageurs, rien ne change : Air France et KLM conservent leur marque et leur identité propre. Le dirigeant canadien Ben Smith reste aux commandes du groupe jusqu'en 2030.",
    "perspective": "",
    "sources": [
     {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-sante-grippe-covid-19-et-bronchiolite-gagnent-du-terrain-en-france-a-l-approche-de-l-hiver_VN-202612030137.html"
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/22-ans-apres-sa-creation-le-groupe-air-france-klm-rebaptise-aravel_8313027.html#xtor=RSS-3-%5Beconomie%5D"
     },
     {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/le-masque-chirurgical-doit-etre-porte-dans-tous-les-hopitaux-publics-de-paris-pour-faire-face-a-l-epidemie-de-bronchiolite-en-ile-de-france_8311083.html#xtor=RSS-3-%5Bsante%5D"
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/societes/ben-smith-reste-aux-commandes-d-air-france-klm-rebaptise-aravel-group-20261203"
+    }
+   ]
+  },
+  {
+   "title": "Un nouveau médicament contre le cancer du sein le plus fréquent",
+   "summary": "Un médicament appelé giredestrant provoque la destruction des récepteurs aux œstrogènes, une hormone qui alimente la croissance de la forme la plus courante de cancer du sein. Selon les résultats présentés par Nature, il aide à tenir ces tumeurs à distance. Ce type de traitement pourrait compléter l'hormonothérapie classique, pour réduire le risque de rechute chez de nombreuses patientes.",
+   "perspective": "Le résumé de Nature ne précise ni l'ampleur du bénéfice ni la date d'une éventuelle mise sur le marché en France.",
+   "sources": [
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03902-6"
+    }
+   ]
+  },
+  {
+   "title": "Free utilise vos données pour entraîner ses IA : comment refuser",
+   "summary": "À l'occasion de sa fusion avec Free Mobile, l'opérateur Free a discrètement mis à jour sa politique de confidentialité : il prévoit désormais d'utiliser certaines données de ses clients pour entraîner ses intelligences artificielles. Les abonnés disposent d'un délai limité pour s'y opposer. Si vous êtes client, connectez-vous à votre espace abonné pour exercer votre droit d'opposition avant la date limite.",
+   "perspective": "Une seule source (Frandroid) : vérifiez le délai exact et la procédure dans les communications officielles de Free.",
+   "sources": [
+    {
+     "name": "Frandroid",
+     "url": "https://www.frandroid.com/marques/free/3352723_free-entraine-ses-ia-avec-vos-donnees-sans-votre-accord-et-glisse-linfo-avec-votre-facture-voici-comment-sy-opposer"
     }
    ]
   }
  ],
  "figure": {
-  "value": "6 ans",
-  "explanation": "Le nombre d'années consécutives où le rappeur Jul est l'artiste le plus écouté en France sur Spotify, selon le classement 2026.",
+  "value": "581 €",
+  "explanation": "Le budget moyen que les Français prévoient de consacrer aux fêtes de Noël cette année, malgré les inquiétudes sur leur pouvoir d'achat.",
   "sources": [
    {
-    "name": "20 Minutes",
-    "url": "https://www.20minutes.fr/arts-stars/culture/musique/4267461-20261202-jul-rappeurs-tete-streaming-2026-spotify-theodora-cartonne-aussi?at_medium=display&at_campaign=149"
+    "name": "BFMTV",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-pouvoir-d-achat-les-francais-adaptent-leur-menu-pour-le-reveillon_VN-202612040117.html"
    }
   ]
  },
@@ -77,35 +69,35 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Eau, pain : ce qui doit être gratuit au restaurant",
-     "summary": "Un restaurant d'altitude en Savoie a été condamné pour avoir refusé de servir gratuitement une carafe d'eau. La loi impose en effet aux restaurants de fournir de l'eau du robinet et du pain sans supplément lorsqu'un repas est commandé. D'autres pratiques, comme apporter un plat de l'extérieur, relèvent en revanche du libre choix du restaurateur. Un rappel utile avant les repas de fêtes.",
+     "title": "Acheter un logement demande moins d'années de revenus qu'en 2022",
+     "summary": "Il ne faut plus que 4,1 années de revenus pour acheter un logement en France, contre 4,8 années en 2022. Une bonne nouvelle en apparence, grâce au recul des prix. Mais la réalité est moins réjouissante : la hausse des taux de crédit renchérit le coût total de l'emprunt, et l'accès à la propriété reste difficile pour de nombreux ménages, notamment les primo-accédants.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/immobilier/credit-emprunt/il-ne-faut-plus-que-4-1-annees-de-revenus-pour-acheter-un-logement-contre-4-8-en-2022-une-bonne-nouvelle-apparente-qui-cache-une-realite-bien-moins-rejouissante_AN-202612040107.html"
+      }
+     ]
+    },
+    {
+     "title": "Biens saisis aux criminels : de vraies bonnes affaires aux enchères ?",
+     "summary": "Montres, sacs de luxe, voitures haut de gamme : l'État revend régulièrement aux enchères les biens saisis à des criminels. Ces ventes, ouvertes à tous, attirent de nombreux curieux en quête de bonnes affaires. Mais les prix montent souvent vite. Avant d'enchérir, fixez-vous un plafond, examinez le lot lors de l'exposition et n'oubliez pas les frais qui s'ajoutent au prix d'adjudication.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/emploi/metiers/restauration-hotellerie-sports-loisirs/eau-du-robinet-pain-plat-venant-de-l-exterieur-que-peut-on-faire-gratuitement-ou-pas-au-restaurant_8310816.html#xtor=RSS-3-%5Beconomie%5D"
+       "url": "https://www.franceinfo.fr/economie/voitures-sacs-bijoux-de-luxe-les-biens-saisis-aux-criminels-sont-ils-de-bonnes-affaires-pour-les-acheteurs_8312979.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     },
     {
-     "title": "Péages : 1 300 usagers saisissent le Conseil d'État",
-     "summary": "Une requête a été déposée cette semaine devant le Conseil d'État par 1 300 usagers des autoroutes, qui estiment les tarifs des péages trop élevés. Ils demandent à la plus haute juridiction administrative de constater la nullité des arrêtés fixant ces tarifs. La décision pourrait prendre plusieurs mois. Les prochaines hausses de prix des péages interviennent traditionnellement en février.",
-     "perspective": "Les sociétés d'autoroutes n'ont pas encore répondu publiquement ; l'issue de cette démarche est incertaine.",
+     "title": "Livret LDDS : la moitié des banques ne respectent pas leurs obligations",
+     "summary": "Le livret de développement durable et solidaire (LDDS) doit en principe financer la transition énergétique et l'économie sociale et solidaire. Selon une analyse du Figaro, la moitié des banques ne respectent pas les obligations liées à ce placement et aucun contrôle n'est exercé par les régulateurs. Votre épargne reste garantie, mais son utilisation est peu transparente.",
+     "perspective": "Analyse d'une seule source : les banques concernées et les régulateurs n'ont pas encore réagi.",
      "sources": [
       {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-peages-1-300-usagers-saisissent-le-conseil-d-etat-estimant-le-tarif-trop-eleve_VN-202612030122.html"
-      }
-     ]
-    },
-    {
-     "title": "Stellantis pourrait partager une usine allemande avec un constructeur chinois",
-     "summary": "Stellantis se dit prêt à partager son usine Opel d'Eisenach, en Allemagne, avec un constructeur automobile chinois. Le site affiche l'un des plus faibles niveaux de production du groupe en Europe, et un constructeur chinois l'a déjà visité. Après l'annonce de la fermeture de l'usine Ford de Cologne, ce projet illustre les difficultés de l'industrie automobile allemande et la montée en puissance des marques chinoises en Europe.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/03/stellantis-pret-a-partager-une-usine-allemande-en-difficulte-avec-un-constructeur-chinois_6817825_3234.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/economie/aucun-controle-n-est-exerce-par-les-regulateurs-la-moitie-des-banques-ne-respectent-pas-les-obligations-du-ldds-20261203"
       }
      ]
     }
@@ -117,35 +109,39 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Le paradoxe de la solidité des œufs enfin résolu",
-     "summary": "Comment une coquille d'œuf peut-elle résister aux chocs extérieurs tout en restant assez fragile pour que le poussin la brise de l'intérieur ? Une nouvelle étude présentée par la revue Nature apporte une explication à ce paradoxe, longtemps resté mystérieux. Mieux comprendre cette alliance de solidité et de fragilité pourrait inspirer la conception de nouveaux matériaux ou emballages protecteurs.",
-     "perspective": "Le résumé de Nature ne détaille pas le mécanisme découvert : les précisions viendront de l'article scientifique.",
+     "title": "Le phénomène El Niño actuel est le plus puissant jamais observé",
+     "summary": "L'épisode El Niño en cours, qui a commencé en 2026, est le plus puissant jamais mesuré et devrait se prolonger au moins jusqu'au printemps. En France, Météo-France dresse le bilan d'une année 2026 marquée par une température moyenne inédite, une sécheresse extrême et des incendies généralisés. Ce réchauffement périodique du Pacifique s'ajoute au changement climatique de fond.",
+     "perspective": "RFI évoque une durée « au moins jusqu'en mars » puis « jusqu'en mai » : la date de fin reste incertaine.",
      "sources": [
       {
-       "name": "Nature",
-       "url": "https://www.nature.com/articles/d41586-026-03931-1"
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/environnement/20261203-le-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-en-cours-est-le-plus-puissant-jamais-observ%C3%A9-et-devrait-perdurer-jusqu-en-mai"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/crise-climatique/temperature-inedite-secheresse-extreme-incendies-generalises-meteo-france-dresse-le-bilan-climatique-de-l-annee-2026_8312478.html#xtor=RSS-3-[lestitres]"
       }
      ]
     },
     {
-     "title": "Des oiseaux marins équipés de micros repèrent des navires « fantômes »",
-     "summary": "Des chercheurs ont équipé des oiseaux marins de petits enregistreurs audio. En survolant l'océan, ces oiseaux ont capté le bruit de navires dont le système d'identification ne fonctionnait pas, des bateaux « fantômes » invisibles pour les autorités. Cette méthode originale pourrait aider à repérer la pêche illégale dans des zones difficiles à surveiller.",
+     "title": "Yotzin, l'un des plus anciens habitants des Amériques",
+     "summary": "Un squelette baptisé Yotzin, mis au jour près de Mexico, compte parmi les plus anciens restes humains jamais découverts en Mésoamérique. Il pourrait aider les chercheurs à mieux comprendre comment et quand les premiers humains ont peuplé le continent américain. Chaque nouvelle découverte de ce type permet d'affiner une histoire du peuplement encore très débattue.",
      "perspective": "",
      "sources": [
       {
-       "name": "Nature",
-       "url": "https://www.nature.com/articles/d41586-026-03903-5"
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/archeo-paleo/decouverte-au-mexique-d-un-chasseur-cueilleur-ayant-vecu-il-y-a-13-000-ans_196648?xtor=RSS-4"
       }
      ]
     },
     {
-     "title": "Des satellites en bois testés dans l'espace",
-     "summary": "Quatre échantillons de bois viennent de quitter la Terre pour un test décisif dans l'espace. Des chercheurs veulent savoir si ce matériau léger et naturel peut servir à fabriquer des flottes de satellites. Le bois a un avantage : en fin de vie, un satellite en bois brûlerait plus proprement dans l'atmosphère, sans laisser de particules métalliques. Les résultats diront s'il résiste aux conditions extrêmes de l'orbite.",
+     "title": "Des tombes royales mayas vieilles de 1 500 ans découvertes au Guatemala",
+     "summary": "Des fouilles menées dans la jungle du nord-est du Guatemala ont mis au jour plusieurs tombes royales mayas datant de plus de 1 500 ans. Ces vestiges exceptionnels témoignent de la richesse de cette civilisation précolombienne. Les archéologues espèrent qu'ils éclaireront l'organisation politique et les rites funéraires des élites mayas de l'époque.",
      "perspective": "",
      "sources": [
       {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sciences/actualites/astronautique-ils-veulent-construire-flottes-satellites-bois-quatre-echantillons-viennent-quitter-terre-test-decisif-139815/#xtor%3DRSS-8"
+       "name": "Libération",
+       "url": "https://www.liberation.fr/sciences/archeologie/au-guatemala-des-tombes-royales-mayas-datant-de-plus-de-1-500-ans-decouvertes-dans-la-jungle-20261203_7FVG3KAPX5DB7DP23KEAZLC6Y4/"
       }
      ]
     }
@@ -157,39 +153,39 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Les agents « Dots » de ChatGPT arrivent en France",
-     "summary": "OpenAI déploie en France ses agents « Dots », intégrés à ChatGPT. Ces assistants peuvent agir à votre place : réserver un voyage, faire des courses en ligne ou répondre à vos e-mails. Pratiques, ils posent aussi la question de la confiance : avant de leur confier un achat ou l'accès à votre messagerie, vérifiez bien les autorisations accordées et les confirmations demandées avant chaque action.",
+     "title": "Lycéens : des données volées chez le fournisseur des tablettes scolaires",
+     "summary": "Com Network, le prestataire qui gère les tablettes scolaires distribuées aux lycéens de la Région Sud, a été victime d'une cyberattaque. Des données d'élèves ont été dérobées, et la Région va porter plainte. Si votre enfant est concerné, soyez attentif aux messages suspects qui pourraient utiliser ces informations, et rappelez-lui de ne jamais communiquer ses identifiants.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/secteur/high-tech/reserver-des-voyages-faire-des-courses-repondre-aux-mails-dots-ces-super-agents-d-openai-qui-agissent-a-votre-place-debarquent-en-france-20261202"
-      },
-      {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/economie/replay-emissions/culture-geek/video-culture-ia-dots-les-agents-de-chat-gpt-arrivent-en-france-par-anthony-morel-03-12_VN-202612030132.html"
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/cyberattaque-paca-donnees-lyceens-fuite-fournisseur-tablettes-scolaires.html"
       }
      ]
     },
     {
-     "title": "Telegram lance un fil d'actualité volontairement moins addictif",
-     "summary": "Le fondateur de Telegram, Pavel Durov, a présenté le 2 décembre un nouveau fil d'actualité conçu pour être volontairement moins addictif que ceux des autres réseaux sociaux. « Si j'étais un PDG de la Silicon Valley, je serais viré », a-t-il ironisé. Une démarche à contre-courant, alors que de nombreux réseaux cherchent à maximiser le temps passé sur leur application.",
-     "perspective": "",
+     "title": "Amazon commande 120 lancements pour concurrencer Starlink",
+     "summary": "Amazon a commandé jeudi à Blue Origin 120 lancements de sa fusée géante New Glenn pour déployer Amazon Leo, sa constellation de satellites d'accès à Internet. Le géant veut rattraper Starlink, le service de SpaceX déjà largement en tête. Un pari risqué : cette fusée n'a encore jamais décollé dans la configuration prévue. En Europe, Bruxelles réserve de son côté des fréquences à un acteur européen.",
+     "perspective": "Numerama souligne que la fusée concernée n'a jamais décollé : le calendrier de déploiement reste très incertain.",
      "sources": [
       {
        "name": "Numerama",
-       "url": "https://www.numerama.com/tech/2390465-si-jetais-un-pdg-de-la-silicon-valley-je-serais-vire-sur-telegram-pavel-durov-lance-un-fil-dactualite-volontairement-moins-addictif.html"
+       "url": "https://www.numerama.com/sciences/2391201-un-contrat-a-120-vols-et-une-fusee-geante-qui-na-jamais-decolle-le-pari-damazon-leo-pour-rattraper-starlink.html"
+      },
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/culture-tech/espace/3352679_leurope-veut-son-propre-reseau-satellite-pour-smartphones-avec-orange-et-freine-les-ambitions-de-starlink"
       }
      ]
     },
     {
-     "title": "Gemini 4 Live : l'assistant de Google répond trois fois plus vite",
-     "summary": "Google lance Gemini 4 Live, une nouvelle version de son assistant vocal capable de répondre trois fois plus vite. Le délai de réponse tombe à 0,39 seconde, ce qui rend la conversation plus naturelle, sans silence gênant. Cette course à la rapidité oppose les grands acteurs de l'intelligence artificielle, qui veulent rendre leurs assistants vocaux aussi fluides qu'un échange humain.",
+     "title": "Meta lance IRL, une application pour sortir de chez soi",
+     "summary": "Meta va lancer prochainement IRL, une nouvelle application distincte de Facebook. Elle doit permettre de découvrir des événements près de chez soi et de participer à des activités avec d'autres personnes. Une démarche surprenante pour un groupe dont les réseaux sociaux sont souvent accusés d'enfermer leurs utilisateurs derrière les écrans. Reste à voir si l'application trouvera son public.",
      "perspective": "",
      "sources": [
       {
-       "name": "Frandroid",
-       "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3351065_fini-les-blancs-genants-avec-gemini-live-google-fait-chuter-la-latence-vocale-a-039-seconde"
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/avec-cette-nouvelle-application-meta-veut-vous-faire-sortir-de-chez-vous.html"
       }
      ]
     }
@@ -201,24 +197,32 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Doctolib redemande votre consentement sur vos données de santé",
-     "summary": "La plateforme Doctolib demande à nouveau à ses utilisateurs leur autorisation pour utiliser certaines données de santé, notamment pour son assistant d'intelligence artificielle et son « historique de santé ». La réglementation impose en effet un consentement explicite pour ces usages. Prenez le temps de lire ce qui vous est proposé : vous pouvez accepter ou refuser, sans que cela empêche de prendre rendez-vous.",
+     "title": "Grippe : deux régions en épidémie, il est encore temps de se vacciner",
+     "summary": "L'Île-de-France et les Hauts-de-France sont passés au stade épidémique de la grippe, et huit autres régions sont en pré-épidémie. Certains médecins redoutent une épidémie plus forte que l'an dernier. Il est encore possible de se faire vacciner, en pharmacie ou chez le médecin : le vaccin met environ deux semaines à être efficace, d'où l'intérêt de ne pas trop attendre avant les fêtes.",
      "perspective": "",
      "sources": [
       {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/societe/sante/grippe-deux-premieres-regions-francaises-passent-au-stade-epidemie-huit-autres-en-pre-epidemie-20261203_GNK4OGN7LNAVFDQ3ZULABUU6DU/"
+      },
+      {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/assistant-ia-historique-de-sante-pourquoi-doctolib-demande-a-nouveau-votre-consentement-sur-l-utilisation-de-vos-donnees-de-sante_8311086.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/sante/maladie/grippe/carte-visualisez-quelles-sont-les-premieres-regions-en-epidemie-de-grippe-ou-en-pre-epidemie_8312490.html#xtor=RSS-3-%5Bsante%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/vaccins/grippe-jusqu-a-quand-peut-on-se-faire-vacciner_8312802.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     },
     {
-     "title": "Diabète : une complication rare provoque des mouvements involontaires",
-     "summary": "Rare et méconnue, une complication du diabète peut provoquer des mouvements brusques, involontaires et incontrôlables d'un bras, d'une jambe ou du visage. Une équipe médicale a étudié ces cas pour mieux les reconnaître. Ces troubles sont souvent liés à un taux de sucre très mal équilibré. Les identifier rapidement permet un traitement adapté et, souvent, une amélioration après le rééquilibrage de la glycémie.",
-     "perspective": "",
+     "title": "Une protéine d'iguane contre les virus transmis par les moustiques",
+     "summary": "Des chercheurs ont découvert chez l'iguane une protéine jusqu'ici inconnue. Utilisée en laboratoire, elle a permis de bloquer des virus transmis par les moustiques, comme ceux de la dengue, de la fièvre jaune ou du chikungunya. Ces maladies progressent avec le réchauffement climatique, y compris en Europe. Cette piste reste au stade de la recherche, mais pourrait inspirer de nouveaux traitements.",
+     "perspective": "Résultats de laboratoire : aucun traitement n'est encore envisagé à court terme.",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/02/quand-le-diabete-entraine-des-mouvements-brusques-involontaires-et-incontrolables_6817542_6579630.html"
+       "name": "Le Figaro",
+       "url": "https://sante.lefigaro.fr/medecine/dengue-fievre-jaune-chikungunya-et-si-l-iguane-cachait-la-meilleure-arme-contre-les-virus-transmis-par-les-moustiques-20261203"
       }
      ]
     }
@@ -230,47 +234,35 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Mondiaux de natation : nouveau record de France pour Léon Marchand",
-     "summary": "Aux championnats du monde en petit bassin à Pékin, Léon Marchand a battu jeudi le record de France du 200 m papillon, deux jours après son titre mondial sur 200 m quatre nages. Béryl Gastaldello et Maxime Grousset se sont eux aussi qualifiés pour la finale du 100 m, avec de vraies chances de médaille. De nombreux records tombent dans cette compétition, grâce à l'évolution de l'entraînement et à des primes attractives.",
+     "title": "Léon Marchand décroche un deuxième titre mondial avec un record du monde",
+     "summary": "Deux jours après son premier titre aux Mondiaux en petit bassin de Pékin, Léon Marchand a remporté le 200 m papillon en battant le record du monde de la distance. Le nageur français réalise un début de compétition exceptionnel, avec deux titres et deux records du monde. Il lui reste notamment le 400 m quatre nages, son épreuve fétiche, à disputer d'ici la fin de la semaine.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-leon-marchand-s-offre-un-nouveau-record-de-france-sur-200-m-papillon-20261203"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/beryl-gastaldello-et-maxime-grousset-qualifies-en-finale-du-100-m-des-mondiaux-de-natation-en-petit-bassin_8311011.html#xtor=RSS-3-%5Bsports%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/natation/evolution-de-l-entrainement-concurrence-prize-money-pourquoi-autant-de-records-du-monde-tombent-lors-des-mondiaux-de-natation-en-petit-bassin_8309505.html#xtor=RSS-3-%5Bsports%5D"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/03/leon-marchand-enchaine-avec-un-nouveau-titre-mondial-et-le-record-du-monde-sur-200-m-papillon-en-petit-bassin_6817875_3242.html"
       }
      ]
     },
     {
-     "title": "Max Verstappen au départ des 24 Heures de Daytona",
-     "summary": "Le multiple champion du monde de Formule 1 Max Verstappen disputera les 24 Heures de Daytona, aux États-Unis, les 30 et 31 janvier prochains. Cette célèbre course d'endurance ouvre traditionnellement la saison automobile américaine. Une rare incursion d'un pilote de F1 en activité dans une autre discipline, qui devrait attirer de nombreux spectateurs.",
+     "title": "Handball : Estelle Nze Minko de retour pour l'Euro des Bleues",
+     "summary": "La liste de l'équipe de France féminine de handball pour l'Euro, qui se dispute du 3 au 20 décembre, a été dévoilée. Elle comporte peu de surprises, mais marque le retour de la cadre Estelle Nze Minko. Les Bleues, habituées des podiums, abordent la compétition rassurées par leur match nul face à l'Allemagne la semaine dernière.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/formule-1/formule-1-max-verstappen-disputera-les-24-heures-de-daytona-en-janvier-prochain-20261202"
+       "url": "https://www.lefigaro.fr/sports/handball/euro-feminin-de-hand-nze-minko-de-retour-peu-de-surprises-le-groupe-des-bleues-devoile-20261203"
       }
      ]
     },
     {
-     "title": "Premier League : premier but de Bradley Barcola avec Liverpool",
-     "summary": "L'attaquant français Bradley Barcola, arrivé cet été à Liverpool en provenance du PSG, a inscrit mercredi son premier but en Premier League. Marqué dans les toutes dernières minutes, il offre la victoire à son équipe lors de la 13e journée. Un soulagement pour le joueur, attendu au tournant après son transfert. Chelsea et Manchester City se sont également imposés.",
+     "title": "Mort de Mitsuo Tsukahara, légende japonaise de la gymnastique",
+     "summary": "Le gymnaste japonais Mitsuo Tsukahara est mort à l'âge de 78 ans. Quintuple champion olympique, il a laissé son nom à une figure qu'il a inventée, le « Tsukahara », toujours réalisée aujourd'hui par les gymnastes du monde entier. Une trace durable dans l'histoire de ce sport, que les jeunes athlètes reproduisent en compétition sans toujours connaître son origine.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/angleterre/premier-league-en-video-le-premier-but-de-bradley-barcola-en-angleterre-20261202"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/angleterre/premier-league-barcola-offre-la-victoire-a-liverpool-chelsea-renverse-palace-manchester-city-sans-forcer-20261202"
+       "url": "https://www.lefigaro.fr/sports/autres-sports/gymnastique-le-japon-perd-son-champion-olympique-mitsuo-tsukahara-20261204"
       }
      ]
     }
@@ -282,44 +274,28 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Mort de Maceo Parker, légende du saxophone funk",
-     "summary": "Le saxophoniste américain Maceo Parker est mort le 1er décembre à 83 ans. Pilier de l'orchestre de James Brown, il a aussi joué avec George Clinton, Prince, Ray Charles ou les Red Hot Chili Peppers. Considéré comme l'un des grands architectes du funk moderne, il a sculpté pendant des décennies un groove reconnaissable entre mille. Ses enregistrements restent une référence pour les musiciens du monde entier.",
+     "title": "Un tableau de Caillebotte classé trésor national rejoint le musée d'Orsay",
+     "summary": "« Boulevard vu d'en haut », l'une des œuvres les plus inventives du peintre impressionniste Gustave Caillebotte, rejoint les collections du musée d'Orsay. Classée trésor national, la toile a pu être acquise grâce au mécénat de la Société générale. Elle est exposée au moment où le musée célèbre ses 40 ans. Une raison de plus de s'y rendre pendant les fêtes.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Monde",
-       "url": "https://www.lemonde.fr/disparitions/article/2026/12/03/la-mort-du-saxophoniste-maceo-parker-legende-du-funk-au-service-de-james-brown-et-de-prince_6817809_3382.html"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/culture/article/2026/12/02/le-saxophoniste-americain-maceo-parker-un-des-plus-grands-architectes-du-funk-est-mort_6817576_3246.html"
+       "url": "https://www.lemonde.fr/culture/article/2026/12/03/le-tableau-boulevard-vu-d-en-haut-de-caillebotte-tresor-national-expose-au-musee-d-orsay_6817950_3246.html"
       },
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/musique/mort-de-maceo-parker-lieutenant-de-james-brown-et-grand-servant-du-sax-et-du-funk-20261202"
-      },
-      {
-       "name": "RFI",
-       "url": "https://www.rfi.fr/fr/musique/20261202-mort-du-saxophoniste-am%C3%A9ricain-maceo-parker-le-souffle-du-jazz-funk"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/musique/mort-de-maceo-parker-trois-duos-avec-des-legendes-de-la-soul-du-jazz-et-de-la-pop_8311248.html#xtor=RSS-3-%5Bculture%5D"
+       "url": "https://www.lefigaro.fr/arts-expositions/un-vertigineux-tableau-de-gustave-caillebotte-rejoint-le-musee-d-orsay-20261203"
       }
      ]
     },
     {
-     "title": "La cuisine chinoise entre au patrimoine immatériel de l'Unesco",
-     "summary": "La cuisine chinoise a été inscrite mardi au patrimoine culturel immatériel de l'Unesco. L'organisation a salué ses techniques, ses ustensiles et les traditions qui l'accompagnent. Elle rejoint ainsi le repas gastronomique des Français, les traditions culinaires japonaises, la cuisine mexicaine ou italienne. Une reconnaissance de la richesse et de la diversité des cuisines régionales chinoises.",
+     "title": "Michel Polnareff sort un nouvel album et annonce ses adieux",
+     "summary": "Michel Polnareff publie un nouvel album, quatre ans après « Polnareff chante Polnareff », et annonce dans la foulée ses adieux à la scène. « Il faut savoir donner rendez-vous au public une dernière fois », explique le chanteur, figure majeure de la chanson française depuis les années 1960. Ses fans devraient avoir l'occasion de le voir une dernière fois en concert.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/alimentation/la-cuisine-chinoise-fait-son-entree-au-patrimoine-immateriel-de-l-unesco_8310993.html#xtor=RSS-3-%5Bsante%5D"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/culture/article/2026/12/02/la-cuisine-chinoise-entre-au-patrimoine-immateriel-de-l-unesco_6817537_3246.html"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/culture/musiques/polnareff/entretien-il-faut-savoir-donner-rendez-vous-au-public-une-derniere-fois-michel-polnareff-sort-un-nouvel-album-et-annonce-ses-adieux-d211daf8-ef56-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -331,13 +307,17 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "En Moselle, les boules de Noël en verre soufflé tournent à plein régime",
-     "summary": "Près de 170 ans après la première boule de Noël en verre, soufflée en 1858 par un verrier de Goetzenbruck, le Pays de Bitche et la Lorraine perpétuent ce savoir-faire. À l'approche des fêtes, les ateliers mosellans tournent à plein régime pour fabriquer ces décorations. Une tradition artisanale bien vivante, qui fait la fierté de la région et décore les sapins du monde entier.",
+     "title": "Téléthon : Romy, 15 ans, rencontre son idole Charles Leclerc",
+     "summary": "À la veille de la 40e édition du Téléthon, Romy, 15 ans, atteinte d'une maladie rare, a pu rencontrer son idole, le pilote de Formule 1 Charles Leclerc. « Je n'arrive plus à articuler », a-t-elle confié, émue. Né en 1987 alors que beaucoup pensaient qu'il ne marcherait jamais, le Téléthon a depuis financé des avancées majeures contre les maladies génétiques. Il revient ce week-end.",
      "perspective": "",
      "sources": [
       {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/economie/video-noel-la-fabrication-des-boules-en-verre-tourne-a-plein-regime-en-moselle_VN-202612030115.html"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/je-n-arrive-plus-a-articuler-grace-au-telethon-elle-rencontre-son-idole-charles-leclerc_8313345.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/telethon/on-me-repetait-que-ca-ne-marcherait-jamais-on-vous-raconte-la-naissance-en-1987-du-telethon-qui-a-bien-failli-ne-jamais-voir-le-jour_8310732.html#xtor=RSS-3-[lestitres]"
       }
      ]
     }

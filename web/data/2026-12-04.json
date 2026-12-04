@@ -1,0 +1,327 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T06:49+01:00",
+ "reading_minutes": 8,
+ "top": [
+  {
+   "title": "La sonde Gaia dévoile la carte la plus précise de notre galaxie",
+   "summary": "La mission spatiale européenne Gaia a publié mercredi la première moitié de ses plus de dix ans d'observation de la Voie lactée. Sa carte recense la position, la distance et le mouvement de plus d'un milliard d'étoiles avec une précision inédite. Ces données, ouvertes à tous les chercheurs, permettent de mieux comprendre la formation et l'évolution de notre galaxie, et serviront aux astronomes pendant des décennies.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/03/grace-a-la-sonde-gaia-notre-propre-galaxie-comme-vous-ne-l-avez-jamais-vue_6817923_1650684.html"
+    }
+   ]
+  },
+  {
+   "title": "Air France-KLM change de nom et devient Aravel",
+   "summary": "Vingt-deux ans après sa création en 2004, le groupe Air France-KLM change de nom et devient Aravel Group. Objectif affiché : mieux grossir en accueillant d'autres compagnies. Pour les voyageurs, rien ne change : Air France et KLM conservent leur marque et leur identité propre. Le dirigeant canadien Ben Smith reste aux commandes du groupe jusqu'en 2030.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/22-ans-apres-sa-creation-le-groupe-air-france-klm-rebaptise-aravel_8313027.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/societes/ben-smith-reste-aux-commandes-d-air-france-klm-rebaptise-aravel-group-20261203"
+    }
+   ]
+  },
+  {
+   "title": "Un nouveau médicament contre le cancer du sein le plus fréquent",
+   "summary": "Un médicament appelé giredestrant provoque la destruction des récepteurs aux œstrogènes, une hormone qui alimente la croissance de la forme la plus courante de cancer du sein. Selon les résultats présentés par Nature, il aide à tenir ces tumeurs à distance. Ce type de traitement pourrait compléter l'hormonothérapie classique, pour réduire le risque de rechute chez de nombreuses patientes.",
+   "perspective": "Le résumé de Nature ne précise ni l'ampleur du bénéfice ni la date d'une éventuelle mise sur le marché en France.",
+   "sources": [
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03902-6"
+    }
+   ]
+  },
+  {
+   "title": "Free utilise vos données pour entraîner ses IA : comment refuser",
+   "summary": "À l'occasion de sa fusion avec Free Mobile, l'opérateur Free a discrètement mis à jour sa politique de confidentialité : il prévoit désormais d'utiliser certaines données de ses clients pour entraîner ses intelligences artificielles. Les abonnés disposent d'un délai limité pour s'y opposer. Si vous êtes client, connectez-vous à votre espace abonné pour exercer votre droit d'opposition avant la date limite.",
+   "perspective": "Une seule source (Frandroid) : vérifiez le délai exact et la procédure dans les communications officielles de Free.",
+   "sources": [
+    {
+     "name": "Frandroid",
+     "url": "https://www.frandroid.com/marques/free/3352723_free-entraine-ses-ia-avec-vos-donnees-sans-votre-accord-et-glisse-linfo-avec-votre-facture-voici-comment-sy-opposer"
+    }
+   ]
+  }
+ ],
+ "figure": {
+  "value": "581 €",
+  "explanation": "Le budget moyen que les Français prévoient de consacrer aux fêtes de Noël cette année, malgré les inquiétudes sur leur pouvoir d'achat.",
+  "sources": [
+   {
+    "name": "BFMTV",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-pouvoir-d-achat-les-francais-adaptent-leur-menu-pour-le-reveillon_VN-202612040117.html"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "eco",
+   "name": "Économie & conso",
+   "color": "#0F7A4A",
+   "items": [
+    {
+     "title": "Acheter un logement demande moins d'années de revenus qu'en 2022",
+     "summary": "Il ne faut plus que 4,1 années de revenus pour acheter un logement en France, contre 4,8 années en 2022. Une bonne nouvelle en apparence, grâce au recul des prix. Mais la réalité est moins réjouissante : la hausse des taux de crédit renchérit le coût total de l'emprunt, et l'accès à la propriété reste difficile pour de nombreux ménages, notamment les primo-accédants.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/immobilier/credit-emprunt/il-ne-faut-plus-que-4-1-annees-de-revenus-pour-acheter-un-logement-contre-4-8-en-2022-une-bonne-nouvelle-apparente-qui-cache-une-realite-bien-moins-rejouissante_AN-202612040107.html"
+      }
+     ]
+    },
+    {
+     "title": "Biens saisis aux criminels : de vraies bonnes affaires aux enchères ?",
+     "summary": "Montres, sacs de luxe, voitures haut de gamme : l'État revend régulièrement aux enchères les biens saisis à des criminels. Ces ventes, ouvertes à tous, attirent de nombreux curieux en quête de bonnes affaires. Mais les prix montent souvent vite. Avant d'enchérir, fixez-vous un plafond, examinez le lot lors de l'exposition et n'oubliez pas les frais qui s'ajoutent au prix d'adjudication.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/voitures-sacs-bijoux-de-luxe-les-biens-saisis-aux-criminels-sont-ils-de-bonnes-affaires-pour-les-acheteurs_8312979.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    },
+    {
+     "title": "Livret LDDS : la moitié des banques ne respectent pas leurs obligations",
+     "summary": "Le livret de développement durable et solidaire (LDDS) doit en principe financer la transition énergétique et l'économie sociale et solidaire. Selon une analyse du Figaro, la moitié des banques ne respectent pas les obligations liées à ce placement et aucun contrôle n'est exercé par les régulateurs. Votre épargne reste garantie, mais son utilisation est peu transparente.",
+     "perspective": "Analyse d'une seule source : les banques concernées et les régulateurs n'ont pas encore réagi.",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/economie/aucun-controle-n-est-exerce-par-les-regulateurs-la-moitie-des-banques-ne-respectent-pas-les-obligations-du-ldds-20261203"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences & planète",
+   "color": "#7A3FD1",
+   "items": [
+    {
+     "title": "Le phénomène El Niño actuel est le plus puissant jamais observé",
+     "summary": "L'épisode El Niño en cours, qui a commencé en 2026, est le plus puissant jamais mesuré et devrait se prolonger au moins jusqu'au printemps. En France, Météo-France dresse le bilan d'une année 2026 marquée par une température moyenne inédite, une sécheresse extrême et des incendies généralisés. Ce réchauffement périodique du Pacifique s'ajoute au changement climatique de fond.",
+     "perspective": "RFI évoque une durée « au moins jusqu'en mars » puis « jusqu'en mai » : la date de fin reste incertaine.",
+     "sources": [
+      {
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/environnement/20261203-le-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-en-cours-est-le-plus-puissant-jamais-observ%C3%A9-et-devrait-perdurer-jusqu-en-mai"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/crise-climatique/temperature-inedite-secheresse-extreme-incendies-generalises-meteo-france-dresse-le-bilan-climatique-de-l-annee-2026_8312478.html#xtor=RSS-3-[lestitres]"
+      }
+     ]
+    },
+    {
+     "title": "Yotzin, l'un des plus anciens habitants des Amériques",
+     "summary": "Un squelette baptisé Yotzin, mis au jour près de Mexico, compte parmi les plus anciens restes humains jamais découverts en Mésoamérique. Il pourrait aider les chercheurs à mieux comprendre comment et quand les premiers humains ont peuplé le continent américain. Chaque nouvelle découverte de ce type permet d'affiner une histoire du peuplement encore très débattue.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/archeo-paleo/decouverte-au-mexique-d-un-chasseur-cueilleur-ayant-vecu-il-y-a-13-000-ans_196648?xtor=RSS-4"
+      }
+     ]
+    },
+    {
+     "title": "Des tombes royales mayas vieilles de 1 500 ans découvertes au Guatemala",
+     "summary": "Des fouilles menées dans la jungle du nord-est du Guatemala ont mis au jour plusieurs tombes royales mayas datant de plus de 1 500 ans. Ces vestiges exceptionnels témoignent de la richesse de cette civilisation précolombienne. Les archéologues espèrent qu'ils éclaireront l'organisation politique et les rites funéraires des élites mayas de l'époque.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/sciences/archeologie/au-guatemala-des-tombes-royales-mayas-datant-de-plus-de-1-500-ans-decouvertes-dans-la-jungle-20261203_7FVG3KAPX5DB7DP23KEAZLC6Y4/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "#1E46C8",
+   "items": [
+    {
+     "title": "Lycéens : des données volées chez le fournisseur des tablettes scolaires",
+     "summary": "Com Network, le prestataire qui gère les tablettes scolaires distribuées aux lycéens de la Région Sud, a été victime d'une cyberattaque. Des données d'élèves ont été dérobées, et la Région va porter plainte. Si votre enfant est concerné, soyez attentif aux messages suspects qui pourraient utiliser ces informations, et rappelez-lui de ne jamais communiquer ses identifiants.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/cyberattaque-paca-donnees-lyceens-fuite-fournisseur-tablettes-scolaires.html"
+      }
+     ]
+    },
+    {
+     "title": "Amazon commande 120 lancements pour concurrencer Starlink",
+     "summary": "Amazon a commandé jeudi à Blue Origin 120 lancements de sa fusée géante New Glenn pour déployer Amazon Leo, sa constellation de satellites d'accès à Internet. Le géant veut rattraper Starlink, le service de SpaceX déjà largement en tête. Un pari risqué : cette fusée n'a encore jamais décollé dans la configuration prévue. En Europe, Bruxelles réserve de son côté des fréquences à un acteur européen.",
+     "perspective": "Numerama souligne que la fusée concernée n'a jamais décollé : le calendrier de déploiement reste très incertain.",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/sciences/2391201-un-contrat-a-120-vols-et-une-fusee-geante-qui-na-jamais-decolle-le-pari-damazon-leo-pour-rattraper-starlink.html"
+      },
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/culture-tech/espace/3352679_leurope-veut-son-propre-reseau-satellite-pour-smartphones-avec-orange-et-freine-les-ambitions-de-starlink"
+      }
+     ]
+    },
+    {
+     "title": "Meta lance IRL, une application pour sortir de chez soi",
+     "summary": "Meta va lancer prochainement IRL, une nouvelle application distincte de Facebook. Elle doit permettre de découvrir des événements près de chez soi et de participer à des activités avec d'autres personnes. Une démarche surprenante pour un groupe dont les réseaux sociaux sont souvent accusés d'enfermer leurs utilisateurs derrière les écrans. Reste à voir si l'application trouvera son public.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/avec-cette-nouvelle-application-meta-veut-vous-faire-sortir-de-chez-vous.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "name": "Santé & bien-être",
+   "color": "#0E7C86",
+   "items": [
+    {
+     "title": "Grippe : deux régions en épidémie, il est encore temps de se vacciner",
+     "summary": "L'Île-de-France et les Hauts-de-France sont passés au stade épidémique de la grippe, et huit autres régions sont en pré-épidémie. Certains médecins redoutent une épidémie plus forte que l'an dernier. Il est encore possible de se faire vacciner, en pharmacie ou chez le médecin : le vaccin met environ deux semaines à être efficace, d'où l'intérêt de ne pas trop attendre avant les fêtes.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/societe/sante/grippe-deux-premieres-regions-francaises-passent-au-stade-epidemie-huit-autres-en-pre-epidemie-20261203_GNK4OGN7LNAVFDQ3ZULABUU6DU/"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/maladie/grippe/carte-visualisez-quelles-sont-les-premieres-regions-en-epidemie-de-grippe-ou-en-pre-epidemie_8312490.html#xtor=RSS-3-%5Bsante%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/vaccins/grippe-jusqu-a-quand-peut-on-se-faire-vacciner_8312802.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    },
+    {
+     "title": "Une protéine d'iguane contre les virus transmis par les moustiques",
+     "summary": "Des chercheurs ont découvert chez l'iguane une protéine jusqu'ici inconnue. Utilisée en laboratoire, elle a permis de bloquer des virus transmis par les moustiques, comme ceux de la dengue, de la fièvre jaune ou du chikungunya. Ces maladies progressent avec le réchauffement climatique, y compris en Europe. Cette piste reste au stade de la recherche, mais pourrait inspirer de nouveaux traitements.",
+     "perspective": "Résultats de laboratoire : aucun traitement n'est encore envisagé à court terme.",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://sante.lefigaro.fr/medecine/dengue-fievre-jaune-chikungunya-et-si-l-iguane-cachait-la-meilleure-arme-contre-les-virus-transmis-par-les-moustiques-20261203"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "#C0306A",
+   "items": [
+    {
+     "title": "Léon Marchand décroche un deuxième titre mondial avec un record du monde",
+     "summary": "Deux jours après son premier titre aux Mondiaux en petit bassin de Pékin, Léon Marchand a remporté le 200 m papillon en battant le record du monde de la distance. Le nageur français réalise un début de compétition exceptionnel, avec deux titres et deux records du monde. Il lui reste notamment le 400 m quatre nages, son épreuve fétiche, à disputer d'ici la fin de la semaine.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/03/leon-marchand-enchaine-avec-un-nouveau-titre-mondial-et-le-record-du-monde-sur-200-m-papillon-en-petit-bassin_6817875_3242.html"
+      }
+     ]
+    },
+    {
+     "title": "Handball : Estelle Nze Minko de retour pour l'Euro des Bleues",
+     "summary": "La liste de l'équipe de France féminine de handball pour l'Euro, qui se dispute du 3 au 20 décembre, a été dévoilée. Elle comporte peu de surprises, mais marque le retour de la cadre Estelle Nze Minko. Les Bleues, habituées des podiums, abordent la compétition rassurées par leur match nul face à l'Allemagne la semaine dernière.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/handball/euro-feminin-de-hand-nze-minko-de-retour-peu-de-surprises-le-groupe-des-bleues-devoile-20261203"
+      }
+     ]
+    },
+    {
+     "title": "Mort de Mitsuo Tsukahara, légende japonaise de la gymnastique",
+     "summary": "Le gymnaste japonais Mitsuo Tsukahara est mort à l'âge de 78 ans. Quintuple champion olympique, il a laissé son nom à une figure qu'il a inventée, le « Tsukahara », toujours réalisée aujourd'hui par les gymnastes du monde entier. Une trace durable dans l'histoire de ce sport, que les jeunes athlètes reproduisent en compétition sans toujours connaître son origine.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/autres-sports/gymnastique-le-japon-perd-son-champion-olympique-mitsuo-tsukahara-20261204"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture & sorties",
+   "color": "#A07400",
+   "items": [
+    {
+     "title": "Un tableau de Caillebotte classé trésor national rejoint le musée d'Orsay",
+     "summary": "« Boulevard vu d'en haut », l'une des œuvres les plus inventives du peintre impressionniste Gustave Caillebotte, rejoint les collections du musée d'Orsay. Classée trésor national, la toile a pu être acquise grâce au mécénat de la Société générale. Elle est exposée au moment où le musée célèbre ses 40 ans. Une raison de plus de s'y rendre pendant les fêtes.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2026/12/03/le-tableau-boulevard-vu-d-en-haut-de-caillebotte-tresor-national-expose-au-musee-d-orsay_6817950_3246.html"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/arts-expositions/un-vertigineux-tableau-de-gustave-caillebotte-rejoint-le-musee-d-orsay-20261203"
+      }
+     ]
+    },
+    {
+     "title": "Michel Polnareff sort un nouvel album et annonce ses adieux",
+     "summary": "Michel Polnareff publie un nouvel album, quatre ans après « Polnareff chante Polnareff », et annonce dans la foulée ses adieux à la scène. « Il faut savoir donner rendez-vous au public une dernière fois », explique le chanteur, figure majeure de la chanson française depuis les années 1960. Ses fans devraient avoir l'occasion de le voir une dernière fois en concert.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/culture/musiques/polnareff/entretien-il-faut-savoir-donner-rendez-vous-au-public-une-derniere-fois-michel-polnareff-sort-un-nouvel-album-et-annonce-ses-adieux-d211daf8-ef56-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonne",
+   "name": "Bonne nouvelle",
+   "color": "#E8590C",
+   "items": [
+    {
+     "title": "Téléthon : Romy, 15 ans, rencontre son idole Charles Leclerc",
+     "summary": "À la veille de la 40e édition du Téléthon, Romy, 15 ans, atteinte d'une maladie rare, a pu rencontrer son idole, le pilote de Formule 1 Charles Leclerc. « Je n'arrive plus à articuler », a-t-elle confié, émue. Né en 1987 alors que beaucoup pensaient qu'il ne marcherait jamais, le Téléthon a depuis financé des avancées majeures contre les maladies génétiques. Il revient ce week-end.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/je-n-arrive-plus-a-articuler-grace-au-telethon-elle-rencontre-son-idole-charles-leclerc_8313345.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/telethon/on-me-repetait-que-ca-ne-marcherait-jamais-on-vous-raconte-la-naissance-en-1987-du-telethon-qui-a-bien-failli-ne-jamais-voir-le-jour_8310732.html#xtor=RSS-3-[lestitres]"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
