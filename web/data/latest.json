@@ -1,64 +1,88 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T06:49+01:00",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T06:48+01:00",
  "reading_minutes": 8,
  "top": [
   {
-   "title": "La sonde Gaia dévoile la carte la plus précise de notre galaxie",
-   "summary": "La mission spatiale européenne Gaia a publié mercredi la première moitié de ses plus de dix ans d'observation de la Voie lactée. Sa carte recense la position, la distance et le mouvement de plus d'un milliard d'étoiles avec une précision inédite. Ces données, ouvertes à tous les chercheurs, permettent de mieux comprendre la formation et l'évolution de notre galaxie, et serviront aux astronomes pendant des décennies.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sciences/article/2026/12/03/grace-a-la-sonde-gaia-notre-propre-galaxie-comme-vous-ne-l-avez-jamais-vue_6817923_1650684.html"
-    }
-   ]
-  },
-  {
-   "title": "Air France-KLM change de nom et devient Aravel",
-   "summary": "Vingt-deux ans après sa création en 2004, le groupe Air France-KLM change de nom et devient Aravel Group. Objectif affiché : mieux grossir en accueillant d'autres compagnies. Pour les voyageurs, rien ne change : Air France et KLM conservent leur marque et leur identité propre. Le dirigeant canadien Ben Smith reste aux commandes du groupe jusqu'en 2030.",
+   "title": "Piratage du CHU de Bordeaux : près de 4 millions de personnes touchées",
+   "summary": "Le CHU de Bordeaux confirme que des données d'identité et de santé de près de 4 millions de personnes ont été dérobées lors de la cyberattaque de fin novembre, une estimation revue nettement à la hausse. Certaines ont été publiées sur Internet. L'hôpital a porté plainte. Si vous y avez été soigné, méfiez-vous des appels, SMS ou e-mails se réclamant de l'hôpital ou de l'Assurance maladie et ne donnez jamais vos coordonnées bancaires.",
    "perspective": "",
    "sources": [
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/economie/22-ans-apres-sa-creation-le-groupe-air-france-klm-rebaptise-aravel_8313027.html#xtor=RSS-3-%5Beconomie%5D"
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-donnees-de-pres-de-quatre-millions-de-personnes-concernees-par-le-piratage-du-chu-de-bordeaux-fin-novembre_8314320.html#xtor=RSS-3-%5Bsante%5D"
+    },
+    {
+     "name": "01net",
+     "url": "https://www.01net.com/actualites/cyberattaque-chu-bordeaux-donnees-patients-derobees-serie-noire-continue.html"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/police-justice/video-le-chu-de-bordeaux-porte-plainte-apres-une-cyberattaque-massive_VN-202612050112.html"
+    }
+   ]
+  },
+  {
+   "title": "Chiffrement et IA : le bitcoin chute, l'ANSSI appelle à renforcer les protections",
+   "summary": "Après une alerte des autorités américaines et des mises en garde de géants de la tech sur les risques que l'IA et l'informatique quantique font peser sur le chiffrement, le bitcoin est passé sous les 50 000 dollars vendredi, au plus bas depuis 2024. En France, l'ANSSI, l'agence chargée de la cybersécurité, juge « plus important que jamais » de renforcer le chiffrement des systèmes. Aucune attaque concrète n'a été démontrée à ce stade.",
+   "perspective": "Nature parle d'une semaine de « rumeurs » : la menace est jugée sérieuse à terme, mais pas immédiate. La chute du bitcoin reflète surtout l'inquiétude des investisseurs.",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/cryptomonnaies-en-forte-baisse-le-bitcoin-repasse-sous-les-50-000-dollars-pour-la-premiere-fois-depuis-2024-20261204"
+    },
+    {
+     "name": "Sciences et Avenir",
+     "url": "https://www.sciencesetavenir.fr/high-tech/l-alerte-sur-le-chiffrement-quantique-fait-trembler-le-marche-des-cryptomonnaies_196677?xtor=RSS-12"
+    },
+    {
+     "name": "01net",
+     "url": "https://www.01net.com/actualites/plus-important-que-jamais-face-a-lia-lanssi-appelle-la-france-a-blinder-son-chiffrement.html"
     },
     {
      "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/societes/ben-smith-reste-aux-commandes-d-air-france-klm-rebaptise-aravel-group-20261203"
-    }
-   ]
-  },
-  {
-   "title": "Un nouveau médicament contre le cancer du sein le plus fréquent",
-   "summary": "Un médicament appelé giredestrant provoque la destruction des récepteurs aux œstrogènes, une hormone qui alimente la croissance de la forme la plus courante de cancer du sein. Selon les résultats présentés par Nature, il aide à tenir ces tumeurs à distance. Ce type de traitement pourrait compléter l'hormonothérapie classique, pour réduire le risque de rechute chez de nombreuses patientes.",
-   "perspective": "Le résumé de Nature ne précise ni l'ampleur du bénéfice ni la date d'une éventuelle mise sur le marché en France.",
-   "sources": [
+     "url": "https://www.lefigaro.fr/secteur/high-tech/j-ai-tout-vendu-les-progres-de-l-ia-et-les-craintes-sur-la-securite-sement-la-panique-chez-les-detenteurs-de-cryptos-20261204"
+    },
     {
      "name": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03902-6"
+     "url": "https://www.nature.com/articles/d41586-026-03989-x"
     }
    ]
   },
   {
-   "title": "Free utilise vos données pour entraîner ses IA : comment refuser",
-   "summary": "À l'occasion de sa fusion avec Free Mobile, l'opérateur Free a discrètement mis à jour sa politique de confidentialité : il prévoit désormais d'utiliser certaines données de ses clients pour entraîner ses intelligences artificielles. Les abonnés disposent d'un délai limité pour s'y opposer. Si vous êtes client, connectez-vous à votre espace abonné pour exercer votre droit d'opposition avant la date limite.",
-   "perspective": "Une seule source (Frandroid) : vérifiez le délai exact et la procédure dans les communications officielles de Free.",
+   "title": "Le cannabis fumé classé « probablement cancérogène » par l'OMS",
+   "summary": "Le Centre international de recherche sur le cancer (CIRC), agence de l'OMS, a classé pour la première fois le cannabis fumé comme « probablement cancérogène » pour l'humain. Un groupe de 20 experts internationaux a analysé les études disponibles. Ce classement porte sur la force des preuves d'un lien avec le cancer, et non sur l'importance du risque. Il ne concerne pas les autres modes de consommation.",
+   "perspective": "« Probablement cancérogène » signifie que les preuves sont limitées chez l'humain : c'est un niveau de certitude, pas une mesure du danger.",
    "sources": [
     {
-     "name": "Frandroid",
-     "url": "https://www.frandroid.com/marques/free/3352723_free-entraine-ses-ia-avec-vos-donnees-sans-votre-accord-et-glisse-linfo-avec-votre-facture-voici-comment-sy-opposer"
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sante/fumer-du-cannabis-est-probablement-cancerogene-selon-une-etude-de-l-oms_8315280.html#xtor=RSS-3-%5Bsante%5D"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/sante/4267971-20261204-oui-fumer-cannabis-probablement-cancerogene-annoncent-20-experts-internationaux?at_medium=display&at_campaign=149"
+    }
+   ]
+  },
+  {
+   "title": "Maladie de Charcot : grâce à un implant cérébral, elle chante à nouveau",
+   "summary": "Une ancienne chanteuse de 58 ans atteinte de la maladie de Charcot, qui avait perdu l'usage de la parole, a pu chanter de nouveau grâce à un implant de 384 électrodes placé dans son cerveau. Le dispositif traduit son activité cérébrale en voix de synthèse. En entendant sa propre voix, elle a pleuré de joie. Une avancée prometteuse pour redonner la parole aux patients paralysés.",
+   "perspective": "Une seule patiente, dans un cadre expérimental : il faudra des années avant un usage plus large.",
+   "sources": [
+    {
+     "name": "Futura",
+     "url": "https://www.futura-sciences.com/sante/actualites/maladie-charcot-maladie-charcot-58-ans-cette-ancienne-chanteuse-reussi-chanter-nouveau-grace-implant-k8p9-139824/#xtor%3DRSS-8"
     }
    ]
   }
  ],
  "figure": {
-  "value": "581 €",
-  "explanation": "Le budget moyen que les Français prévoient de consacrer aux fêtes de Noël cette année, malgré les inquiétudes sur leur pouvoir d'achat.",
+  "value": "14 %",
+  "explanation": "La part des réparateurs automobiles formés à l'entretien des voitures électriques, alors que celles-ci sont désormais majoritaires dans les ventes de voitures neuves en France.",
   "sources": [
    {
     "name": "BFMTV",
-    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-pouvoir-d-achat-les-francais-adaptent-leur-menu-pour-le-reveillon_VN-202612040117.html"
+    "url": "https://www.bfmtv.com/auto/video-voitures-electriques-seuls-14-des-reparateurs-formes-pour-l-entretien_VN-202612050110.html"
    }
   ]
  },
@@ -69,35 +93,35 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Acheter un logement demande moins d'années de revenus qu'en 2022",
-     "summary": "Il ne faut plus que 4,1 années de revenus pour acheter un logement en France, contre 4,8 années en 2022. Une bonne nouvelle en apparence, grâce au recul des prix. Mais la réalité est moins réjouissante : la hausse des taux de crédit renchérit le coût total de l'emprunt, et l'accès à la propriété reste difficile pour de nombreux ménages, notamment les primo-accédants.",
-     "perspective": "",
+     "title": "Livret A, LEP : vers une hausse des taux en février",
+     "summary": "Actuellement à 1,7 %, le taux du Livret A devrait augmenter nettement au 1er février pour tenir compte du rebond de l'inflation. Le LEP, réservé aux ménages modestes, et d'autres placements d'épargne réglementée devraient suivre. Le montant exact sera fixé en janvier. Si vous êtes éligible au LEP, mieux rémunéré, vérifiez vos droits auprès de votre banque.",
+     "perspective": "Il s'agit d'une prévision : le nouveau taux ne sera officiel qu'après l'annonce de janvier.",
      "sources": [
       {
        "name": "BFMTV",
-       "url": "https://www.bfmtv.com/immobilier/credit-emprunt/il-ne-faut-plus-que-4-1-annees-de-revenus-pour-acheter-un-logement-contre-4-8-en-2022-une-bonne-nouvelle-apparente-qui-cache-une-realite-bien-moins-rejouissante_AN-202612040107.html"
+       "url": "https://www.bfmtv.com/economie/video-livret-a-lep-pel-vers-une-hausse-des-taux-de-l-epargne-reglementee-en-2027_VN-202612050118.html"
       }
      ]
     },
     {
-     "title": "Biens saisis aux criminels : de vraies bonnes affaires aux enchères ?",
-     "summary": "Montres, sacs de luxe, voitures haut de gamme : l'État revend régulièrement aux enchères les biens saisis à des criminels. Ces ventes, ouvertes à tous, attirent de nombreux curieux en quête de bonnes affaires. Mais les prix montent souvent vite. Avant d'enchérir, fixez-vous un plafond, examinez le lot lors de l'exposition et n'oubliez pas les frais qui s'ajoutent au prix d'adjudication.",
+     "title": "Les frais bancaires vont baisser en 2027",
+     "summary": "Bonne nouvelle pour les clients : les frais bancaires vont globalement baisser en 2027, selon un classement publié par Ouest-France. Les écarts restent importants entre établissements : banques en ligne comme BoursoBank ou Revolut, et réseaux traditionnels comme La Banque Postale. Comparer les tarifs de sa banque avec ceux de la concurrence peut permettre d'économiser plusieurs dizaines d'euros par an.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/economie/banques-finance/la-banque-postale-boursobank-revolut-quelles-sont-les-banques-les-moins-cheres-decouvrez-le-classement-pour-2027-2fc376a0-efcc-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "title": "Lactalis augmente le prix du lait payé aux éleveurs",
+     "summary": "Le groupe laitier Lactalis va revaloriser une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027. L'augmentation atteint 14,30 euros pour 1 000 litres de lait. Une hausse attendue par les producteurs, qui font face à des coûts de production élevés, au moment où s'ouvrent les négociations annuelles entre industriels et distributeurs.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/voitures-sacs-bijoux-de-luxe-les-biens-saisis-aux-criminels-sont-ils-de-bonnes-affaires-pour-les-acheteurs_8312979.html#xtor=RSS-3-%5Beconomie%5D"
-      }
-     ]
-    },
-    {
-     "title": "Livret LDDS : la moitié des banques ne respectent pas leurs obligations",
-     "summary": "Le livret de développement durable et solidaire (LDDS) doit en principe financer la transition énergétique et l'économie sociale et solidaire. Selon une analyse du Figaro, la moitié des banques ne respectent pas les obligations liées à ce placement et aucun contrôle n'est exercé par les régulateurs. Votre épargne reste garantie, mais son utilisation est peu transparente.",
-     "perspective": "Analyse d'une seule source : les banques concernées et les régulateurs n'ont pas encore réagi.",
-     "sources": [
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/economie/aucun-controle-n-est-exerce-par-les-regulateurs-la-moitie-des-banques-ne-respectent-pas-les-obligations-du-ldds-20261203"
+       "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     }
@@ -109,39 +133,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Le phénomène El Niño actuel est le plus puissant jamais observé",
-     "summary": "L'épisode El Niño en cours, qui a commencé en 2026, est le plus puissant jamais mesuré et devrait se prolonger au moins jusqu'au printemps. En France, Météo-France dresse le bilan d'une année 2026 marquée par une température moyenne inédite, une sécheresse extrême et des incendies généralisés. Ce réchauffement périodique du Pacifique s'ajoute au changement climatique de fond.",
-     "perspective": "RFI évoque une durée « au moins jusqu'en mars » puis « jusqu'en mai » : la date de fin reste incertaine.",
+     "title": "La supernova de Tycho, observée en 1572, filmée aujourd'hui",
+     "summary": "Il y a plus de quatre siècles et demi, en 1572, l'explosion d'une étoile avait stupéfié les astronomes, dont le Danois Tycho Brahe. Aujourd'hui, les chercheurs parviennent à filmer l'évolution de ses restes, un nuage de gaz en expansion. Ces images permettent d'observer en direct comment la matière éjectée par l'explosion se propage dans l'espace et enrichit la galaxie en éléments chimiques.",
+     "perspective": "",
      "sources": [
       {
-       "name": "RFI",
-       "url": "https://www.rfi.fr/fr/environnement/20261203-le-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-en-cours-est-le-plus-puissant-jamais-observ%C3%A9-et-devrait-perdurer-jusqu-en-mai"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/crise-climatique/temperature-inedite-secheresse-extreme-incendies-generalises-meteo-france-dresse-le-bilan-climatique-de-l-annee-2026_8312478.html#xtor=RSS-3-[lestitres]"
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-il-y-quatre-siecles-demi-explosion-etoile-stupefiait-astronomes-aujourdhui-ils-filment-139869/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "Yotzin, l'un des plus anciens habitants des Amériques",
-     "summary": "Un squelette baptisé Yotzin, mis au jour près de Mexico, compte parmi les plus anciens restes humains jamais découverts en Mésoamérique. Il pourrait aider les chercheurs à mieux comprendre comment et quand les premiers humains ont peuplé le continent américain. Chaque nouvelle découverte de ce type permet d'affiner une histoire du peuplement encore très débattue.",
-     "perspective": "",
+     "title": "Vieillissement : la mémoire décline de moins en moins vite",
+     "summary": "Selon une étude, les générations plus récentes atteignent le troisième âge avec une meilleure mémoire que leurs aînés, et celle-ci se dégrade ensuite plus lentement. Des facteurs comme le niveau d'études, la santé ou un mode de vie plus stimulant pourraient expliquer cette évolution. Une bonne nouvelle, qui rappelle l'intérêt de rester actif intellectuellement et physiquement en vieillissant.",
+     "perspective": "Les causes avancées sont des hypothèses : l'étude constate une tendance sans en démontrer l'origine.",
      "sources": [
       {
        "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/archeo-paleo/decouverte-au-mexique-d-un-chasseur-cueilleur-ayant-vecu-il-y-a-13-000-ans_196648?xtor=RSS-4"
+       "url": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16"
       }
      ]
     },
     {
-     "title": "Des tombes royales mayas vieilles de 1 500 ans découvertes au Guatemala",
-     "summary": "Des fouilles menées dans la jungle du nord-est du Guatemala ont mis au jour plusieurs tombes royales mayas datant de plus de 1 500 ans. Ces vestiges exceptionnels témoignent de la richesse de cette civilisation précolombienne. Les archéologues espèrent qu'ils éclaireront l'organisation politique et les rites funéraires des élites mayas de l'époque.",
+     "title": "Poêles à bois modernes : la pollution intérieure n'a pas disparu",
+     "summary": "Des foyers qui pensaient réduire la pollution en installant un poêle à bois moderne dit « haute performance » ont été équipés de capteurs. Résultat : la qualité de l'air dans le salon reste dégradée, notamment lors de l'allumage et du rechargement. Pour limiter les particules fines, utilisez un bois bien sec, aérez la pièce et faites entretenir l'appareil régulièrement.",
      "perspective": "",
      "sources": [
       {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/sciences/archeologie/au-guatemala-des-tombes-royales-mayas-datant-de-plus-de-1-500-ans-decouvertes-dans-la-jungle-20261203_7FVG3KAPX5DB7DP23KEAZLC6Y4/"
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/maison/actualites/chauffage-bois-ils-pensaient-avoir-reduit-pollution-installant-poeles-bois-modernes-capteurs-revelent-ce-passe-reellement-leur-salon-139857/#xtor%3DRSS-8"
       }
      ]
     }
@@ -153,39 +173,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Lycéens : des données volées chez le fournisseur des tablettes scolaires",
-     "summary": "Com Network, le prestataire qui gère les tablettes scolaires distribuées aux lycéens de la Région Sud, a été victime d'une cyberattaque. Des données d'élèves ont été dérobées, et la Région va porter plainte. Si votre enfant est concerné, soyez attentif aux messages suspects qui pourraient utiliser ces informations, et rappelez-lui de ne jamais communiquer ses identifiants.",
+     "title": "Chrome : Google corrige 229 failles d'un coup",
+     "summary": "Google déploie une nouvelle mise à jour de sécurité de son navigateur Chrome, qui corrige 229 failles en une seule fois. Une salve exceptionnelle, à l'heure où les outils d'intelligence artificielle détectent les vulnérabilités en nombre. Pour être protégé, vérifiez que Chrome est à jour : menu, puis « Aide » et « À propos de Google Chrome », et redémarrez le navigateur si une mise à jour est proposée.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/cyberattaque-paca-donnees-lyceens-fuite-fournisseur-tablettes-scolaires.html"
+       "url": "https://www.01net.com/actualites/229-failles-chrome-google-colmate-nouveau-montagne-vulnerabilites.html"
       }
      ]
     },
     {
-     "title": "Amazon commande 120 lancements pour concurrencer Starlink",
-     "summary": "Amazon a commandé jeudi à Blue Origin 120 lancements de sa fusée géante New Glenn pour déployer Amazon Leo, sa constellation de satellites d'accès à Internet. Le géant veut rattraper Starlink, le service de SpaceX déjà largement en tête. Un pari risqué : cette fusée n'a encore jamais décollé dans la configuration prévue. En Europe, Bruxelles réserve de son côté des fréquences à un acteur européen.",
-     "perspective": "Numerama souligne que la fusée concernée n'a jamais décollé : le calendrier de déploiement reste très incertain.",
+     "title": "Non, les virements bancaires ne seront pas bloqués à Noël",
+     "summary": "Comme chaque année, des messages alarmistes circulent sur les réseaux sociaux annonçant des virements bancaires « impossibles » pendant les fêtes. C'est faux. Les virements classiques peuvent seulement prendre un jour de plus les jours fériés, comme le 25 décembre et le 1er janvier, tandis que les virements instantanés fonctionnent en permanence. Pas d'inquiétude pour vos paiements de fin d'année.",
+     "perspective": "",
      "sources": [
       {
        "name": "Numerama",
-       "url": "https://www.numerama.com/sciences/2391201-un-contrat-a-120-vols-et-une-fusee-geante-qui-na-jamais-decolle-le-pari-damazon-leo-pour-rattraper-starlink.html"
-      },
-      {
-       "name": "Frandroid",
-       "url": "https://www.frandroid.com/culture-tech/espace/3352679_leurope-veut-son-propre-reseau-satellite-pour-smartphones-avec-orange-et-freine-les-ambitions-de-starlink"
+       "url": "https://www.numerama.com/tech/2392269-ne-vous-laissez-pas-avoir-par-les-reseaux-sociaux-vous-pourrez-faire-des-virements-a-noel.html"
       }
      ]
     },
     {
-     "title": "Meta lance IRL, une application pour sortir de chez soi",
-     "summary": "Meta va lancer prochainement IRL, une nouvelle application distincte de Facebook. Elle doit permettre de découvrir des événements près de chez soi et de participer à des activités avec d'autres personnes. Une démarche surprenante pour un groupe dont les réseaux sociaux sont souvent accusés d'enfermer leurs utilisateurs derrière les écrans. Reste à voir si l'application trouvera son public.",
+     "title": "Jouets connectés : les précautions avant de les offrir",
+     "summary": "Peluches interactives, robots parlants : les jouets connectés, équipés de caméras, de micros et d'assistants, envahissent les rayons de Noël. Ils peuvent collecter des données sur les enfants. Avant d'en offrir un, vérifiez la réputation du fabricant, la politique de données, la possibilité de couper micro et caméra, et installez les mises à jour. Changez le mot de passe par défaut dès la mise en service.",
      "perspective": "",
      "sources": [
       {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/avec-cette-nouvelle-application-meta-veut-vous-faire-sortir-de-chez-vous.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/secteur/high-tech/peluche-interactive-robot-parlant-quelles-precautions-prendre-avant-d-offrir-un-jouet-connecte-pour-noel-20261204"
       }
      ]
     }
@@ -197,32 +213,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Grippe : deux régions en épidémie, il est encore temps de se vacciner",
-     "summary": "L'Île-de-France et les Hauts-de-France sont passés au stade épidémique de la grippe, et huit autres régions sont en pré-épidémie. Certains médecins redoutent une épidémie plus forte que l'an dernier. Il est encore possible de se faire vacciner, en pharmacie ou chez le médecin : le vaccin met environ deux semaines à être efficace, d'où l'intérêt de ne pas trop attendre avant les fêtes.",
-     "perspective": "",
+     "title": "Migraine : un nouvel espoir pour les patients sans traitement efficace",
+     "summary": "En France, près de 10 millions de personnes souffrent de migraine, et certaines ne répondent à aucun traitement. Au CHU de Clermont-Ferrand, un essai clinique teste une nouvelle approche pour ces patients en impasse thérapeutique. Les premiers résultats suscitent de l'espoir. Si vos migraines sont fréquentes et résistent aux traitements, parlez-en à votre médecin, qui peut vous orienter vers un centre spécialisé.",
+     "perspective": "Essai en cours : l'efficacité devra être confirmée avant toute généralisation.",
      "sources": [
       {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/societe/sante/grippe-deux-premieres-regions-francaises-passent-au-stade-epidemie-huit-autres-en-pre-epidemie-20261203_GNK4OGN7LNAVFDQ3ZULABUU6DU/"
-      },
-      {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/maladie/grippe/carte-visualisez-quelles-sont-les-premieres-regions-en-epidemie-de-grippe-ou-en-pre-epidemie_8312490.html#xtor=RSS-3-%5Bsante%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/vaccins/grippe-jusqu-a-quand-peut-on-se-faire-vacciner_8312802.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/sante/migraine-un-nouvel-espoir-de-guerison-pour-les-patients-qui-ne-repondent-a-aucun-traitement_8315355.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     },
     {
-     "title": "Une protéine d'iguane contre les virus transmis par les moustiques",
-     "summary": "Des chercheurs ont découvert chez l'iguane une protéine jusqu'ici inconnue. Utilisée en laboratoire, elle a permis de bloquer des virus transmis par les moustiques, comme ceux de la dengue, de la fièvre jaune ou du chikungunya. Ces maladies progressent avec le réchauffement climatique, y compris en Europe. Cette piste reste au stade de la recherche, mais pourrait inspirer de nouveaux traitements.",
-     "perspective": "Résultats de laboratoire : aucun traitement n'est encore envisagé à court terme.",
+     "title": "Le « syndrome du sapin de Noël », une allergie méconnue",
+     "summary": "Moisissures, pollens, résines ou produits traités : le sapin de Noël peut provoquer des allergies, voire des crises d'asthme chez les personnes sensibles. On parle de « syndrome du sapin de Noël ». Pour limiter les risques, secouez et laissez sécher le sapin à l'extérieur avant de l'installer, aérez régulièrement la pièce et évitez de le garder trop longtemps.",
+     "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://sante.lefigaro.fr/medecine/dengue-fievre-jaune-chikungunya-et-si-l-iguane-cachait-la-meilleure-arme-contre-les-virus-transmis-par-les-moustiques-20261203"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/le-syndrome-du-sapin-de-noel_8314545.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
@@ -234,35 +242,51 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Léon Marchand décroche un deuxième titre mondial avec un record du monde",
-     "summary": "Deux jours après son premier titre aux Mondiaux en petit bassin de Pékin, Léon Marchand a remporté le 200 m papillon en battant le record du monde de la distance. Le nageur français réalise un début de compétition exceptionnel, avec deux titres et deux records du monde. Il lui reste notamment le 400 m quatre nages, son épreuve fétiche, à disputer d'ici la fin de la semaine.",
+     "title": "Ligue 1 : le PSG enchaîne une dixième victoire de suite",
+     "summary": "Le PSG s'est imposé 2-0 à Toulouse vendredi soir, malgré l'expulsion de Mayulu. C'est sa dixième victoire consécutive en championnat. Leader incontesté, le champion de France en titre pourrait encore creuser l'écart en tête de la Ligue 1. L'entraîneur Luis Enrique s'est félicité du positionnement d'Ousmane Dembélé, qui rend son équipe « imprévisible ».",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sport/article/2026/12/03/leon-marchand-enchaine-avec-un-nouveau-titre-mondial-et-le-record-du-monde-sur-200-m-papillon-en-petit-bassin_6817875_3242.html"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-se-promene-a-toulouse-et-enchaine-un-dixieme-succes-en-ligue-1_8315430.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-malgre-l-expulsion-de-mayulu-le-psg-recu-10-sur-10-a-toulouse-20261204"
+      },
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/sport/football/ligue-1/4267934-20261204-direct-toulouse-fc-psg-parisiens-voyage-stadium-maintenir-ecart-tete-suivez-match-20h30?at_medium=display&at_campaign=149"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-1/toulouse-psg-c-est-ca-qui-nous-rend-imprevisibles-pour-nos-adversaires-luis-enrique-evoque-le-positionnement-de-dembele-20261205"
       }
      ]
     },
     {
-     "title": "Handball : Estelle Nze Minko de retour pour l'Euro des Bleues",
-     "summary": "La liste de l'équipe de France féminine de handball pour l'Euro, qui se dispute du 3 au 20 décembre, a été dévoilée. Elle comporte peu de surprises, mais marque le retour de la cadre Estelle Nze Minko. Les Bleues, habituées des podiums, abordent la compétition rassurées par leur match nul face à l'Allemagne la semaine dernière.",
+     "title": "Ski : Cyprien Sarrazin abandonne pour son retour en Coupe du monde",
+     "summary": "Deux ans après sa terrible chute de Bormio, le skieur français Cyprien Sarrazin, 32 ans, a enfin fait son retour en compétition vendredi, lors de la descente de Beaver Creek, aux États-Unis. Mais il s'est fait peur et a abandonné en cours de course. Un retour difficile, mais un premier pas symbolique après une si longue convalescence.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/handball/euro-feminin-de-hand-nze-minko-de-retour-peu-de-surprises-le-groupe-des-bleues-devoile-20261203"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/deux-ans-apres-sa-terrible-chute-cyprien-sarrazin-se-fait-peur-pour-son-retour-et-abandonne-la-descente-de-beaver-creek_8313003.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     },
     {
-     "title": "Mort de Mitsuo Tsukahara, légende japonaise de la gymnastique",
-     "summary": "Le gymnaste japonais Mitsuo Tsukahara est mort à l'âge de 78 ans. Quintuple champion olympique, il a laissé son nom à une figure qu'il a inventée, le « Tsukahara », toujours réalisée aujourd'hui par les gymnastes du monde entier. Une trace durable dans l'histoire de ce sport, que les jeunes athlètes reproduisent en compétition sans toujours connaître son origine.",
+     "title": "JO d'hiver 2030 : trois épreuves déplacées pour protéger la nature",
+     "summary": "Les épreuves de ski de bosses, de saut acrobatique et de big air des Jeux olympiques d'hiver 2030 devaient se tenir à Serre Chevalier, sur la piste de la Casse du Bœuf. Elles vont être relocalisées pour des raisons environnementales, le site abritant des espèces protégées. Le nouveau lieu reste à déterminer par les organisateurs.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/autres-sports/gymnastique-le-japon-perd-son-champion-olympique-mitsuo-tsukahara-20261204"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/les-jeux-olympiques/alpes-francaises-2030/les-epreuves-de-ski-de-bosses-saut-acrobatique-et-big-air-des-jo-2030-relocalisees-pour-raisons-environnementales_8315037.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/sports/jeux-olympiques/jo-dhiver-2030-des-epreuves-menacant-des-especes-protegees-vont-etre-relocalisees-20261204_WTEH35B7IFHL7BIIH35CZKNVTI/"
       }
      ]
     }
@@ -274,28 +298,28 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Un tableau de Caillebotte classé trésor national rejoint le musée d'Orsay",
-     "summary": "« Boulevard vu d'en haut », l'une des œuvres les plus inventives du peintre impressionniste Gustave Caillebotte, rejoint les collections du musée d'Orsay. Classée trésor national, la toile a pu être acquise grâce au mécénat de la Société générale. Elle est exposée au moment où le musée célèbre ses 40 ans. Une raison de plus de s'y rendre pendant les fêtes.",
+     "title": "La Fête des lumières illumine Lyon jusqu'à mardi",
+     "summary": "La 27e édition de la Fête des lumières de Lyon débute ce samedi soir et se poursuit jusqu'au mardi 8 décembre. Projections monumentales, installations lumineuses et animations transforment la ville pendant quatre soirs. Cette année, une attention particulière est portée à l'accessibilité du festival. Pensez aux transports en commun, très sollicités pendant l'événement.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/culture/article/2026/12/03/le-tableau-boulevard-vu-d-en-haut-de-caillebotte-tresor-national-expose-au-musee-d-orsay_6817950_3246.html"
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/diaporama/diaporama-4267997-images-illuminations-27e-edition-fete-lumieres-lyon-exclusivite?at_medium=display&at_campaign=149"
       },
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/arts-expositions/un-vertigineux-tableau-de-gustave-caillebotte-rejoint-le-musee-d-orsay-20261203"
+       "name": "Libération",
+       "url": "https://www.liberation.fr/forums/fete-des-lumieres-a-lyon-romain-tamayo-et-emma-clerc-gagnoux-pour-le-festif-inclusif-20261204_FPWUKTGGCVFU5B5BSUUPUPHMNQ/"
       }
      ]
     },
     {
-     "title": "Michel Polnareff sort un nouvel album et annonce ses adieux",
-     "summary": "Michel Polnareff publie un nouvel album, quatre ans après « Polnareff chante Polnareff », et annonce dans la foulée ses adieux à la scène. « Il faut savoir donner rendez-vous au public une dernière fois », explique le chanteur, figure majeure de la chanson française depuis les années 1960. Ses fans devraient avoir l'occasion de le voir une dernière fois en concert.",
+     "title": "Une soupière Louis XV vendue 14,5 millions d'euros",
+     "summary": "Une soupière en argent commandée dans la première moitié du XVIIIe siècle par un duc anglais à l'orfèvre Juste-Aurèle Meissonnier a été adjugée 14,5 millions d'euros aux enchères. Un record dans sa catégorie. Cet objet d'exception illustre le style rocaille, qui a marqué les arts décoratifs sous Louis XV, et l'engouement persistant des collectionneurs pour ces pièces rarissimes.",
      "perspective": "",
      "sources": [
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/culture/musiques/polnareff/entretien-il-faut-savoir-donner-rendez-vous-au-public-une-derniere-fois-michel-polnareff-sort-un-nouvel-album-et-annonce-ses-adieux-d211daf8-ef56-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/culture/encheres/une-soupiere-louis-xv-s-envole-a-14-5-millions-d-euros-un-record-dans-sa-categorie-20261204"
       }
      ]
     }
@@ -307,17 +331,21 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Téléthon : Romy, 15 ans, rencontre son idole Charles Leclerc",
-     "summary": "À la veille de la 40e édition du Téléthon, Romy, 15 ans, atteinte d'une maladie rare, a pu rencontrer son idole, le pilote de Formule 1 Charles Leclerc. « Je n'arrive plus à articuler », a-t-elle confié, émue. Né en 1987 alors que beaucoup pensaient qu'il ne marcherait jamais, le Téléthon a depuis financé des avancées majeures contre les maladies génétiques. Il revient ce week-end.",
+     "title": "Armand, premier « bébé-bulle » guéri grâce au Téléthon, témoigne",
+     "summary": "Il y a 25 ans, Armand était l'un des « bébés-bulles », ces enfants privés de défenses immunitaires qui devaient vivre à l'abri de tout microbe. Grâce à la thérapie génique financée par le Téléthon, il a été guéri. « Ça m'a sauvé la vie », témoigne-t-il. Le Téléthon fête ses 40 ans ce week-end, avec le chanteur Patrick Fiori comme parrain.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/je-n-arrive-plus-a-articuler-grace-au-telethon-elle-rencontre-son-idole-charles-leclerc_8313345.html#xtor=RSS-3-%5Bsports%5D"
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/sante/video-ca-m-a-sauve-la-vie-le-temoignage-d-armand-premier-bebe-bulle-gueri-grace-au-telethon-il-y-a-25-ans_VN-202612050114.html"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://sante.lefigaro.fr/medecine/mes-parents-ne-pouvaient-me-toucher-qu-avec-des-gants-armand-jules-raphael-ces-enfants-que-la-revolution-genetique-a-sauves-20261204"
       },
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/telethon/on-me-repetait-que-ca-ne-marcherait-jamais-on-vous-raconte-la-naissance-en-1987-du-telethon-qui-a-bien-failli-ne-jamais-voir-le-jour_8310732.html#xtor=RSS-3-[lestitres]"
+       "url": "https://www.franceinfo.fr/societe/telethon/c-est-quelqu-un-d-apprecie-patrick-fiori-parrain-du-40e-telethon-une-evidence-pour-de-nombreux-francais_8315088.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
