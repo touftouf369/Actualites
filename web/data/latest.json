@@ -1,88 +1,80 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-05T06:48+01:00",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T06:49+01:00",
  "reading_minutes": 8,
  "top": [
   {
-   "title": "Piratage du CHU de Bordeaux : près de 4 millions de personnes touchées",
-   "summary": "Le CHU de Bordeaux confirme que des données d'identité et de santé de près de 4 millions de personnes ont été dérobées lors de la cyberattaque de fin novembre, une estimation revue nettement à la hausse. Certaines ont été publiées sur Internet. L'hôpital a porté plainte. Si vous y avez été soigné, méfiez-vous des appels, SMS ou e-mails se réclamant de l'hôpital ou de l'Assurance maladie et ne donnez jamais vos coordonnées bancaires.",
+   "title": "Léon Marchand : quatre courses, quatre records du monde à Pékin",
+   "summary": "Léon Marchand a remporté samedi le 400 m quatre nages aux championnats du monde en petit bassin de Pékin, en battant une nouvelle fois le record du monde. Le nageur toulousain signe ainsi un quatrième record du monde en quatre courses, après ses titres sur 200 m quatre nages et 200 m papillon. Le même jour, Maxime Grousset a été sacré champion du monde du 100 m papillon, son premier titre mondial en bassin de 25 mètres.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/leon-marchand-entre-encore-un-peu-plus-dans-l-histoire-de-la-natation-aux-mondiaux-de-natation-a-pekin_8316561.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/05/maxime-grousset-sacre-champion-du-monde-du-100-m-papillon-en-petit-bassin_6818554_3242.html"
+    }
+   ]
+  },
+  {
+   "title": "Téléthon : 83,8 millions d'euros de promesses de dons pour la 40e édition",
+   "summary": "La 40e édition du Téléthon a récolté près de 84 millions d'euros de promesses de dons, un montant similaire à celui de l'an dernier. Le chanteur Jean-Jacques Goldman a fait une apparition surprise en visioconférence et a offert l'un de ses Grammy Awards pour la tombola. Il est encore possible de donner jusqu'au 11 décembre, en appelant le 3637 ou sur le site telethon.fr.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/actualite-france/telethon-83-8-millions-d-euros-de-promesses-de-dons-pour-la-40e-edition-20261206"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sante/article/2026/12/05/telethon-2026-jean-jacques-goldman-fait-une-apparition-surprise-et-offre-son-grammy-award-a-la-tombola_6818549_1651302.html"
+    }
+   ]
+  },
+  {
+   "title": "F1 : Isack Hadjar signe la première pole position de sa carrière",
+   "summary": "Le jeune pilote français Isack Hadjar, de l'écurie Red Bull, a décroché samedi à Abu Dhabi la première pole position de sa carrière en Formule 1. Il s'élancera donc en tête du dernier Grand Prix de la saison, ce dimanche. Une performance qui confirme la progression rapide de ce pilote, considéré comme l'un des grands espoirs du sport automobile français.",
    "perspective": "",
    "sources": [
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-donnees-de-pres-de-quatre-millions-de-personnes-concernees-par-le-piratage-du-chu-de-bordeaux-fin-novembre_8314320.html#xtor=RSS-3-%5Bsante%5D"
+     "url": "https://www.franceinfo.fr/sports/auto-moto/formule-1/le-francais-isack-hadjar-signe-a-abu-dhabi-la-premiere-pole-position-de-sa-carriere-en-formule-1_8316282.html#xtor=RSS-3-%5Bsports%5D"
     },
     {
-     "name": "01net",
-     "url": "https://www.01net.com/actualites/cyberattaque-chu-bordeaux-donnees-patients-derobees-serie-noire-continue.html"
-    },
-    {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/police-justice/video-le-chu-de-bordeaux-porte-plainte-apres-une-cyberattaque-massive_VN-202612050112.html"
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/sport/formule-1/f1-a-quelle-heure-et-sur-quelle-chaine-tv-voir-le-grand-prix-dabu-dhabi-avec-isack-hadjar-en-pole-position-19cad02c-f0c7-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
     }
    ]
   },
   {
-   "title": "Chiffrement et IA : le bitcoin chute, l'ANSSI appelle à renforcer les protections",
-   "summary": "Après une alerte des autorités américaines et des mises en garde de géants de la tech sur les risques que l'IA et l'informatique quantique font peser sur le chiffrement, le bitcoin est passé sous les 50 000 dollars vendredi, au plus bas depuis 2024. En France, l'ANSSI, l'agence chargée de la cybersécurité, juge « plus important que jamais » de renforcer le chiffrement des systèmes. Aucune attaque concrète n'a été démontrée à ce stade.",
-   "perspective": "Nature parle d'une semaine de « rumeurs » : la menace est jugée sérieuse à terme, mais pas immédiate. La chute du bitcoin reflète surtout l'inquiétude des investisseurs.",
+   "title": "L'extinction d'espèces en cours est la deuxième plus rapide de l'histoire",
+   "summary": "Selon une étude rapportée par RFI, la disparition d'espèces causée par les activités humaines se déroule à un rythme plus rapide que la plupart des grandes extinctions de masse qu'a connues la Terre. Elle serait la deuxième plus rapide de l'histoire de la planète. Un constat qui souligne l'urgence de protéger les espèces menacées et leurs milieux naturels.",
+   "perspective": "Une seule source (RFI), qui ne détaille pas la méthode de comparaison avec les extinctions passées.",
    "sources": [
     {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/secteur/high-tech/cryptomonnaies-en-forte-baisse-le-bitcoin-repasse-sous-les-50-000-dollars-pour-la-premiere-fois-depuis-2024-20261204"
-    },
-    {
-     "name": "Sciences et Avenir",
-     "url": "https://www.sciencesetavenir.fr/high-tech/l-alerte-sur-le-chiffrement-quantique-fait-trembler-le-marche-des-cryptomonnaies_196677?xtor=RSS-12"
-    },
-    {
-     "name": "01net",
-     "url": "https://www.01net.com/actualites/plus-important-que-jamais-face-a-lia-lanssi-appelle-la-france-a-blinder-son-chiffrement.html"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/secteur/high-tech/j-ai-tout-vendu-les-progres-de-l-ia-et-les-craintes-sur-la-securite-sement-la-panique-chez-les-detenteurs-de-cryptos-20261204"
-    },
-    {
-     "name": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03989-x"
-    }
-   ]
-  },
-  {
-   "title": "Le cannabis fumé classé « probablement cancérogène » par l'OMS",
-   "summary": "Le Centre international de recherche sur le cancer (CIRC), agence de l'OMS, a classé pour la première fois le cannabis fumé comme « probablement cancérogène » pour l'humain. Un groupe de 20 experts internationaux a analysé les études disponibles. Ce classement porte sur la force des preuves d'un lien avec le cancer, et non sur l'importance du risque. Il ne concerne pas les autres modes de consommation.",
-   "perspective": "« Probablement cancérogène » signifie que les preuves sont limitées chez l'humain : c'est un niveau de certitude, pas une mesure du danger.",
-   "sources": [
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/fumer-du-cannabis-est-probablement-cancerogene-selon-une-etude-de-l-oms_8315280.html#xtor=RSS-3-%5Bsante%5D"
-    },
-    {
-     "name": "20 Minutes",
-     "url": "https://www.20minutes.fr/sante/4267971-20261204-oui-fumer-cannabis-probablement-cancerogene-annoncent-20-experts-internationaux?at_medium=display&at_campaign=149"
-    }
-   ]
-  },
-  {
-   "title": "Maladie de Charcot : grâce à un implant cérébral, elle chante à nouveau",
-   "summary": "Une ancienne chanteuse de 58 ans atteinte de la maladie de Charcot, qui avait perdu l'usage de la parole, a pu chanter de nouveau grâce à un implant de 384 électrodes placé dans son cerveau. Le dispositif traduit son activité cérébrale en voix de synthèse. En entendant sa propre voix, elle a pleuré de joie. Une avancée prometteuse pour redonner la parole aux patients paralysés.",
-   "perspective": "Une seule patiente, dans un cadre expérimental : il faudra des années avant un usage plus large.",
-   "sources": [
-    {
-     "name": "Futura",
-     "url": "https://www.futura-sciences.com/sante/actualites/maladie-charcot-maladie-charcot-58-ans-cette-ancienne-chanteuse-reussi-chanter-nouveau-grace-implant-k8p9-139824/#xtor%3DRSS-8"
+     "name": "RFI",
+     "url": "https://www.rfi.fr/fr/environnement/20261205-l-extinction-de-masse-en-cours-caus%C3%A9e-par-l-humain-est-la-deuxi%C3%A8me-plus-rapide-de-l-histoire-de-la-terre"
     }
    ]
   }
  ],
  "figure": {
-  "value": "14 %",
-  "explanation": "La part des réparateurs automobiles formés à l'entretien des voitures électriques, alors que celles-ci sont désormais majoritaires dans les ventes de voitures neuves en France.",
+  "value": "1 par semaine",
+  "explanation": "Le nombre de personnes qui meurent en France après être restées bloquées dans une voiture tombée à l'eau, selon la Sécurité routière, qui lance une campagne de prévention.",
   "sources": [
    {
     "name": "BFMTV",
-    "url": "https://www.bfmtv.com/auto/video-voitures-electriques-seuls-14-des-reparateurs-formes-pour-l-entretien_VN-202612050110.html"
+    "url": "https://www.bfmtv.com/societe/video-voitures-tombees-dans-l-eau-la-securite-routiere-lance-une-campagne-de-prevention_VN-202612060070.html"
    }
   ]
  },
@@ -93,35 +85,35 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Livret A, LEP : vers une hausse des taux en février",
-     "summary": "Actuellement à 1,7 %, le taux du Livret A devrait augmenter nettement au 1er février pour tenir compte du rebond de l'inflation. Le LEP, réservé aux ménages modestes, et d'autres placements d'épargne réglementée devraient suivre. Le montant exact sera fixé en janvier. Si vous êtes éligible au LEP, mieux rémunéré, vérifiez vos droits auprès de votre banque.",
-     "perspective": "Il s'agit d'une prévision : le nouveau taux ne sera officiel qu'après l'annonce de janvier.",
-     "sources": [
-      {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/economie/video-livret-a-lep-pel-vers-une-hausse-des-taux-de-l-epargne-reglementee-en-2027_VN-202612050118.html"
-      }
-     ]
-    },
-    {
-     "title": "Les frais bancaires vont baisser en 2027",
-     "summary": "Bonne nouvelle pour les clients : les frais bancaires vont globalement baisser en 2027, selon un classement publié par Ouest-France. Les écarts restent importants entre établissements : banques en ligne comme BoursoBank ou Revolut, et réseaux traditionnels comme La Banque Postale. Comparer les tarifs de sa banque avec ceux de la concurrence peut permettre d'économiser plusieurs dizaines d'euros par an.",
+     "title": "Les billets d'avion court-courrier ont bondi de 58 % en cinq ans",
+     "summary": "Prendre l'avion coûte de plus en plus cher : le prix des vols court-courriers a augmenté de près de 58 % en cinq ans. En cause notamment, la flambée du prix du kérosène, le carburant des avions, et la hausse de la fiscalité sur les billets. Pour les vacances, réserver tôt, comparer les dates et envisager le train sur les trajets courts restent les meilleurs moyens de limiter la facture.",
      "perspective": "",
      "sources": [
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/economie/banques-finance/la-banque-postale-boursobank-revolut-quelles-sont-les-banques-les-moins-cheres-decouvrez-le-classement-pour-2027-2fc376a0-efcc-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/economie/video-kerosene-fiscalite-pourquoi-les-prix-des-billets-d-avion-flambent_VN-202612060074.html"
       }
      ]
     },
     {
-     "title": "Lactalis augmente le prix du lait payé aux éleveurs",
-     "summary": "Le groupe laitier Lactalis va revaloriser une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027. L'augmentation atteint 14,30 euros pour 1 000 litres de lait. Une hausse attendue par les producteurs, qui font face à des coûts de production élevés, au moment où s'ouvrent les négociations annuelles entre industriels et distributeurs.",
+     "title": "Affouage : du bois de chauffage deux fois moins cher en forêt",
+     "summary": "Dans le Bas-Rhin et les Vosges, des communes proposent à leurs habitants d'acheter du bois directement en forêt, jusqu'à deux fois moins cher que dans le commerce. C'est l'affouage, une pratique ancienne : les habitants coupent eux-mêmes le bois dans les forêts communales. Si vous vous chauffez au bois, renseignez-vous auprès de votre mairie pour savoir si elle propose ce dispositif.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html#xtor=RSS-3-%5Beconomie%5D"
+       "url": "https://www.franceinfo.fr/economie/affouage-dans-ces-communes-les-habitants-achetent-du-bois-jusqu-a-deux-fois-moins-cher-en-foret_8316534.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    },
+    {
+     "title": "Supermarchés : gare aux faux bons plans",
+     "summary": "Alors que l'inflation repart et que les prix alimentaires pourraient augmenter dans les prochains mois, les enseignes multiplient les promotions. Mais certaines ne sont pas aussi avantageuses qu'elles en ont l'air : lots plus chers à l'unité, réductions sur des prix déjà gonflés. Le bon réflexe reste de comparer le prix au kilo ou au litre, indiqué sur l'étiquette, avant de remplir son chariot.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/societe/video-pouvoir-d-achat-gare-aux-faux-bons-plans-dans-les-supermarches_VN-202612060076.html"
       }
      ]
     }
@@ -133,35 +125,39 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "La supernova de Tycho, observée en 1572, filmée aujourd'hui",
-     "summary": "Il y a plus de quatre siècles et demi, en 1572, l'explosion d'une étoile avait stupéfié les astronomes, dont le Danois Tycho Brahe. Aujourd'hui, les chercheurs parviennent à filmer l'évolution de ses restes, un nuage de gaz en expansion. Ces images permettent d'observer en direct comment la matière éjectée par l'explosion se propage dans l'espace et enrichit la galaxie en éléments chimiques.",
+     "title": "La météorite qui a tué les dinosaures aurait favorisé les fourmis",
+     "summary": "Des chercheurs de l'université de Münster, en Allemagne, ont découvert que l'ADN des fourmis a évolué après la chute de la météorite qui a fait disparaître les dinosaures, il y a 66 millions d'années. Ces changements génétiques auraient favorisé leur diversification. Profitant d'un monde bouleversé, les fourmis seraient devenues l'un des groupes d'insectes les plus répandus sur Terre.",
      "perspective": "",
      "sources": [
       {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-il-y-quatre-siecles-demi-explosion-etoile-stupefiait-astronomes-aujourdhui-ils-filment-139869/#xtor%3DRSS-8"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/la-meteorite-qui-a-mis-fin-aux-dinosaures-a-t-elle-booste-les-fourmis_8314449.html#xtor=RSS-3-%5Bsciences%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/la-meteorite-qui-a-change-la-vie-des-fourmis_8293154.html#xtor=RSS-3-%5Bsciences%5D"
       }
      ]
     },
     {
-     "title": "Vieillissement : la mémoire décline de moins en moins vite",
-     "summary": "Selon une étude, les générations plus récentes atteignent le troisième âge avec une meilleure mémoire que leurs aînés, et celle-ci se dégrade ensuite plus lentement. Des facteurs comme le niveau d'études, la santé ou un mode de vie plus stimulant pourraient expliquer cette évolution. Une bonne nouvelle, qui rappelle l'intérêt de rester actif intellectuellement et physiquement en vieillissant.",
-     "perspective": "Les causes avancées sont des hypothèses : l'étude constate une tendance sans en démontrer l'origine.",
-     "sources": [
-      {
-       "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/sante/les-seniors-actuels-ont-une-meilleure-memoire-que-leurs-aieuls_196684?xtor=RSS-16"
-      }
-     ]
-    },
-    {
-     "title": "Poêles à bois modernes : la pollution intérieure n'a pas disparu",
-     "summary": "Des foyers qui pensaient réduire la pollution en installant un poêle à bois moderne dit « haute performance » ont été équipés de capteurs. Résultat : la qualité de l'air dans le salon reste dégradée, notamment lors de l'allumage et du rechargement. Pour limiter les particules fines, utilisez un bois bien sec, aérez la pièce et faites entretenir l'appareil régulièrement.",
+     "title": "Les Évangiles d'York ont conservé les traces d'un virus vieux de 1 000 ans",
+     "summary": "Vieux d'environ mille ans, les Évangiles d'York, un manuscrit écrit sur des peaux d'animaux, ont conservé sans que personne ne le sache les traces d'un virus mortel. En analysant le parchemin, des chercheurs ont pu retrouver ces informations génétiques. Les manuscrits anciens deviennent ainsi de véritables archives biologiques, utiles pour retracer l'histoire des maladies.",
      "perspective": "",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/maison/actualites/chauffage-bois-ils-pensaient-avoir-reduit-pollution-installant-poeles-bois-modernes-capteurs-revelent-ce-passe-reellement-leur-salon-139857/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/sante/actualites/virus-il-y-1-000-ans-scribes-ecrivent-peaux-animaux-ils-preservent-savoir-traces-virus-mortel-139863/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Dans le ventre des tortues de mer, l'ampleur de la pollution plastique",
+     "summary": "Le photographe Samuel Bollendorff a répertorié les déchets plastiques retrouvés dans le ventre de tortues de mer. Ses images rendent visible l'ampleur de la pollution des océans : sacs, emballages, fragments de toutes sortes ingérés par ces animaux qui les confondent souvent avec de la nourriture. Un travail qui rappelle l'importance de réduire les déchets plastiques à la source.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/06/plongee-dans-les-entrailles-des-tortues-de-mer-un-photographe-documente-l-ampleur-de-la-pollution-des-oceans_6818769_4500055.html"
       }
      ]
     }
@@ -173,35 +169,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Chrome : Google corrige 229 failles d'un coup",
-     "summary": "Google déploie une nouvelle mise à jour de sécurité de son navigateur Chrome, qui corrige 229 failles en une seule fois. Une salve exceptionnelle, à l'heure où les outils d'intelligence artificielle détectent les vulnérabilités en nombre. Pour être protégé, vérifiez que Chrome est à jour : menu, puis « Aide » et « À propos de Google Chrome », et redémarrez le navigateur si une mise à jour est proposée.",
-     "perspective": "",
+     "title": "Logiciel espion : changer de mot de passe ne suffit pas",
+     "summary": "Les « infostealers », ces logiciels malveillants qui vident un ordinateur de ses identifiants, ont dérobé des quantités massives de données. Selon 01net, si vous en êtes victime, changer vos mots de passe ne suffit pas : il faut aussi nettoyer l'appareil infecté, faute de quoi les nouveaux mots de passe seront volés à leur tour. Activer la double authentification sur les comptes importants reste une protection essentielle.",
+     "perspective": "Les étapes exactes recommandées sont détaillées dans l'article de 01net.",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/229-failles-chrome-google-colmate-nouveau-montagne-vulnerabilites.html"
+       "url": "https://www.01net.com/actualites/pirate-par-un-logiciel-espion-changer-de-mot-de-passe-ne-suffit-pas-voici-le-geste-qui-compte.html"
       }
      ]
     },
     {
-     "title": "Non, les virements bancaires ne seront pas bloqués à Noël",
-     "summary": "Comme chaque année, des messages alarmistes circulent sur les réseaux sociaux annonçant des virements bancaires « impossibles » pendant les fêtes. C'est faux. Les virements classiques peuvent seulement prendre un jour de plus les jours fériés, comme le 25 décembre et le 1er janvier, tandis que les virements instantanés fonctionnent en permanence. Pas d'inquiétude pour vos paiements de fin d'année.",
-     "perspective": "",
+     "title": "Occasion : les voitures électriques tombent moins en panne",
+     "summary": "Selon une étude de l'association de consommateurs britannique Which?, les voitures d'occasion thermiques présentent davantage de pannes que les modèles électriques. Moins de pièces mécaniques en mouvement signifie moins d'usure. Un argument pour ceux qui hésitent à acheter une électrique d'occasion, même si l'état de la batterie reste le point à vérifier en priorité avant l'achat.",
+     "perspective": "Étude britannique : la fiabilité peut varier selon les modèles vendus en France.",
      "sources": [
       {
-       "name": "Numerama",
-       "url": "https://www.numerama.com/tech/2392269-ne-vous-laissez-pas-avoir-par-les-reseaux-sociaux-vous-pourrez-faire-des-virements-a-noel.html"
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/voitures-occasion-electriques-thermiques-lesquelles-tombent-vraiment-en-panne.html"
       }
      ]
     },
     {
-     "title": "Jouets connectés : les précautions avant de les offrir",
-     "summary": "Peluches interactives, robots parlants : les jouets connectés, équipés de caméras, de micros et d'assistants, envahissent les rayons de Noël. Ils peuvent collecter des données sur les enfants. Avant d'en offrir un, vérifiez la réputation du fabricant, la politique de données, la possibilité de couper micro et caméra, et installez les mises à jour. Changez le mot de passe par défaut dès la mise en service.",
+     "title": "Les ventes de smartphones et de PC au plus bas depuis 15 et 20 ans",
+     "summary": "Les ventes de smartphones devraient atteindre leur plus bas niveau depuis 15 ans d'ici 2027, et celles des ordinateurs leur plus bas depuis 20 ans. Les consommateurs gardent leurs appareils plus longtemps, d'autant que les prix des modèles haut de gamme ont fortement augmenté. Une tendance qui peut inciter les fabricants à proposer davantage de mises à jour et de réparations.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/secteur/high-tech/peluche-interactive-robot-parlant-quelles-precautions-prendre-avant-d-offrir-un-jouet-connecte-pour-noel-20261204"
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/economie/video-les-ventes-de-smartphones-et-de-pc-prevues-au-plus-bas-depuis-15-et-20-ans-en-2027_VN-202612060075.html"
       }
      ]
     }
@@ -213,24 +209,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Migraine : un nouvel espoir pour les patients sans traitement efficace",
-     "summary": "En France, près de 10 millions de personnes souffrent de migraine, et certaines ne répondent à aucun traitement. Au CHU de Clermont-Ferrand, un essai clinique teste une nouvelle approche pour ces patients en impasse thérapeutique. Les premiers résultats suscitent de l'espoir. Si vos migraines sont fréquentes et résistent aux traitements, parlez-en à votre médecin, qui peut vous orienter vers un centre spécialisé.",
-     "perspective": "Essai en cours : l'efficacité devra être confirmée avant toute généralisation.",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/migraine-un-nouvel-espoir-de-guerison-pour-les-patients-qui-ne-repondent-a-aucun-traitement_8315355.html#xtor=RSS-3-%5Bsante%5D"
-      }
-     ]
-    },
-    {
-     "title": "Le « syndrome du sapin de Noël », une allergie méconnue",
-     "summary": "Moisissures, pollens, résines ou produits traités : le sapin de Noël peut provoquer des allergies, voire des crises d'asthme chez les personnes sensibles. On parle de « syndrome du sapin de Noël ». Pour limiter les risques, secouez et laissez sécher le sapin à l'extérieur avant de l'installer, aérez régulièrement la pièce et évitez de le garder trop longtemps.",
+     "title": "Trois cas de diphtérie dans une même famille à Lille",
+     "summary": "Trois cas de diphtérie, une infection bactérienne grave devenue rare en France, ont été diagnostiqués au sein d'une même famille au CHU de Lille. Le premier cas a été détecté chez un enfant en bas âge admis aux urgences pédiatriques. La vaccination contre la diphtérie est obligatoire chez les nourrissons et des rappels sont recommandés chez l'adulte : vérifiez votre carnet de vaccination.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/le-syndrome-du-sapin-de-noel_8314545.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/sante/maladie/trois-cas-de-diphterie-diagnostiques-au-sein-d-une-meme-famille-au-chu-de-lille_8316237.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    },
+    {
+     "title": "Santé mentale : une personne de plus de 70 ans sur sept concernée",
+     "summary": "Après 70 ans, une personne sur sept vit avec un trouble mental, comme la dépression ou l'anxiété. Souvent banalisée, aggravée par l'isolement, cette souffrance reste taboue et insuffisamment prise en charge. Garder le contact avec ses proches âgés, être attentif à un repli sur soi ou à une perte d'appétit, et en parler au médecin traitant peut faire la différence.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/sante/sante-mentale-l-invisible-fardeau-de-nos-aines_196284?xtor=RSS-16"
       }
      ]
     }
@@ -242,51 +238,51 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Ligue 1 : le PSG enchaîne une dixième victoire de suite",
-     "summary": "Le PSG s'est imposé 2-0 à Toulouse vendredi soir, malgré l'expulsion de Mayulu. C'est sa dixième victoire consécutive en championnat. Leader incontesté, le champion de France en titre pourrait encore creuser l'écart en tête de la Ligue 1. L'entraîneur Luis Enrique s'est félicité du positionnement d'Ousmane Dembélé, qui rend son équipe « imprévisible ».",
+     "title": "Biathlon : doublé français avec Julia Simon et Éric Perrot",
+     "summary": "Carton plein pour les Bleus du biathlon : Julia Simon et Éric Perrot ont remporté samedi les poursuites d'Hochfilzen, en Autriche. Partie sixième, Julia Simon a signé la vingtième victoire individuelle de sa carrière. Éric Perrot, tenant du gros globe de cristal, confirme son excellent début de saison. Le relais masculin est au programme ce dimanche.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-se-promene-a-toulouse-et-enchaine-un-dixieme-succes-en-ligue-1_8315430.html#xtor=RSS-3-%5Bsports%5D"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/05/biathlon-julia-simon-remporte-la-poursuite-d-hochfilzen-oceane-michelon-prend-la-tete-du-classement-general_6818561_3242.html"
       },
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-malgre-l-expulsion-de-mayulu-le-psg-recu-10-sur-10-a-toulouse-20261204"
-      },
-      {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/sport/football/ligue-1/4267934-20261204-direct-toulouse-fc-psg-parisiens-voyage-stadium-maintenir-ecart-tete-suivez-match-20h30?at_medium=display&at_campaign=149"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/ligue-1/toulouse-psg-c-est-ca-qui-nous-rend-imprevisibles-pour-nos-adversaires-luis-enrique-evoque-le-positionnement-de-dembele-20261205"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/biathlon/biathlon-a-quelle-heure-et-sur-quelle-chaine-suivre-le-relais-hommes-de-la-coupe-du-monde-a-hochfilzen-5ed19266-f0ca-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
-     "title": "Ski : Cyprien Sarrazin abandonne pour son retour en Coupe du monde",
-     "summary": "Deux ans après sa terrible chute de Bormio, le skieur français Cyprien Sarrazin, 32 ans, a enfin fait son retour en compétition vendredi, lors de la descente de Beaver Creek, aux États-Unis. Mais il s'est fait peur et a abandonné en cours de course. Un retour difficile, mais un premier pas symbolique après une si longue convalescence.",
+     "title": "Euro de handball : les Bleues démarrent fort face à la Pologne",
+     "summary": "L'équipe de France féminine de handball a parfaitement lancé son Euro en battant la Pologne, pays hôte, 30-17 samedi à Katowice. Les Bleues ont creusé l'écart tout au long du match. Une entrée en matière rassurante pour une équipe qui veut retrouver la victoire et sa place parmi les meilleures nations européennes.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/deux-ans-apres-sa-terrible-chute-cyprien-sarrazin-se-fait-peur-pour-son-retour-et-abandonne-la-descente-de-beaver-creek_8313003.html#xtor=RSS-3-%5Bsports%5D"
-      }
-     ]
-    },
-    {
-     "title": "JO d'hiver 2030 : trois épreuves déplacées pour protéger la nature",
-     "summary": "Les épreuves de ski de bosses, de saut acrobatique et de big air des Jeux olympiques d'hiver 2030 devaient se tenir à Serre Chevalier, sur la piste de la Casse du Bœuf. Elles vont être relocalisées pour des raisons environnementales, le site abritant des espèces protégées. Le nouveau lieu reste à déterminer par les organisateurs.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/les-jeux-olympiques/alpes-francaises-2030/les-epreuves-de-ski-de-bosses-saut-acrobatique-et-big-air-des-jo-2030-relocalisees-pour-raisons-environnementales_8315037.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.franceinfo.fr/sports/handball/l-equipe-de-france-de-handball-entre-parfaitement-dans-son-euro-en-battant-la-pologne_8316381.html#xtor=RSS-3-%5Bsports%5D"
       },
       {
        "name": "Libération",
-       "url": "https://www.liberation.fr/sports/jeux-olympiques/jo-dhiver-2030-des-epreuves-menacant-des-especes-protegees-vont-etre-relocalisees-20261204_WTEH35B7IFHL7BIIH35CZKNVTI/"
+       "url": "https://www.liberation.fr/sports/euro-de-hand-2026-les-bleues-soignent-leur-entree-face-aux-polonaises-20261205_OXNJXSLTLRAARK25UW4J2VJUNY/"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/05/a-l-euro-de-handball-2026-l-equipe-de-france-feminine-veut-retrouver-la-victoire-et-sa-place-dans-le-gotha-continental_6818547_3242.html"
+      }
+     ]
+    },
+    {
+     "title": "Top 14 : Pau écrase le Stade Français et prend la tête",
+     "summary": "La Section Paloise a largement battu le Stade Français 45-9 samedi, lors de la 11e journée du Top 14. Grâce à cette victoire, Pau prend la tête du championnat de France de rugby. Une performance remarquable pour un club qui ne fait habituellement pas partie des favoris, porté notamment par son trois-quarts Émilien Gailleton.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-pau-etrille-le-stade-francais-et-suit-la-cadence-du-leader-toulousain-20261205"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/pau-stade-francais-une-irresistible-section-gailleton-taille-patron-des-parisiens-ecrabouilles-les-tops-et-flops-20261205"
       }
      ]
     }
@@ -298,28 +294,24 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "La Fête des lumières illumine Lyon jusqu'à mardi",
-     "summary": "La 27e édition de la Fête des lumières de Lyon débute ce samedi soir et se poursuit jusqu'au mardi 8 décembre. Projections monumentales, installations lumineuses et animations transforment la ville pendant quatre soirs. Cette année, une attention particulière est portée à l'accessibilité du festival. Pensez aux transports en commun, très sollicités pendant l'événement.",
+     "title": "Jean-Pierre Jeunet revient avec « Changer l'eau des fleurs »",
+     "summary": "Le réalisateur du « Fabuleux Destin d'Amélie Poulain », Jean-Pierre Jeunet, revient au cinéma avec « Changer l'eau des fleurs », adapté du roman à succès de Valérie Perrin. Leïla Bekhti y incarne une gardienne de cimetière dans une fable lumineuse sur le deuil. Une sortie à découvrir en salles pour les amateurs de son univers poétique.",
      "perspective": "",
      "sources": [
       {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/diaporama/diaporama-4267997-images-illuminations-27e-edition-fete-lumieres-lyon-exclusivite?at_medium=display&at_campaign=149"
-      },
-      {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/forums/fete-des-lumieres-a-lyon-romain-tamayo-et-emma-clerc-gagnoux-pour-le-festif-inclusif-20261204_FPWUKTGGCVFU5B5BSUUPUPHMNQ/"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/changer-l-eau-des-fleurs-jean-pierre-jeunet-de-retour-au-cinema-avec-une-fable-lumineuse-sur-le-deuil-emmenee-par-leila-bekhti_8303532.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     },
     {
-     "title": "Une soupière Louis XV vendue 14,5 millions d'euros",
-     "summary": "Une soupière en argent commandée dans la première moitié du XVIIIe siècle par un duc anglais à l'orfèvre Juste-Aurèle Meissonnier a été adjugée 14,5 millions d'euros aux enchères. Un record dans sa catégorie. Cet objet d'exception illustre le style rocaille, qui a marqué les arts décoratifs sous Louis XV, et l'engouement persistant des collectionneurs pour ces pièces rarissimes.",
+     "title": "Dorothée remonte sur scène : « des larmes de bonheur »",
+     "summary": "Des millions de Français ont grandi avec ses chansons et ses émissions pour enfants. Dorothée fait son retour sur scène et confie son émotion : « Il y a parfois des larmes de bonheur qui coulent, c'est un énorme bonheur. » Ses concerts réunissent plusieurs générations, entre nostalgie des années Club Dorothée et plaisir de partager ces souvenirs en famille.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/culture/encheres/une-soupiere-louis-xv-s-envole-a-14-5-millions-d-euros-un-record-dans-sa-categorie-20261204"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/musique/il-y-a-parfois-des-larmes-de-bonheur-qui-coulent-c-est-un-enorme-bonheur-dorothee-se-confie-a-l-occasion-de-son-retour-sur-scene_8316207.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     }
@@ -331,21 +323,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Armand, premier « bébé-bulle » guéri grâce au Téléthon, témoigne",
-     "summary": "Il y a 25 ans, Armand était l'un des « bébés-bulles », ces enfants privés de défenses immunitaires qui devaient vivre à l'abri de tout microbe. Grâce à la thérapie génique financée par le Téléthon, il a été guéri. « Ça m'a sauvé la vie », témoigne-t-il. Le Téléthon fête ses 40 ans ce week-end, avec le chanteur Patrick Fiori comme parrain.",
+     "title": "En Bretagne, des gambas font pousser des tomates",
+     "summary": "En Bretagne, la jeune entreprise Agriloops a développé une ferme originale : des gambas sont élevées à la campagne, en eau recyclée, et leurs déjections servent d'engrais naturel pour des serres de tomates et de légumes. Un système en circuit fermé qui produit à la fois des crevettes locales et des légumes, tout en limitant les déchets. Une belle innovation agricole made in France.",
      "perspective": "",
      "sources": [
       {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/sante/video-ca-m-a-sauve-la-vie-le-temoignage-d-armand-premier-bebe-bulle-gueri-grace-au-telethon-il-y-a-25-ans_VN-202612050114.html"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://sante.lefigaro.fr/medecine/mes-parents-ne-pouvaient-me-toucher-qu-avec-des-gants-armand-jules-raphael-ces-enfants-que-la-revolution-genetique-a-sauves-20261204"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/telethon/c-est-quelqu-un-d-apprecie-patrick-fiori-parrain-du-40e-telethon-une-evidence-pour-de-nombreux-francais_8315088.html#xtor=RSS-3-%5Bsante%5D"
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/planete/4267872-20261205-bretagne-crevettes-grandissent-campagne-font-pousser-legumes?at_medium=display&at_campaign=149"
       }
      ]
     }
