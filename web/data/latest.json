@@ -1,80 +1,76 @@
 {
- "date": "2026-12-07",
- "generated_at": "2026-12-07T06:49+01:00",
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T06:49+01:00",
  "reading_minutes": 8,
  "top": [
   {
-   "title": "Chauffage au gaz : jusqu'à 1 000 euros de plus sur un an en 2027",
-   "summary": "Selon les calculs de la société HelloWatt, un foyer chauffé au gaz pourrait payer environ 1 000 euros de plus sur un an en 2027, en raison d'une nouvelle hausse du prix repère du gaz prévue en janvier. Dans le même temps, le gouverneur de la Banque de France juge « probablement nécessaire » une hausse des taux de la BCE en décembre, face à une inflation de 3,7 % en zone euro. Comparer les offres de gaz peut limiter la facture.",
-   "perspective": "Le chiffre de 1 000 euros est une estimation d'un comparateur d'énergie, qui a intérêt à inciter à changer d'offre ; la hausse réelle dépend de la consommation de chaque foyer.",
+   "title": "La NASA dévoile les premières images du télescope spatial Roman",
+   "summary": "La NASA a publié lundi les premières images de son nouveau télescope spatial Nancy Grace Roman, lancé en août. Ce télescope doit cartographier de vastes portions du cosmos avec une grande précision. Sa mission : mieux comprendre l'énergie noire et la matière noire, qui composent l'essentiel de l'Univers, et découvrir de nombreuses exoplanètes. Ces premiers clichés spectaculaires confirment le bon fonctionnement de l'instrument.",
+   "perspective": "",
    "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sciences/espace/la-nasa-devoile-les-premieres-images-du-telescope-roman-charge-de-cartographier-le-cosmos_8319048.html#xtor=RSS-3-%5Bsciences%5D"
+    },
     {
      "name": "Ouest-France",
-     "url": "https://www.ouest-france.fr/economie/energie/gaz-naturel/info-ouest-france-chauffage-au-gaz-1-000-euros-de-plus-sur-un-an-en-2027-en-raison-de-la-nouvelle-hausse-du-prix-repere-en-janvier-c32c3c7e-ee78-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+     "url": "https://www.ouest-france.fr/sciences/espace/en-images-la-nasa-devoile-les-premieres-images-de-son-nouveau-telescope-spatial-roman-93102308-f28c-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
     },
     {
      "name": "BFMTV",
-     "url": "https://www.bfmtv.com/economie/bce-une-hausse-des-taux-probablement-necessaire-en-decembre-estime-le-gouverneur-de-la-banque-de-france_AD-202612070069.html"
+     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-la-nasa-devoile-les-premiers-cliches-de-son-telescope-roman-qui-cartographie-le-cosmos_VN-202612080088.html"
     }
    ]
   },
   {
-   "title": "Cyberattaque : LG Energy Solution suspend sa production mondiale de batteries",
-   "summary": "Le groupe sud-coréen LG Energy Solution, l'un des plus grands fabricants mondiaux de batteries pour voitures électriques, a suspendu sa production dans le monde entier après une cyberattaque. Ses batteries équipent de nombreux constructeurs. Cette attaque illustre une tendance inquiétante : 2026 s'annonce comme une année record pour les cyberattaques, l'intelligence artificielle permettant désormais aux pirates d'automatiser une grande partie de leurs opérations.",
-   "perspective": "La durée de l'arrêt et ses conséquences pour les constructeurs automobiles ne sont pas encore connues.",
+   "title": "Bruxelles s'apprête à valider l'aide publique à EDF pour six réacteurs EPR2",
+   "summary": "La Commission européenne entend valider l'aide de l'État français à EDF pour la construction de six nouveaux réacteurs nucléaires EPR2. Jamais Bruxelles n'avait autorisé une aide publique d'un tel montant. En parallèle, l'industrie française se prépare à fabriquer en série les composants de ces réacteurs, un défi inédit. Ce programme doit assurer une partie de la production d'électricité française dans les décennies à venir.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/reportage-c-est-inedit-d-etre-en-mesure-de-fabriquer-autant-de-composants-pour-le-nouveau-nucleaire-comment-la-france-releve-le-defi-de-fabriquer-des-epr2-a-la-chaine_8318934.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+   ]
+  },
+  {
+   "title": "Grand froid : Météo-France déclenche des vigilances verglas et neige",
+   "summary": "Le froid s'accentue en ce début de semaine, avec des gelées quasi généralisées et des températures inférieures aux normales de saison. Météo-France a déclenché de nouvelles vigilances pour ce mardi, notamment pour le grand froid, le verglas et des risques de neige en plaine. Sur la route, ralentissez et augmentez les distances de sécurité. Pensez aussi aux personnes âgées ou isolées de votre entourage.",
+   "perspective": "",
    "sources": [
     {
      "name": "BFMTV",
-     "url": "https://www.bfmtv.com/economie/entreprises/c-est-l-un-des-plus-grands-fabricants-mondiaux-de-batteries-pour-vehicules-electriques-l-entreprise-sud-coreenne-lg-energy-solution-suspend-sa-production-mondiale-apres-une-cyberattaque_AD-202612070084.html"
+     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-grand-froid-verglas-risques-de-neige-en-plaine-meteo-france-declenche-de-nouvelles-vigilances-pour-ce-mardi_VN-202612080108.html"
     },
     {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/enquete-l-intelligence-artificielle-gere-desormais-les-cyberattaques-quasiment-en-autonomie-avec-un-pirate-qui-la-regarde-travailler_8313006.html#xtor=RSS-3-[lestitres]"
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/meteo/video-des-temperatures-en-dessous-des-moyennes-de-saison-avec-des-gelees-generalisees_VN-202612080079.html"
     }
    ]
   },
   {
-   "title": "Un implant cochléaire totalement invisible, une première en France",
-   "summary": "Une première en France contre la surdité : un implant cochléaire entièrement posé sous la peau, donc totalement invisible, a été implanté chez un patient. Contrairement aux prothèses auditives classiques, qui se contentent d'amplifier les sons, l'implant cochléaire stimule directement le nerf auditif. Cette version sans aucune partie visible devrait améliorer le confort et la discrétion pour les patients, souvent gênés par l'appareil externe.",
-   "perspective": "",
+   "title": "Un anticorps neutralise deux types de toxines de venin de serpent",
+   "summary": "Des chercheurs ont mis au point un anticorps polyvalent capable de neutraliser deux types de toxines présentes dans le venin de certaines espèces de serpents. Chez la souris, il a protégé contre des doses mortelles. Les morsures de serpent tuent des dizaines de milliers de personnes chaque année, surtout en Afrique et en Asie. Cette approche pourrait déboucher sur des antivenins plus efficaces et plus faciles à produire.",
+   "perspective": "Résultats obtenus chez la souris (Nature) : des essais chez l'humain restent nécessaires.",
    "sources": [
     {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/un-implant-cochleaire-totalement-invisible-une-premiere-en-france-contre-la-surdite_8243887.html#xtor=RSS-3-%5Bsciences%5D"
-    }
-   ]
-  },
-  {
-   "title": "Ligue 1 : l'OM bat Nice au bout du temps additionnel et devient dauphin",
-   "summary": "L'Olympique de Marseille a battu Nice 1-0 dimanche au Vélodrome, grâce à une frappe en pleine lucarne de Pierre-Emile Højbjerg à la 94e minute. Avec cette victoire, l'OM grimpe à la deuxième place de la Ligue 1, derrière le PSG qui a pris le large en tête. L'entraîneur Bruno Genesio a parlé d'un « coup d'adrénaline indescriptible ».",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sports/foot/om/ligue-1-l-om-grimpe-a-la-deuxieme-place-en-battant-nice-dans-le-temps-additionnel_8317527.html#xtor=RSS-3-%5Bsports%5D"
-    },
-    {
-     "name": "20 Minutes",
-     "url": "https://www.20minutes.fr/sport/football/ligue-1/4267894-20261206-direct-om-nice-marseille-veut-voler-ailes-aiglons-conforter-place-podium-suivez-match?at_medium=display&at_campaign=149"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-la-victoire-contre-nice-est-un-coup-d-adrenaline-indescriptible-assure-bruno-genesio-20261207"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-le-psg-s-envole-l-om-nouveau-dauphin-le-havre-retrouve-un-peu-d-espoir-le-classement-apres-treize-journees-20261207"
+     "name": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03901-7"
     }
    ]
   }
  ],
  "figure": {
-  "value": "40 %",
-  "explanation": "La part des Français qui prévoient d'acheter leurs cadeaux de Noël à la dernière minute, quelques jours avant les fêtes, selon une étude.",
+  "value": "9 %",
+  "explanation": "La part des actifs en France qui exercent plusieurs activités professionnelles rémunérées, selon une enquête Ifop de 2026.",
   "sources": [
    {
     "name": "BFMTV",
-    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-pour-noel-40-des-francais-prevoient-d-acheter-leurs-cadeaux-a-la-derniere-minute_VN-202612070071.html"
+    "url": "https://www.bfmtv.com/economie/emploi/video-en-france-pres-d-un-actif-sur-dix-cumule-plusieurs-activites-professionnelles_VN-202612080107.html"
    }
   ]
  },
@@ -85,43 +81,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Tarifs bancaires 2027 : une baisse en trompe-l'œil",
-     "summary": "Certaines banques baisseront leurs tarifs en 2027, notamment grâce à une nouvelle réglementation sur les découverts. Mais Le Monde nuance cette bonne nouvelle : les cotisations de cartes bancaires et d'autres frais courants, eux, continuent d'augmenter. Au final, la facture dépend de vos usages. Le bon réflexe : consulter la plaquette tarifaire de votre banque et comparer avec celle de la concurrence.",
-     "perspective": "Samedi, un classement de Ouest-France annonçait une baisse globale des frais : les deux lectures portent sur des frais différents.",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/argent/article/2026/12/07/la-baisse-en-trompe-l-il-des-tarifs-bancaires-pour-2027_6819067_1657007.html"
-      }
-     ]
-    },
-    {
-     "title": "Habiter près d'un collège public réputé coûte 12 % plus cher",
-     "summary": "Selon une étude réalisée par SeLoger dans les onze plus grandes villes de France, habiter près d'un collège public réputé coûte en moyenne 12 % plus cher au mètre carré. La carte scolaire, qui affecte les élèves selon leur adresse, pousse de nombreuses familles à payer plus cher pour se loger dans le bon secteur. Un écart qui renforce les inégalités d'accès aux établissements les plus demandés.",
+     "title": "Tesla et SpaceX renoncent à leur projet de fusion",
+     "summary": "Tesla et SpaceX, les deux entreprises d'Elon Musk, ont annoncé lundi mettre fin à leurs discussions en vue d'une fusion inédite, engagées à l'automne. Les deux groupes ne sont pas parvenus à s'entendre sur leurs valorisations respectives. Ce projet aurait réuni le constructeur de voitures électriques et le spécialiste des lanceurs spatiaux en un seul géant.",
      "perspective": "",
      "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/info-franceinfo-habiter-pres-d-un-college-public-repute-coute-en-moyenne-12-plus-cher-au-m2_8199326.html#xtor=RSS-3-%5Beconomie%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/info-franceinfo-habiter-pres-d-un-college-public-repute-coute-en-moyenne-12-plus-cher-au-m2_8199326.html#xtor=RSS-3-[lestitres]"
-      }
-     ]
-    },
-    {
-     "title": "Wall Street va fonctionner 23 heures sur 24",
-     "summary": "La Bourse de New York va élargir ses horaires pour proposer des échanges presque 24 heures sur 24, contre une séance classique de 9 h 30 à 16 h jusqu'ici. L'objectif : séduire les investisseurs étrangers, notamment en Asie, et concurrencer les places boursières asiatiques. Pour les particuliers, il deviendra possible d'acheter ou vendre des actions américaines à presque toute heure.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html"
-      },
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/societes/bourse-wall-street-elargit-ses-horaires-pour-proposer-des-negociations-presque-24h-sur-24-20261206"
+       "url": "https://www.lefigaro.fr/secteur/high-tech/tesla-et-spacex-annoncent-mettre-un-terme-a-leur-projet-de-fusion-20261207"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html"
+      }
+     ]
+    },
+    {
+     "title": "L'or retrouve son statut de valeur refuge",
+     "summary": "Avec la chute des cryptomonnaies et la perte de confiance dans les monnaies électroniques, l'or retrouve des couleurs auprès des investisseurs. Le métal jaune remonte et redevient une valeur refuge, comme souvent en période d'incertitude. Pour les particuliers, investir dans l'or reste possible via des pièces, des lingots ou des fonds, mais son cours peut aussi baisser fortement.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/economie/il-est-victime-de-ses-qualites-l-or-retrouve-son-statut-de-valeur-refuge-et-remonte-avec-la-chute-des-cryptos-20261207"
+      }
+     ]
+    },
+    {
+     "title": "Le PEA attire de plus en plus d'épargnants",
+     "summary": "Le plan d'épargne en actions (PEA) séduit un nombre croissant de Français qui veulent investir en Bourse. Son principal atout : des avantages fiscaux sur les gains après cinq ans de détention. Il permet d'investir dans des actions européennes, directement ou via des fonds. Comme tout placement en Bourse, il comporte un risque de perte en capital et s'envisage sur le long terme.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/argent/article/2026/12/08/investir-en-bourse-pourquoi-le-plan-d-epargne-en-actions-attire-de-plus-en-plus-de-francais_6819390_1657007.html"
       }
      ]
     }
@@ -133,35 +125,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Alzheimer : le cerveau enverrait des signaux des années avant les troubles",
-     "summary": "Et si l'on pouvait repérer le risque de maladie d'Alzheimer plusieurs années avant les premières pertes de mémoire ? Selon des travaux présentés par Futura, le cerveau pourrait émettre des signaux précoces détectables bien avant les symptômes. Une détection plus précoce permettrait d'agir plus tôt, au moment où les traitements et la prévention ont le plus de chances d'être efficaces.",
-     "perspective": "Il s'agit de recherches : aucun test de dépistage précoce n'est encore disponible en routine.",
-     "sources": [
-      {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-annees-avant-premieres-pertes-memoire-notre-cerveau-pourrait-deja-envoyer-signaux-annoncant-alzheimer-139873/#xtor%3DRSS-8"
-      }
-     ]
-    },
-    {
-     "title": "L'« œil de l'Afrique » serait lié à un océan en train de naître",
-     "summary": "Vu du ciel, ce gigantesque cercle du Sahara, en Mauritanie, ressemble à un cratère de météorite. Ce n'en est pas un. Selon de nouveaux travaux, cette structure géologique, surnommée « l'œil de l'Afrique », pourrait être liée à l'ouverture d'un océan naissant, un phénomène qui se produit sur des millions d'années. Une découverte qui éclaire l'histoire de la formation des continents.",
+     "title": "Sous le supervolcan Toba, 180 km³ de magma",
+     "summary": "Il y a 74 000 ans, le supervolcan Toba, en Indonésie, provoquait l'une des plus grandes éruptions connues. Des chercheurs révèlent qu'environ 180 kilomètres cubes de magma se cacheraient aujourd'hui sous ce volcan. Cette mesure aide à évaluer son activité actuelle. Elle ne signifie pas qu'une éruption est imminente, mais justifie une surveillance attentive de ce géant endormi.",
      "perspective": "",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/planete/actualites/desert-oeil-afrique-vient-livrer-nouveau-secret-cette-gigantesque-cicatrice-sahara-pourrait-etre-liee-ocean-naissant-139924/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/planete/actualites/terre-il-y-74-000-ans-supervolcan-toba-entrait-eruption-terribles-consequences-180-km3-magma-cacheraient-aujourdhui-sous-lui-revelent-chercheurs-139964/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "Le festin sans limites des libellules en migration",
-     "summary": "En analysant ce que mangent les libellules migratrices lors de leur passage par un col des Pyrénées, des chercheurs ont découvert qu'elles avalent une quantité impressionnante d'insectes. Leur appétit semble sans limites pendant ce long voyage. Ces travaux montrent le rôle important de ces grandes voyageuses dans la régulation des populations d'insectes, et l'intérêt de préserver leurs routes migratoires.",
+     "title": "Le marc de café, un futur carburant ?",
+     "summary": "L'huile contenue dans le marc de café pourrait un jour servir de carburant. Les chercheurs étudient comment l'extraire et la transformer en biocarburant à partir de ce déchet produit en grande quantité chaque jour. On est encore loin de détrôner le diesel, mais cette piste pourrait valoriser un résidu habituellement jeté et réduire la dépendance aux énergies fossiles.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/06/le-festin-debride-des-libellules-en-migration_6818824_1650684.html"
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/high-tech/transports/carburer-au-cafe-les-vertus-cachees-du-marc_196718?xtor=RSS-12"
+      }
+     ]
+    },
+    {
+     "title": "Sophie Adenot raconte ses expériences contre le cancer dans l'espace",
+     "summary": "De retour sur Terre début octobre après huit mois à bord de la Station spatiale internationale, l'astronaute française Sophie Adenot se réjouit des nombreuses expériences menées en orbite. Plusieurs d'entre elles visaient à faire progresser les traitements contre le cancer. L'apesanteur permet en effet d'étudier les cellules dans des conditions impossibles à reproduire sur Terre.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sciences/espace/sophie-adenot/on-a-fait-beaucoup-d-experiences-dans-l-espace-pour-faire-progresser-les-traitements-anticancereux-se-rejouit-sophie-adenot_8318178.html#xtor=RSS-3-%5Bsciences%5D"
       }
      ]
     }
@@ -173,35 +165,39 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Permis B : bientôt le droit de conduire des véhicules plus lourds",
-     "summary": "Le permis B pourrait bientôt autoriser les automobilistes à conduire des véhicules et des attelages plus lourds qu'aujourd'hui, avec une limite qui serait relevée. Si vous êtes concerné, attendez la publication du texte officiel avant de modifier vos habitudes ou d'acheter un véhicule plus lourd.",
-     "perspective": "Le texte n'est pas encore en vigueur : la limite exacte et la date d'application restent à confirmer.",
+     "title": "ibou, un moteur de recherche français pour concurrencer Google",
+     "summary": "Ouvert à tous depuis lundi, ibou est un nouveau moteur de recherche 100 % français. Il promet de ne recycler ni les résultats de Google ni ceux de Bing, mais de disposer de son propre index du web. Une alternative pour ceux qui cherchent plus de souveraineté numérique. Reste à voir si la qualité de ses résultats permettra de rivaliser avec les géants américains.",
+     "perspective": "",
      "sources": [
       {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/culture-tech/web/3356281_qui-est-derriere-ibou-le-moteur-de-recherche-francais-qui-veut-remplacer-google"
+      },
+      {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/permis-b-vous-pourrez-bientot-conduire-des-vehicules-bien-plus-lourds-en-france.html"
+       "url": "https://www.01net.com/actualites/ce-moteur-de-recherche-francais-veut-vous-faire-oublier-google.html"
       }
      ]
     },
     {
-     "title": "Google lance la première bêta d'Android 18 par surprise",
-     "summary": "Google a lancé par surprise la première version bêta d'Android 18, avec deux mois d'avance sur son calendrier habituel. Elle est disponible pour l'instant sur les téléphones Pixel. Comme le veut la tradition, son nom de code est tiré d'une douceur, cette fois japonaise. Les autres fabricants la proposeront plus tard, une fois la version finale publiée.",
+     "title": "De fausses applis en tête de l'App Store volaient des comptes Facebook",
+     "summary": "Un chercheur en sécurité a découvert 19 fausses versions de l'application Meta Ads Manager sur l'App Store d'Apple, validées par la plateforme. L'une d'elles a même occupé la première place grâce à une publicité achetée. Ces applis volaient les identifiants Facebook. Avant de télécharger une application, vérifiez le nom de l'éditeur et le nombre d'avis.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/google-lance-android-18-par-surprise-avec-un-nom-de-code-tire-dune-douceur-japonaise.html"
+       "url": "https://www.01net.com/actualites/apple-a-vendu-la-premiere-place-de-lapp-store-a-de-fausses-applis-qui-volaient-des-comptes-facebook.html"
       }
      ]
     },
     {
-     "title": "L'IA pour mieux anticiper les turbulences en avion",
-     "summary": "L'intelligence artificielle pourrait permettre de mieux anticiper les turbulences aériennes, en analysant en temps réel les données météorologiques et celles transmises par les avions. Les pilotes pourraient ainsi modifier leur trajectoire plus tôt pour éviter les zones agitées. Une piste prometteuse pour rendre les vols plus confortables et réduire les blessures liées aux turbulences sévères.",
+     "title": "Chrome va bloquer certains sites à partir du 15 mars",
+     "summary": "Google va durcir les règles de sécurité de son navigateur Chrome à partir du 15 mars 2027. Certains certificats utilisés par les sites web pour sécuriser la connexion ne seront plus acceptés, ce qui pourrait bloquer l'accès à des milliers de sites qui ne se mettent pas en conformité. Pour les internautes, rien à faire : ce sont les sites concernés qui doivent se mettre à jour.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/fini-les-turbulences-en-avion-lia-sinvite-dans-le-cockpit-pour-rendre-les-vols-plus-agreables.html"
+       "url": "https://www.01net.com/actualites/chrome-va-bientot-bloquer-des-milliers-de-sites-web-on-vous-explique-pourquoi.html"
       }
      ]
     }
@@ -213,28 +209,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Cholestérol : un double traitement fait reculer la plaque des artères",
-     "summary": "Selon une étude clinique, un double traitement contre le cholestérol a permis de faire reculer les plaques d'athérosclérose, ces dépôts qui bouchent les artères, chez neuf patients sur dix en dix-huit mois. Ces plaques augmentent le risque d'infarctus et d'AVC. Un résultat encourageant, qui montre qu'elles ne sont pas une fatalité. Seul un médecin peut décider d'un tel traitement.",
-     "perspective": "Futura ne précise pas le nombre de patients étudiés : les résultats devront être confirmés à plus grande échelle.",
+     "title": "Alzheimer : un risque accru de 53 % chez les diabétiques de type 2",
+     "summary": "Une revue de 40 études menées dans le monde entier montre que les personnes atteintes de diabète de type 2 ont un risque accru de 53 % de développer la maladie d'Alzheimer. Ces résultats renforcent le lien entre santé métabolique et santé du cerveau. Bien équilibrer son diabète, par l'alimentation, l'activité physique et le traitement, pourrait donc aussi contribuer à protéger sa mémoire.",
+     "perspective": "Il s'agit d'une association statistique : elle ne prouve pas que le diabète cause directement la maladie.",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/sante/actualites/cholesterol-cholesterol-ce-double-traitement-plaque-arteres-recule-chez-9-patients-10-18-mois-k8p9-139900/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/sante/actualites/diabete-type-2-alzheimer-risque-accru-53-chez-diabetiques-type-2-ce-revele-analyse-40-etudes-139958/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "Pourquoi la lumière du soleil fait-elle éternuer ?",
-     "summary": "Vous éternuez en passant brusquement à la lumière du soleil ? Vous n'êtes pas seul : ce phénomène, appelé réflexe photo-sternutatoire, concerne une part importante de la population. Il viendrait d'une proximité entre les nerfs qui transmettent la lumière et ceux qui déclenchent l'éternuement. Le réflexe est sans danger, mais mieux vaut en tenir compte au volant, par exemple en sortant d'un tunnel.",
-     "perspective": "",
+     "title": "Colorants et contaminants alimentaires associés à l'hypertension",
+     "summary": "Grâce au suivi de plus de 100 000 Français, l'Inserm pointe des associations inquiétantes entre la consommation de certains colorants et contaminants alimentaires et le risque d'hypertension et de maladies cardiovasculaires. Ces travaux appellent à approfondir les recherches. En attendant, limiter les produits ultra-transformés et privilégier les aliments bruts reste un conseil de bon sens.",
+     "perspective": "Libération parle d'« associations » : un lien statistique, pas encore une preuve de cause à effet.",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/pourquoi-la-lumiere-du-soleil-nous-fait-elle-eternuer_8315187.html#xtor=RSS-3-%5Bsante%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/c-est-ma-sante/pourquoi-la-lumiere-fait-eternuer_8272805.html#xtor=RSS-3-%5Bsante%5D"
+       "name": "Libération",
+       "url": "https://www.liberation.fr/societe/sante/colorants-et-contaminants-alimentaires-linserm-pointe-des-associations-inquietantes-avec-lhypertension-et-les-maladies-cardiovasculaires-20261208_BS7X7FSFFBB6TKWBFXJQKWHPGU/"
       }
      ]
     }
@@ -246,43 +238,47 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Euro 2028 : les Bleus de Zidane fixés sur leurs adversaires potentiels",
-     "summary": "Le tirage au sort des qualifications pour l'Euro 2028 a eu lieu dimanche à Belfast. L'équipe de France de Zinédine Zidane rejoindra le groupe de la Pologne, de la Tchéquie ou de l'Irlande, selon le résultat de son quart de finale de Ligue des nations contre l'Espagne, en mars. Les matchs de qualification débuteront ensuite.",
-     "perspective": "Les médias citent la Pologne, la Tchéquie ou l'Irlande : la composition exacte dépendra du résultat contre l'Espagne.",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sport/article/2026/12/06/qualifications-pour-l-euro-2028-les-bleus-de-zinedine-zidane-dans-le-groupe-de-la-pologne-ou-de-l-irlande_6818852_3242.html"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/foot/equipe-de-france/la-pologne-ou-l-irlande-en-qualifications-a-l-euro-2028-pour-l-equipe-de-france_8317401.html#xtor=RSS-3-%5Bsports%5D"
-      },
-      {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/sport/football/4268173-20261206-qualifications-euro-2028-bleus-groupe-tchequie-irlande?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "title": "Natation : Marchand et Grousset portent une équipe de France à deux vitesses",
-     "summary": "Les championnats du monde en petit bassin de Pékin se sont achevés. Derrière les exploits de Léon Marchand, auteur de quatre records du monde, et le titre de Maxime Grousset, le reste de l'équipe de France a connu des résultats plus mitigés. Un bilan contrasté, qui pose la question de la relève à un peu plus d'un an et demi des Jeux olympiques de Los Angeles.",
+     "title": "Euro de handball : les Bleues qualifiées pour le tour principal",
+     "summary": "Pour leur deuxième match à l'Euro, les handballeuses françaises ont signé une large victoire face aux îles Féroé. Elles sont désormais qualifiées pour le tour principal de la compétition. Après leur succès contre la Pologne, les Bleues de Sébastien Gardillou confirment leur bon début de tournoi, avec l'ambition de retrouver le podium européen.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/derriere-les-locomotives-leon-marchand-et-maxime-grousset-une-equipe-de-france-a-deux-vitesses-boucle-ses-championnats-du-monde-en-petit-bassin_8316933.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.franceinfo.fr/sports/bien-superieures-aux-iles-feroe-les-bleues-se-sont-qualifiees-pour-le-tour-principal-de-l-euro-2026-de-handball_8318991.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     },
     {
-     "title": "Coupe du monde U17 : les Bleuets défient le Japon en quart",
-     "summary": "L'équipe de France des moins de 17 ans affronte le Japon ce lundi au Qatar, en quart de finale de la Coupe du monde de la catégorie. Les jeunes Bleuets espèrent poursuivre leur parcours dans cette compétition, qui révèle souvent les futurs talents du football mondial. Le match est retransmis à la télévision.",
+     "title": "Ligue des champions : le PSG se déplace à Aston Villa ce soir",
+     "summary": "Le PSG affronte Aston Villa en Angleterre ce mardi soir, en Ligue des champions. Tenus en échec par la Roma lors de leur dernier match européen, les Parisiens, doubles champions d'Europe, veulent repartir de l'avant malgré plusieurs absences. Le jeune Senny Mayulu, 20 ans, formé au club, s'impose comme l'une des bonnes surprises de ce début de saison.",
      "perspective": "",
      "sources": [
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/sport/football/equipe-de-france-espoirs/a-quelle-heure-et-sur-quelle-chaine-voir-le-quart-de-finale-des-bleuets-a-la-coupe-du-monde-u17-face-au-japon-64d50750-f1b6-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/ligue-des-champions-malgre-les-absences-le-psg-veut-reprendre-sa-marche-en-avant-face-a-aston-villa-20261207"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/senny-mayulu-l-eclosion-d-un-titi-qui-tombe-a-pic-pour-le-psg-avant-d-affronter-aston-villa-en-ligue-des-champions_8318448.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/aston-villa-psg-on-reste-ouverts-mais-c-est-tres-difficile-d-ameliorer-l-equipe-luis-enrique-droit-dans-ses-bottes-sur-le-mercato-20261207"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/psg-une-defaite-n-est-jamais-acceptable-nuno-mendes-ambitieux-avant-d-affronter-aston-villa-20261207"
+      }
+     ]
+    },
+    {
+     "title": "Didier Deschamps honoré par le prince Albert II à Monaco",
+     "summary": "L'ancien sélectionneur de l'équipe de France de football, Didier Deschamps, a reçu lundi soir à Monaco un prix remis par le prince Albert II. Une distinction qui salue, selon Le Figaro, « l'empreinte d'un meneur d'hommes hors pair ». Champion du monde comme joueur en 1998 et comme sélectionneur en 2018, il a marqué durablement l'histoire du football français.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/equipe-de-france/didier-deschamps-recoit-un-prix-a-monaco-20261207"
       }
      ]
     }
@@ -294,24 +290,28 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Golden Globes : les nominations dévoilées ce lundi",
-     "summary": "La liste des nommés aux Golden Globes sera dévoilée ce lundi, un mois avant la cérémonie du 10 janvier. Parmi les films attendus figurent « L'Odyssée », « Wild Horse Nine » et « La Bola Negra ». Les Golden Globes, qui récompensent cinéma et séries, sont souvent considérés comme un premier indicateur de la course aux Oscars.",
+     "title": "« Mariage au goût d'orange », le film choral de Christophe Honoré",
+     "summary": "Christophe Honoré signe avec « Mariage au goût d'orange » un film choral inspiré de sa propre vie, l'une des belles surprises du dernier Festival de Cannes. La jeune actrice Malou Khebizi, 23 ans, y fait une apparition remarquée. La critique salue un film bouleversant et lumineux, à découvrir en salles.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/cinema/l-odyssee-wild-horse-nine-la-bola-negra-les-nominations-aux-golden-globes-seront-connues-lundi-20261206"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/mariage-au-gout-d-orange-le-film-choral-bouleversant-de-christophe-honore_8301069.html#xtor=RSS-3-%5Bculture%5D"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/08/dans-mariage-au-gout-d-orange-de-christophe-honore-l-irruption-pleine-de-grace-de-malou-khebizi_6819428_4500055.html"
       }
      ]
     },
     {
-     "title": "Ben s'expose à la Cité de la langue française",
-     "summary": "Au château de Villers-Cotterêts, dans l'Aisne, la Cité internationale de la langue française consacre une rétrospective à l'artiste Ben, célèbre pour ses écritures blanches sur fond noir. Quelque 200 œuvres sont exposées jusqu'en mai. Un lieu idéal pour un artiste qui a fait des mots son matériau principal, avec humour et un sens aigu de la formule.",
+     "title": "Golden Globes : « L'Odyssée » en tête des nominations",
+     "summary": "Les nominations aux Golden Globes ont été dévoilées : « L'Odyssée » arrive en tête, suivi de près par « La Bola Negra » et « L'Invitation ». La sélection consacre les grandes productions américaines. La cérémonie aura lieu le 10 janvier et donne souvent un premier aperçu de la course aux Oscars.",
      "perspective": "",
      "sources": [
       {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/culture/arts/art-contemporain/a-la-cite-de-la-langue-francaise-une-retrospective-de-ben-pour-mettre-des-mots-sur-des-mots-20261207_2EB6LQCA6NDFRO75LLUNXI5REU/"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/cinema/golden-globes-2027-l-odyssee-en-tete-des-nominations_8318403.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     }
@@ -323,13 +323,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Deux ans après la destruction de quatre barrages, la nature revit",
-     "summary": "En 2024, les États-Unis ont détruit quatre grands barrages, libérant des centaines de kilomètres de rivière. Deux ans plus tard, les scientifiques mesurent les effets : la nature reprend ses droits, et des habitats perdus depuis des décennies redeviennent accessibles aux poissons migrateurs. Un exemple encourageant de restauration écologique à grande échelle.",
+     "title": "À Nantes, des parents sauvent l'école de leurs enfants en treize jours",
+     "summary": "Mis devant le fait accompli par une décision qui menaçait l'école de leurs enfants, une poignée de parents nantais très déterminés ont réagi en un temps record. En seulement treize jours, ils ont monté une association et réussi à sauver l'établissement. Une belle démonstration de ce que la mobilisation collective et la solidarité entre familles peuvent accomplir.",
      "perspective": "",
      "sources": [
       {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/planete/actualites/fleuves-2024-etats-unis-detruisent-quatre-barrages-deux-ans-plus-tard-scientifiques-mesurent-effets-nature-139888/#xtor%3DRSS-8"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/nantes/mis-devant-le-fait-accompli-ces-parents-sauvent-l-ecole-de-leurs-enfants-en-un-temps-record-20261208"
       }
      ]
     }

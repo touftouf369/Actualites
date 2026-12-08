@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T06:49+01:00",
+ "reading_minutes": 8,
+ "top": [
+  {
+   "title": "La NASA dévoile les premières images du télescope spatial Roman",
+   "summary": "La NASA a publié lundi les premières images de son nouveau télescope spatial Nancy Grace Roman, lancé en août. Ce télescope doit cartographier de vastes portions du cosmos avec une grande précision. Sa mission : mieux comprendre l'énergie noire et la matière noire, qui composent l'essentiel de l'Univers, et découvrir de nombreuses exoplanètes. Ces premiers clichés spectaculaires confirment le bon fonctionnement de l'instrument.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sciences/espace/la-nasa-devoile-les-premieres-images-du-telescope-roman-charge-de-cartographier-le-cosmos_8319048.html#xtor=RSS-3-%5Bsciences%5D"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/sciences/espace/en-images-la-nasa-devoile-les-premieres-images-de-son-nouveau-telescope-spatial-roman-93102308-f28c-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-la-nasa-devoile-les-premiers-cliches-de-son-telescope-roman-qui-cartographie-le-cosmos_VN-202612080088.html"
+    }
+   ]
+  },
+  {
+   "title": "Bruxelles s'apprête à valider l'aide publique à EDF pour six réacteurs EPR2",
+   "summary": "La Commission européenne entend valider l'aide de l'État français à EDF pour la construction de six nouveaux réacteurs nucléaires EPR2. Jamais Bruxelles n'avait autorisé une aide publique d'un tel montant. En parallèle, l'industrie française se prépare à fabriquer en série les composants de ces réacteurs, un défi inédit. Ce programme doit assurer une partie de la production d'électricité française dans les décennies à venir.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/reportage-c-est-inedit-d-etre-en-mesure-de-fabriquer-autant-de-composants-pour-le-nouveau-nucleaire-comment-la-france-releve-le-defi-de-fabriquer-des-epr2-a-la-chaine_8318934.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+   ]
+  },
+  {
+   "title": "Grand froid : Météo-France déclenche des vigilances verglas et neige",
+   "summary": "Le froid s'accentue en ce début de semaine, avec des gelées quasi généralisées et des températures inférieures aux normales de saison. Météo-France a déclenché de nouvelles vigilances pour ce mardi, notamment pour le grand froid, le verglas et des risques de neige en plaine. Sur la route, ralentissez et augmentez les distances de sécurité. Pensez aussi aux personnes âgées ou isolées de votre entourage.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-grand-froid-verglas-risques-de-neige-en-plaine-meteo-france-declenche-de-nouvelles-vigilances-pour-ce-mardi_VN-202612080108.html"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/meteo/video-des-temperatures-en-dessous-des-moyennes-de-saison-avec-des-gelees-generalisees_VN-202612080079.html"
+    }
+   ]
+  },
+  {
+   "title": "Un anticorps neutralise deux types de toxines de venin de serpent",
+   "summary": "Des chercheurs ont mis au point un anticorps polyvalent capable de neutraliser deux types de toxines présentes dans le venin de certaines espèces de serpents. Chez la souris, il a protégé contre des doses mortelles. Les morsures de serpent tuent des dizaines de milliers de personnes chaque année, surtout en Afrique et en Asie. Cette approche pourrait déboucher sur des antivenins plus efficaces et plus faciles à produire.",
+   "perspective": "Résultats obtenus chez la souris (Nature) : des essais chez l'humain restent nécessaires.",
+   "sources": [
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03901-7"
+    }
+   ]
+  }
+ ],
+ "figure": {
+  "value": "9 %",
+  "explanation": "La part des actifs en France qui exercent plusieurs activités professionnelles rémunérées, selon une enquête Ifop de 2026.",
+  "sources": [
+   {
+    "name": "BFMTV",
+    "url": "https://www.bfmtv.com/economie/emploi/video-en-france-pres-d-un-actif-sur-dix-cumule-plusieurs-activites-professionnelles_VN-202612080107.html"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "eco",
+   "name": "Économie & conso",
+   "color": "#0F7A4A",
+   "items": [
+    {
+     "title": "Tesla et SpaceX renoncent à leur projet de fusion",
+     "summary": "Tesla et SpaceX, les deux entreprises d'Elon Musk, ont annoncé lundi mettre fin à leurs discussions en vue d'une fusion inédite, engagées à l'automne. Les deux groupes ne sont pas parvenus à s'entendre sur leurs valorisations respectives. Ce projet aurait réuni le constructeur de voitures électriques et le spécialiste des lanceurs spatiaux en un seul géant.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/secteur/high-tech/tesla-et-spacex-annoncent-mettre-un-terme-a-leur-projet-de-fusion-20261207"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html"
+      }
+     ]
+    },
+    {
+     "title": "L'or retrouve son statut de valeur refuge",
+     "summary": "Avec la chute des cryptomonnaies et la perte de confiance dans les monnaies électroniques, l'or retrouve des couleurs auprès des investisseurs. Le métal jaune remonte et redevient une valeur refuge, comme souvent en période d'incertitude. Pour les particuliers, investir dans l'or reste possible via des pièces, des lingots ou des fonds, mais son cours peut aussi baisser fortement.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/economie/il-est-victime-de-ses-qualites-l-or-retrouve-son-statut-de-valeur-refuge-et-remonte-avec-la-chute-des-cryptos-20261207"
+      }
+     ]
+    },
+    {
+     "title": "Le PEA attire de plus en plus d'épargnants",
+     "summary": "Le plan d'épargne en actions (PEA) séduit un nombre croissant de Français qui veulent investir en Bourse. Son principal atout : des avantages fiscaux sur les gains après cinq ans de détention. Il permet d'investir dans des actions européennes, directement ou via des fonds. Comme tout placement en Bourse, il comporte un risque de perte en capital et s'envisage sur le long terme.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/argent/article/2026/12/08/investir-en-bourse-pourquoi-le-plan-d-epargne-en-actions-attire-de-plus-en-plus-de-francais_6819390_1657007.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences & planète",
+   "color": "#7A3FD1",
+   "items": [
+    {
+     "title": "Sous le supervolcan Toba, 180 km³ de magma",
+     "summary": "Il y a 74 000 ans, le supervolcan Toba, en Indonésie, provoquait l'une des plus grandes éruptions connues. Des chercheurs révèlent qu'environ 180 kilomètres cubes de magma se cacheraient aujourd'hui sous ce volcan. Cette mesure aide à évaluer son activité actuelle. Elle ne signifie pas qu'une éruption est imminente, mais justifie une surveillance attentive de ce géant endormi.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/terre-il-y-74-000-ans-supervolcan-toba-entrait-eruption-terribles-consequences-180-km3-magma-cacheraient-aujourdhui-sous-lui-revelent-chercheurs-139964/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Le marc de café, un futur carburant ?",
+     "summary": "L'huile contenue dans le marc de café pourrait un jour servir de carburant. Les chercheurs étudient comment l'extraire et la transformer en biocarburant à partir de ce déchet produit en grande quantité chaque jour. On est encore loin de détrôner le diesel, mais cette piste pourrait valoriser un résidu habituellement jeté et réduire la dépendance aux énergies fossiles.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/high-tech/transports/carburer-au-cafe-les-vertus-cachees-du-marc_196718?xtor=RSS-12"
+      }
+     ]
+    },
+    {
+     "title": "Sophie Adenot raconte ses expériences contre le cancer dans l'espace",
+     "summary": "De retour sur Terre début octobre après huit mois à bord de la Station spatiale internationale, l'astronaute française Sophie Adenot se réjouit des nombreuses expériences menées en orbite. Plusieurs d'entre elles visaient à faire progresser les traitements contre le cancer. L'apesanteur permet en effet d'étudier les cellules dans des conditions impossibles à reproduire sur Terre.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sciences/espace/sophie-adenot/on-a-fait-beaucoup-d-experiences-dans-l-espace-pour-faire-progresser-les-traitements-anticancereux-se-rejouit-sophie-adenot_8318178.html#xtor=RSS-3-%5Bsciences%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "#1E46C8",
+   "items": [
+    {
+     "title": "ibou, un moteur de recherche français pour concurrencer Google",
+     "summary": "Ouvert à tous depuis lundi, ibou est un nouveau moteur de recherche 100 % français. Il promet de ne recycler ni les résultats de Google ni ceux de Bing, mais de disposer de son propre index du web. Une alternative pour ceux qui cherchent plus de souveraineté numérique. Reste à voir si la qualité de ses résultats permettra de rivaliser avec les géants américains.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/culture-tech/web/3356281_qui-est-derriere-ibou-le-moteur-de-recherche-francais-qui-veut-remplacer-google"
+      },
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/ce-moteur-de-recherche-francais-veut-vous-faire-oublier-google.html"
+      }
+     ]
+    },
+    {
+     "title": "De fausses applis en tête de l'App Store volaient des comptes Facebook",
+     "summary": "Un chercheur en sécurité a découvert 19 fausses versions de l'application Meta Ads Manager sur l'App Store d'Apple, validées par la plateforme. L'une d'elles a même occupé la première place grâce à une publicité achetée. Ces applis volaient les identifiants Facebook. Avant de télécharger une application, vérifiez le nom de l'éditeur et le nombre d'avis.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/apple-a-vendu-la-premiere-place-de-lapp-store-a-de-fausses-applis-qui-volaient-des-comptes-facebook.html"
+      }
+     ]
+    },
+    {
+     "title": "Chrome va bloquer certains sites à partir du 15 mars",
+     "summary": "Google va durcir les règles de sécurité de son navigateur Chrome à partir du 15 mars 2027. Certains certificats utilisés par les sites web pour sécuriser la connexion ne seront plus acceptés, ce qui pourrait bloquer l'accès à des milliers de sites qui ne se mettent pas en conformité. Pour les internautes, rien à faire : ce sont les sites concernés qui doivent se mettre à jour.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/chrome-va-bientot-bloquer-des-milliers-de-sites-web-on-vous-explique-pourquoi.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "name": "Santé & bien-être",
+   "color": "#0E7C86",
+   "items": [
+    {
+     "title": "Alzheimer : un risque accru de 53 % chez les diabétiques de type 2",
+     "summary": "Une revue de 40 études menées dans le monde entier montre que les personnes atteintes de diabète de type 2 ont un risque accru de 53 % de développer la maladie d'Alzheimer. Ces résultats renforcent le lien entre santé métabolique et santé du cerveau. Bien équilibrer son diabète, par l'alimentation, l'activité physique et le traitement, pourrait donc aussi contribuer à protéger sa mémoire.",
+     "perspective": "Il s'agit d'une association statistique : elle ne prouve pas que le diabète cause directement la maladie.",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sante/actualites/diabete-type-2-alzheimer-risque-accru-53-chez-diabetiques-type-2-ce-revele-analyse-40-etudes-139958/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Colorants et contaminants alimentaires associés à l'hypertension",
+     "summary": "Grâce au suivi de plus de 100 000 Français, l'Inserm pointe des associations inquiétantes entre la consommation de certains colorants et contaminants alimentaires et le risque d'hypertension et de maladies cardiovasculaires. Ces travaux appellent à approfondir les recherches. En attendant, limiter les produits ultra-transformés et privilégier les aliments bruts reste un conseil de bon sens.",
+     "perspective": "Libération parle d'« associations » : un lien statistique, pas encore une preuve de cause à effet.",
+     "sources": [
+      {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/societe/sante/colorants-et-contaminants-alimentaires-linserm-pointe-des-associations-inquietantes-avec-lhypertension-et-les-maladies-cardiovasculaires-20261208_BS7X7FSFFBB6TKWBFXJQKWHPGU/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "#C0306A",
+   "items": [
+    {
+     "title": "Euro de handball : les Bleues qualifiées pour le tour principal",
+     "summary": "Pour leur deuxième match à l'Euro, les handballeuses françaises ont signé une large victoire face aux îles Féroé. Elles sont désormais qualifiées pour le tour principal de la compétition. Après leur succès contre la Pologne, les Bleues de Sébastien Gardillou confirment leur bon début de tournoi, avec l'ambition de retrouver le podium européen.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/bien-superieures-aux-iles-feroe-les-bleues-se-sont-qualifiees-pour-le-tour-principal-de-l-euro-2026-de-handball_8318991.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    },
+    {
+     "title": "Ligue des champions : le PSG se déplace à Aston Villa ce soir",
+     "summary": "Le PSG affronte Aston Villa en Angleterre ce mardi soir, en Ligue des champions. Tenus en échec par la Roma lors de leur dernier match européen, les Parisiens, doubles champions d'Europe, veulent repartir de l'avant malgré plusieurs absences. Le jeune Senny Mayulu, 20 ans, formé au club, s'impose comme l'une des bonnes surprises de ce début de saison.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/ligue-des-champions-malgre-les-absences-le-psg-veut-reprendre-sa-marche-en-avant-face-a-aston-villa-20261207"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/senny-mayulu-l-eclosion-d-un-titi-qui-tombe-a-pic-pour-le-psg-avant-d-affronter-aston-villa-en-ligue-des-champions_8318448.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/aston-villa-psg-on-reste-ouverts-mais-c-est-tres-difficile-d-ameliorer-l-equipe-luis-enrique-droit-dans-ses-bottes-sur-le-mercato-20261207"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/psg-une-defaite-n-est-jamais-acceptable-nuno-mendes-ambitieux-avant-d-affronter-aston-villa-20261207"
+      }
+     ]
+    },
+    {
+     "title": "Didier Deschamps honoré par le prince Albert II à Monaco",
+     "summary": "L'ancien sélectionneur de l'équipe de France de football, Didier Deschamps, a reçu lundi soir à Monaco un prix remis par le prince Albert II. Une distinction qui salue, selon Le Figaro, « l'empreinte d'un meneur d'hommes hors pair ». Champion du monde comme joueur en 1998 et comme sélectionneur en 2018, il a marqué durablement l'histoire du football français.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/equipe-de-france/didier-deschamps-recoit-un-prix-a-monaco-20261207"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture & sorties",
+   "color": "#A07400",
+   "items": [
+    {
+     "title": "« Mariage au goût d'orange », le film choral de Christophe Honoré",
+     "summary": "Christophe Honoré signe avec « Mariage au goût d'orange » un film choral inspiré de sa propre vie, l'une des belles surprises du dernier Festival de Cannes. La jeune actrice Malou Khebizi, 23 ans, y fait une apparition remarquée. La critique salue un film bouleversant et lumineux, à découvrir en salles.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/mariage-au-gout-d-orange-le-film-choral-bouleversant-de-christophe-honore_8301069.html#xtor=RSS-3-%5Bculture%5D"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/08/dans-mariage-au-gout-d-orange-de-christophe-honore-l-irruption-pleine-de-grace-de-malou-khebizi_6819428_4500055.html"
+      }
+     ]
+    },
+    {
+     "title": "Golden Globes : « L'Odyssée » en tête des nominations",
+     "summary": "Les nominations aux Golden Globes ont été dévoilées : « L'Odyssée » arrive en tête, suivi de près par « La Bola Negra » et « L'Invitation ». La sélection consacre les grandes productions américaines. La cérémonie aura lieu le 10 janvier et donne souvent un premier aperçu de la course aux Oscars.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/cinema/golden-globes-2027-l-odyssee-en-tete-des-nominations_8318403.html#xtor=RSS-3-%5Bculture%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonne",
+   "name": "Bonne nouvelle",
+   "color": "#E8590C",
+   "items": [
+    {
+     "title": "À Nantes, des parents sauvent l'école de leurs enfants en treize jours",
+     "summary": "Mis devant le fait accompli par une décision qui menaçait l'école de leurs enfants, une poignée de parents nantais très déterminés ont réagi en un temps record. En seulement treize jours, ils ont monté une association et réussi à sauver l'établissement. Une belle démonstration de ce que la mobilisation collective et la solidarité entre familles peuvent accomplir.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/nantes/mis-devant-le-fait-accompli-ces-parents-sauvent-l-ecole-de-leurs-enfants-en-un-temps-record-20261208"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
