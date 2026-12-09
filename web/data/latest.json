@@ -1,76 +1,92 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-08T06:49+01:00",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T06:48+01:00",
  "reading_minutes": 8,
  "top": [
   {
-   "title": "La NASA dévoile les premières images du télescope spatial Roman",
-   "summary": "La NASA a publié lundi les premières images de son nouveau télescope spatial Nancy Grace Roman, lancé en août. Ce télescope doit cartographier de vastes portions du cosmos avec une grande précision. Sa mission : mieux comprendre l'énergie noire et la matière noire, qui composent l'essentiel de l'Univers, et découvrir de nombreuses exoplanètes. Ces premiers clichés spectaculaires confirment le bon fonctionnement de l'instrument.",
-   "perspective": "",
+   "title": "Grand froid : la France a frôlé le blackout électrique",
+   "summary": "Avec la baisse des températures, la consommation d'électricité a fortement augmenté et la France a frôlé un seuil critique qui aurait pu provoquer des coupures. Parallèlement, quatre départements de l'Est sont en vigilance orange neige et verglas : Haute-Marne, Meurthe-et-Moselle, Vosges et Haute-Saône. Aux heures de pointe, le matin et en début de soirée, limiter son usage du chauffage électrique et des gros appareils aide à soulager le réseau.",
+   "perspective": "Une seule source (BFMTV) évoque le risque de blackout : le gestionnaire du réseau RTE n'est pas cité sur l'ampleur réelle de la menace.",
    "sources": [
     {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sciences/espace/la-nasa-devoile-les-premieres-images-du-telescope-roman-charge-de-cartographier-le-cosmos_8319048.html#xtor=RSS-3-%5Bsciences%5D"
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-face-aux-faibles-temperatures-la-france-a-frole-le-blackout-electrique_VN-202612090091.html"
     },
     {
      "name": "Ouest-France",
-     "url": "https://www.ouest-france.fr/sciences/espace/en-images-la-nasa-devoile-les-premieres-images-de-son-nouveau-telescope-spatial-roman-93102308-f28c-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+     "url": "https://www.ouest-france.fr/meteo/neige-et-verglas-quatre-departements-de-lest-en-vigilance-orange-des-chutes-de-neige-et-des-pluies-verglacantes-attendues-cfe99ee2-f38d-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
     },
     {
      "name": "BFMTV",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-la-nasa-devoile-les-premiers-cliches-de-son-telescope-roman-qui-cartographie-le-cosmos_VN-202612080088.html"
+     "url": "https://www.bfmtv.com/meteo/neige/video-neige-verglas-dans-les-vosges-les-saleuses-entrent-en-action-pour-securiser-les-routes_VN-202612090086.html"
     }
    ]
   },
   {
-   "title": "Bruxelles s'apprête à valider l'aide publique à EDF pour six réacteurs EPR2",
-   "summary": "La Commission européenne entend valider l'aide de l'État français à EDF pour la construction de six nouveaux réacteurs nucléaires EPR2. Jamais Bruxelles n'avait autorisé une aide publique d'un tel montant. En parallèle, l'industrie française se prépare à fabriquer en série les composants de ces réacteurs, un défi inédit. Ce programme doit assurer une partie de la production d'électricité française dans les décennies à venir.",
+   "title": "BeIN Sports décroche les droits télé de la Ligue 1 pour 2027-2032",
+   "summary": "La Ligue de football professionnel a attribué à BeIN Sports les droits de diffusion de la Ligue 1 pour la période 2027-2032, pour 300 millions d'euros en moyenne par saison. Disney+, qui semblait tenir la corde, a vu son offre rejetée. Pour les clubs, souvent en difficulté financière, c'est une bouffée d'oxygène. Pour les supporters, il faudra un abonnement BeIN pour suivre le championnat à partir de 2027.",
    "perspective": "",
    "sources": [
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html"
+     "url": "https://www.lemonde.fr/football/article/2026/12/08/bein-sports-obtient-les-droits-televisuels-de-la-ligue-1-de-football-pour-la-periode-2027-2032_6819542_1616938.html"
     },
     {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/reportage-c-est-inedit-d-etre-en-mesure-de-fabriquer-autant-de-composants-pour-le-nouveau-nucleaire-comment-la-france-releve-le-defi-de-fabriquer-des-epr2-a-la-chaine_8318934.html#xtor=RSS-3-%5Beconomie%5D"
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/08/une-bouffee-d-oxygene-pour-les-clubs-pour-300-millions-d-euros-par-saison-bein-sports-s-offre-les-droits-tv-de-la-ligue-1_6819557_3242.html"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/sport/football/ligue-1/4268750-20261208-droits-tv-bein-sports-rafle-mise-contre-disney-offre-300-millions-euros-saison?at_medium=display&at_campaign=149"
     }
    ]
   },
   {
-   "title": "Grand froid : Météo-France déclenche des vigilances verglas et neige",
-   "summary": "Le froid s'accentue en ce début de semaine, avec des gelées quasi généralisées et des températures inférieures aux normales de saison. Météo-France a déclenché de nouvelles vigilances pour ce mardi, notamment pour le grand froid, le verglas et des risques de neige en plaine. Sur la route, ralentissez et augmentez les distances de sécurité. Pensez aussi aux personnes âgées ou isolées de votre entourage.",
+   "title": "Ligue des champions : le PSG arrache le nul à Aston Villa",
+   "summary": "Largement dominé, le PSG a obtenu un match nul (1-1) mardi soir sur la pelouse d'Aston Villa, à Birmingham, grâce à un but de Willian Pacho à la 89e minute, sur son seul tir cadré. Privés de Désiré Doué et de Khvicha Kvaratskhelia, les Parisiens restent invaincus mais enchaînent un deuxième nul. Luis Enrique a parlé de leur « pire match en termes de précision », tout en se disant « fier ».",
    "perspective": "",
    "sources": [
     {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-grand-froid-verglas-risques-de-neige-en-plaine-meteo-france-declenche-de-nouvelles-vigilances-pour-ce-mardi_VN-202612080108.html"
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/09/ligue-des-champions-le-psg-arrache-un-match-nul-inespere-face-a-aston-villa-apres-avoir-ete-largement-domine_6819653_3242.html"
     },
     {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/meteo/video-des-temperatures-en-dessous-des-moyennes-de-saison-avec-des-gelees-generalisees_VN-202612080079.html"
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-psg-evite-la-defaite-de-justesse-contre-aston-villa-et-reste-invaincu-en-ligue-des-champions_8320821.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/aston-villa-psg-notre-pire-match-en-termes-de-precision-luis-enrique-agace-mais-fier-20261209"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/08/ligue-des-champions-le-resume-du-match-nul-poussif-du-psg-face-a-aston-villa_6819558_3242.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/foot/psg/en-ligue-des-champions-le-psg-cherche-encore-la-solution-pour-compenser-les-absences-de-desire-doue-et-khvicha-kvaratskhelia_8320845.html#xtor=RSS-3-%5Bsports%5D"
     }
    ]
   },
   {
-   "title": "Un anticorps neutralise deux types de toxines de venin de serpent",
-   "summary": "Des chercheurs ont mis au point un anticorps polyvalent capable de neutraliser deux types de toxines présentes dans le venin de certaines espèces de serpents. Chez la souris, il a protégé contre des doses mortelles. Les morsures de serpent tuent des dizaines de milliers de personnes chaque année, surtout en Afrique et en Asie. Cette approche pourrait déboucher sur des antivenins plus efficaces et plus faciles à produire.",
-   "perspective": "Résultats obtenus chez la souris (Nature) : des essais chez l'humain restent nécessaires.",
+   "title": "La banquise arctique atteint son plus bas niveau",
+   "summary": "Selon un rapport américain, la banquise arctique est à son plus bas niveau. Ce recul, largement dû au changement climatique, s'accompagne de terres inhabituellement vertes et d'une acidification des eaux. L'Arctique se réchauffe plusieurs fois plus vite que le reste de la planète, avec des conséquences sur la faune, les populations locales et, plus largement, sur la circulation atmosphérique et le climat mondial.",
+   "perspective": "",
    "sources": [
     {
-     "name": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03901-7"
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/09/la-banquise-arctique-a-son-plus-bas-niveau-selon-un-rapport-americain_6819560_3244.html"
     }
    ]
   }
  ],
  "figure": {
-  "value": "9 %",
-  "explanation": "La part des actifs en France qui exercent plusieurs activités professionnelles rémunérées, selon une enquête Ifop de 2026.",
+  "value": "24 %",
+  "explanation": "La part des salariés qui attendent réellement avec plaisir les fêtes de fin d'année organisées par leur entreprise, selon une étude.",
   "sources": [
    {
-    "name": "BFMTV",
-    "url": "https://www.bfmtv.com/economie/emploi/video-en-france-pres-d-un-actif-sur-dix-cumule-plusieurs-activites-professionnelles_VN-202612080107.html"
+    "name": "20 Minutes",
+    "url": "https://www.20minutes.fr/societe/4268689-20261208-secret-santa-flemme-enfer-fetes-entreprise-angoissent-racontez?at_medium=display&at_campaign=149"
    }
   ]
  },
@@ -81,39 +97,35 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Tesla et SpaceX renoncent à leur projet de fusion",
-     "summary": "Tesla et SpaceX, les deux entreprises d'Elon Musk, ont annoncé lundi mettre fin à leurs discussions en vue d'une fusion inédite, engagées à l'automne. Les deux groupes ne sont pas parvenus à s'entendre sur leurs valorisations respectives. Ce projet aurait réuni le constructeur de voitures électriques et le spécialiste des lanceurs spatiaux en un seul géant.",
+     "title": "Bourse et cryptos : les escrocs profitent de l'engouement des Français",
+     "summary": "Les Français ont retrouvé le goût de la Bourse et des cryptomonnaies, et les escrocs en profitent. Leurs moyens numériques se sont décuplés ces derniers mois : faux sites, fausses publicités avec des célébrités, faux conseillers. Avant d'investir, vérifiez que la plateforme figure sur les listes de l'Autorité des marchés financiers (AMF), et méfiez-vous des promesses de rendements élevés sans risque.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/secteur/high-tech/tesla-et-spacex-annoncent-mettre-un-terme-a-leur-projet-de-fusion-20261207"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html"
+       "url": "https://www.lefigaro.fr/economie/comment-les-escrocs-profitent-du-gout-retrouve-des-francais-pour-la-bourse-et-les-cryptomonnaies-20261208"
       }
      ]
     },
     {
-     "title": "L'or retrouve son statut de valeur refuge",
-     "summary": "Avec la chute des cryptomonnaies et la perte de confiance dans les monnaies électroniques, l'or retrouve des couleurs auprès des investisseurs. Le métal jaune remonte et redevient une valeur refuge, comme souvent en période d'incertitude. Pour les particuliers, investir dans l'or reste possible via des pièces, des lingots ou des fonds, mais son cours peut aussi baisser fortement.",
+     "title": "Jouets : comment les magasins éphémères cassent les prix",
+     "summary": "À l'approche de Noël, des magasins éphémères proposent des jouets à prix réduits pour attirer les familles. franceinfo a enquêté sur la façon dont ils parviennent à casser les prix. Les affaires peuvent être réelles, mais mieux vaut comparer avec les prix habituels, vérifier l'état des produits, les conditions de retour et la présence du marquage CE sur les jouets.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/decouverte/noel/cadeaux-de-noel-comment-les-magasins-ephemeres-de-jouets-parviennent-ils-a-casser-les-prix_8320824.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    },
+    {
+     "title": "Matériaux critiques : l'UE signe 19 partenariats pour moins dépendre de la Chine",
+     "summary": "La Commission européenne a publié mardi une liste de 19 nouveaux projets de partenariats avec des pays tiers pour sécuriser son approvisionnement en matériaux critiques. Ces ressources, comme certains métaux, sont indispensables aux batteries, aux éoliennes ou à l'électronique. L'objectif est de réduire la forte dépendance de l'Europe vis-à-vis de la Chine, principal fournisseur mondial.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/economie/il-est-victime-de-ses-qualites-l-or-retrouve-son-statut-de-valeur-refuge-et-remonte-avec-la-chute-des-cryptos-20261207"
-      }
-     ]
-    },
-    {
-     "title": "Le PEA attire de plus en plus d'épargnants",
-     "summary": "Le plan d'épargne en actions (PEA) séduit un nombre croissant de Français qui veulent investir en Bourse. Son principal atout : des avantages fiscaux sur les gains après cinq ans de détention. Il permet d'investir dans des actions européennes, directement ou via des fonds. Comme tout placement en Bourse, il comporte un risque de perte en capital et s'envisage sur le long terme.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/argent/article/2026/12/08/investir-en-bourse-pourquoi-le-plan-d-epargne-en-actions-attire-de-plus-en-plus-de-francais_6819390_1657007.html"
+       "url": "https://www.lefigaro.fr/conjoncture/pour-reduire-sa-dependance-a-la-chine-sur-les-materiaux-critiques-l-ue-annonce-19-partenariats-avec-des-pays-tiers-20261208"
       }
      ]
     }
@@ -125,35 +137,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Sous le supervolcan Toba, 180 km³ de magma",
-     "summary": "Il y a 74 000 ans, le supervolcan Toba, en Indonésie, provoquait l'une des plus grandes éruptions connues. Des chercheurs révèlent qu'environ 180 kilomètres cubes de magma se cacheraient aujourd'hui sous ce volcan. Cette mesure aide à évaluer son activité actuelle. Elle ne signifie pas qu'une éruption est imminente, mais justifie une surveillance attentive de ce géant endormi.",
+     "title": "Galilée aurait conçu une lunette avec plus de dix ans d'avance",
+     "summary": "Un indice retrouvé dans un manuscrit de 1666 laisse penser que Galilée aurait conçu un type de lunette astronomique plus de dix ans avant la date admise jusqu'ici. Si elle se confirme, cette découverte réécrirait une partie de l'histoire de l'instrument qui a révolutionné l'astronomie. Galilée avait observé avec ses lunettes les lunes de Jupiter et les phases de Vénus.",
+     "perspective": "Une seule source grand public (Futura) : l'interprétation du manuscrit reste à discuter par les historiens.",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-galilee-aurait-concu-lunette-astronomique-plus-10-ans-avance-indice-dormait-manuscrit-1666-140001/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "En Inde, un médicament vétérinaire a décimé les vautours",
+     "summary": "Dans les années 1990, l'Inde a utilisé un antidouleur vétérinaire pour soigner son bétail. Mais les vautours qui se nourrissaient des carcasses ont été empoisonnés, et leurs populations se sont effondrées. Sans ces nettoyeurs naturels, les carcasses se sont accumulées, favorisant les maladies, et la mortalité humaine a augmenté. Un exemple frappant des liens entre biodiversité et santé.",
      "perspective": "",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/planete/actualites/terre-il-y-74-000-ans-supervolcan-toba-entrait-eruption-terribles-consequences-180-km3-magma-cacheraient-aujourdhui-sous-lui-revelent-chercheurs-139964/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/sante/actualites/medicaments-annees-1990-inde-utilise-medicament-soigner-son-betail-vautours-disparaissent-mortalite-humaine-augmente-139951/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "Le marc de café, un futur carburant ?",
-     "summary": "L'huile contenue dans le marc de café pourrait un jour servir de carburant. Les chercheurs étudient comment l'extraire et la transformer en biocarburant à partir de ce déchet produit en grande quantité chaque jour. On est encore loin de détrôner le diesel, mais cette piste pourrait valoriser un résidu habituellement jeté et réduire la dépendance aux énergies fossiles.",
+     "title": "Opérée pour une hernie, elle avait un parasite de serpent",
+     "summary": "Une équipe chirurgicale française a opéré une femme pour une suspicion de hernie. À la surprise des médecins, elle a découvert à la place un parasite habituellement présent chez les serpents. Ce cas rarissime intrigue les spécialistes, qui cherchent à comprendre comment la patiente a pu être infectée. Une découverte qui rappelle que certains parasites animaux peuvent, exceptionnellement, se retrouver chez l'humain.",
      "perspective": "",
      "sources": [
       {
-       "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/high-tech/transports/carburer-au-cafe-les-vertus-cachees-du-marc_196718?xtor=RSS-12"
-      }
-     ]
-    },
-    {
-     "title": "Sophie Adenot raconte ses expériences contre le cancer dans l'espace",
-     "summary": "De retour sur Terre début octobre après huit mois à bord de la Station spatiale internationale, l'astronaute française Sophie Adenot se réjouit des nombreuses expériences menées en orbite. Plusieurs d'entre elles visaient à faire progresser les traitements contre le cancer. L'apesanteur permet en effet d'étudier les cellules dans des conditions impossibles à reproduire sur Terre.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sciences/espace/sophie-adenot/on-a-fait-beaucoup-d-experiences-dans-l-espace-pour-faire-progresser-les-traitements-anticancereux-se-rejouit-sophie-adenot_8318178.html#xtor=RSS-3-%5Bsciences%5D"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/08/des-chirurgiens-operent-une-femme-pour-suspicion-de-hernie-et-decouvrent-un-parasite-de-serpent_6819464_6579630.html"
       }
      ]
     }
@@ -165,39 +177,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "ibou, un moteur de recherche français pour concurrencer Google",
-     "summary": "Ouvert à tous depuis lundi, ibou est un nouveau moteur de recherche 100 % français. Il promet de ne recycler ni les résultats de Google ni ceux de Bing, mais de disposer de son propre index du web. Une alternative pour ceux qui cherchent plus de souveraineté numérique. Reste à voir si la qualité de ses résultats permettra de rivaliser avec les géants américains.",
+     "title": "Un avion qui décolle presque tout seul, une première",
+     "summary": "Le constructeur brésilien Embraer a développé l'EATS, un système qui automatise une grande partie de la phase de décollage d'un avion. Les pilotes conservent toutefois certaines responsabilités et peuvent reprendre la main à tout moment. Une étape vers des cockpits plus automatisés, destinée à réduire la charge de travail des équipages lors de cette phase délicate du vol.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/cet-avion-peut-decoller-presque-tout-seul-cest-une-premiere.html"
+      }
+     ]
+    },
+    {
+     "title": "GTA 6 jouable sans console sur les téléviseurs Samsung",
+     "summary": "Le jeu vidéo GTA 6 peut désormais être lancé sans console sur les téléviseurs Samsung sortis depuis 2021, grâce au service Xbox Cloud Gaming. Le jeu tourne sur des serveurs distants et l'image est transmise à la télévision par Internet. Il faut un abonnement, une manette compatible et une bonne connexion. Une façon d'y jouer sans acheter de PS5 ou de Xbox.",
      "perspective": "",
      "sources": [
       {
        "name": "Frandroid",
-       "url": "https://www.frandroid.com/culture-tech/web/3356281_qui-est-derriere-ibou-le-moteur-de-recherche-francais-qui-veut-remplacer-google"
-      },
-      {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/ce-moteur-de-recherche-francais-veut-vous-faire-oublier-google.html"
+       "url": "https://www.frandroid.com/produits-android/console/3357805_plus-besoin-de-ps5-ou-de-xbox-gta-6-tourne-maintenant-sur-votre-tv-samsung-sans-console"
       }
      ]
     },
     {
-     "title": "De fausses applis en tête de l'App Store volaient des comptes Facebook",
-     "summary": "Un chercheur en sécurité a découvert 19 fausses versions de l'application Meta Ads Manager sur l'App Store d'Apple, validées par la plateforme. L'une d'elles a même occupé la première place grâce à une publicité achetée. Ces applis volaient les identifiants Facebook. Avant de télécharger une application, vérifiez le nom de l'éditeur et le nombre d'avis.",
+     "title": "Faute de fusée européenne, OneWeb s'appuie encore sur SpaceX",
+     "summary": "Une fusée Falcon 9 de SpaceX a placé en orbite 32 satellites du réseau OneWeb, construits par Airbus à Toulouse. Faute de lanceur européen disponible pour cette mission, le réseau satellitaire, partenaire de l'Europe, doit encore recourir à son concurrent américain. Un rappel de la dépendance européenne en matière d'accès à l'espace.",
      "perspective": "",
      "sources": [
       {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/apple-a-vendu-la-premiere-place-de-lapp-store-a-de-fausses-applis-qui-volaient-des-comptes-facebook.html"
-      }
-     ]
-    },
-    {
-     "title": "Chrome va bloquer certains sites à partir du 15 mars",
-     "summary": "Google va durcir les règles de sécurité de son navigateur Chrome à partir du 15 mars 2027. Certains certificats utilisés par les sites web pour sécuriser la connexion ne seront plus acceptés, ce qui pourrait bloquer l'accès à des milliers de sites qui ne se mettent pas en conformité. Pour les internautes, rien à faire : ce sont les sites concernés qui doivent se mettre à jour.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/chrome-va-bientot-bloquer-des-milliers-de-sites-web-on-vous-explique-pourquoi.html"
+       "name": "Numerama",
+       "url": "https://www.numerama.com/tech/2395695-pas-de-fusee-europeenne-pour-faire-le-job-le-reseau-satellitaire-oneweb-doit-encore-se-reposer-sur-spacex.html"
       }
      ]
     }
@@ -209,24 +217,28 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Alzheimer : un risque accru de 53 % chez les diabétiques de type 2",
-     "summary": "Une revue de 40 études menées dans le monde entier montre que les personnes atteintes de diabète de type 2 ont un risque accru de 53 % de développer la maladie d'Alzheimer. Ces résultats renforcent le lien entre santé métabolique et santé du cerveau. Bien équilibrer son diabète, par l'alimentation, l'activité physique et le traitement, pourrait donc aussi contribuer à protéger sa mémoire.",
-     "perspective": "Il s'agit d'une association statistique : elle ne prouve pas que le diabète cause directement la maladie.",
+     "title": "Les culottes menstruelles remboursées rencontrent un grand succès",
+     "summary": "Depuis le 1er octobre, les culottes menstruelles sont remboursées en pharmacie pour les jeunes femmes. Plus de 160 000 adolescentes et jeunes femmes ont déjà bénéficié du dispositif. Ce succès se heurte toutefois à des stocks limités dans certaines pharmacies. Si vous êtes concernée, renseignez-vous auprès de votre pharmacien pour connaître les conditions d'âge et les disponibilités.",
+     "perspective": "",
      "sources": [
       {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sante/actualites/diabete-type-2-alzheimer-risque-accru-53-chez-diabetiques-type-2-ce-revele-analyse-40-etudes-139958/#xtor%3DRSS-8"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/info-franceinfo-le-succes-des-culottes-menstruelles-remboursees-en-pharmacie-malgre-des-stocks-limites_8320707.html#xtor=RSS-3-%5Beconomie%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/info-franceinfo-le-succes-des-culottes-menstruelles-remboursees-en-pharmacie-malgre-des-stocks-limites_8320707.html#xtor=RSS-3-[lestitres]"
       }
      ]
     },
     {
-     "title": "Colorants et contaminants alimentaires associés à l'hypertension",
-     "summary": "Grâce au suivi de plus de 100 000 Français, l'Inserm pointe des associations inquiétantes entre la consommation de certains colorants et contaminants alimentaires et le risque d'hypertension et de maladies cardiovasculaires. Ces travaux appellent à approfondir les recherches. En attendant, limiter les produits ultra-transformés et privilégier les aliments bruts reste un conseil de bon sens.",
-     "perspective": "Libération parle d'« associations » : un lien statistique, pas encore une preuve de cause à effet.",
+     "title": "Gelée royale : que valent vraiment ses promesses ?",
+     "summary": "Réputée renforcer les défenses immunitaires et lutter contre la fatigue, la gelée royale séduit de plus en plus de consommateurs en hiver. Mais les preuves scientifiques de son efficacité restent limitées. Elle peut aussi provoquer des allergies, notamment chez les personnes asthmatiques ou allergiques aux produits de la ruche. Mieux vaut demander l'avis d'un pharmacien avant d'en consommer.",
+     "perspective": "",
      "sources": [
       {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/societe/sante/colorants-et-contaminants-alimentaires-linserm-pointe-des-associations-inquietantes-avec-lhypertension-et-les-maladies-cardiovasculaires-20261208_BS7X7FSFFBB6TKWBFXJQKWHPGU/"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/alimentation/gelee-royale-que-valent-vraiment-les-promesses-de-ce-complement-alimentaire_8320296.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
@@ -238,47 +250,47 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Euro de handball : les Bleues qualifiées pour le tour principal",
-     "summary": "Pour leur deuxième match à l'Euro, les handballeuses françaises ont signé une large victoire face aux îles Féroé. Elles sont désormais qualifiées pour le tour principal de la compétition. Après leur succès contre la Pologne, les Bleues de Sébastien Gardillou confirment leur bon début de tournoi, avec l'ambition de retrouver le podium européen.",
+     "title": "Ligue des champions : le Barça s'offre Manchester City",
+     "summary": "Le FC Barcelone a battu Manchester City mardi soir en Ligue des champions, et prend provisoirement la première place du classement. Un succès solide, sans être éclatant, face à l'un des favoris de la compétition. Lors de cette sixième journée, le Bayern Munich a de son côté sombré à domicile, tandis que le Slavia Prague a créé la sensation.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/bien-superieures-aux-iles-feroe-les-bleues-se-sont-qualifiees-pour-le-tour-principal-de-l-euro-2026-de-handball_8318991.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/solide-sans-etre-transcendant-le-barca-s-offre-manchester-city-en-ligue-des-champions_8320737.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/ligue-des-champions-la-sensation-slavia-prague-raphinha-et-de-bruyne-en-sauveurs-le-naufrage-bavarois-les-tops-et-les-flops-du-multiplex-20261209"
+      },
+      {
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/sports/20261208-ligue-des-champions-le-psg-arrache-le-nul-face-%C3%A0-aston-villa-le-bayern-sombre-%C3%A0-domicile"
       }
      ]
     },
     {
-     "title": "Ligue des champions : le PSG se déplace à Aston Villa ce soir",
-     "summary": "Le PSG affronte Aston Villa en Angleterre ce mardi soir, en Ligue des champions. Tenus en échec par la Roma lors de leur dernier match européen, les Parisiens, doubles champions d'Europe, veulent repartir de l'avant malgré plusieurs absences. Le jeune Senny Mayulu, 20 ans, formé au club, s'impose comme l'une des bonnes surprises de ce début de saison.",
+     "title": "Ligue 1 : Le Havre rétrogradé à titre conservatoire par la DNCG",
+     "summary": "En difficulté financière, Le Havre, lanterne rouge de Ligue 1, a été rétrogradé à titre conservatoire par la DNCG, le gendarme financier du football français. Le club a également reçu une interdiction de recruter des joueurs contre indemnités. Cette sanction, prise à titre conservatoire, n'est pas définitive à ce stade et pourra être réexaminée selon l'évolution de la situation financière du club.",
      "perspective": "",
      "sources": [
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/ligue-des-champions-malgre-les-absences-le-psg-veut-reprendre-sa-marche-en-avant-face-a-aston-villa-20261207"
-      },
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/senny-mayulu-l-eclosion-d-un-titi-qui-tombe-a-pic-pour-le-psg-avant-d-affronter-aston-villa-en-ligue-des-champions_8318448.html#xtor=RSS-3-%5Bsports%5D"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/aston-villa-psg-on-reste-ouverts-mais-c-est-tres-difficile-d-ameliorer-l-equipe-luis-enrique-droit-dans-ses-bottes-sur-le-mercato-20261207"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/psg-une-defaite-n-est-jamais-acceptable-nuno-mendes-ambitieux-avant-d-affronter-aston-villa-20261207"
+       "url": "https://www.franceinfo.fr/sports/foot/ligue-1/ligue-1-en-difficulte-financiere-le-havre-retrograde-a-titre-conservatoire-par-la-dncg_8320680.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     },
     {
-     "title": "Didier Deschamps honoré par le prince Albert II à Monaco",
-     "summary": "L'ancien sélectionneur de l'équipe de France de football, Didier Deschamps, a reçu lundi soir à Monaco un prix remis par le prince Albert II. Une distinction qui salue, selon Le Figaro, « l'empreinte d'un meneur d'hommes hors pair ». Champion du monde comme joueur en 1998 et comme sélectionneur en 2018, il a marqué durablement l'histoire du football français.",
-     "perspective": "",
+     "title": "Échecs : Sindarov à un pas du titre mondial",
+     "summary": "Le challenger ouzbek Javokhir Sindarov, 21 ans, a remporté brillamment la 12e partie du championnat du monde d'échecs à Genève, en sacrifiant sa dame, le jour de son anniversaire. Il se rapproche du titre suprême, mais le champion du monde indien Dommaraju Gukesh est revenu à un point à trois rondes de la fin. Le suspense reste entier.",
+     "perspective": "Les deux articles du Figaro décrivent l'écart à des moments différents du match : le score exact évolue à chaque partie.",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/equipe-de-france/didier-deschamps-recoit-un-prix-a-monaco-20261207"
+       "url": "https://www.lefigaro.fr/culture/championnat-du-monde-d-echecs-javokhir-sindarov-a-un-petit-pas-du-titre-supreme-20261208"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/culture/championnat-du-monde-d-echecs-gukesh-revient-vaillamment-a-un-point-de-sindarov-a-trois-rondes-de-la-fin-20261208"
       }
      ]
     }
@@ -290,28 +302,36 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "« Mariage au goût d'orange », le film choral de Christophe Honoré",
-     "summary": "Christophe Honoré signe avec « Mariage au goût d'orange » un film choral inspiré de sa propre vie, l'une des belles surprises du dernier Festival de Cannes. La jeune actrice Malou Khebizi, 23 ans, y fait une apparition remarquée. La critique salue un film bouleversant et lumineux, à découvrir en salles.",
+     "title": "Mort de Frank Miller, légende des comics",
+     "summary": "L'auteur américain de comics Frank Miller est mort dimanche à New York, à 69 ans. Scénariste et dessinateur, il a profondément renouvelé la bande dessinée américaine avec « Batman : The Dark Knight Returns », « Daredevil », « Sin City » ou « 300 ». Ses œuvres, au style sombre et graphique, ont aussi inspiré plusieurs films à succès et influencé des générations d'auteurs.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/mariage-au-gout-d-orange-le-film-choral-bouleversant-de-christophe-honore_8301069.html#xtor=RSS-3-%5Bculture%5D"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/culture/mort-de-frank-miller-scenariste-et-dessinateur-qui-a-cree-300-batman-dark-knight-et-sin-city-20261208"
       },
       {
        "name": "Le Monde",
-       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/08/dans-mariage-au-gout-d-orange-de-christophe-honore-l-irruption-pleine-de-grace-de-malou-khebizi_6819428_4500055.html"
+       "url": "https://www.lemonde.fr/culture/article/2026/12/09/frank-miller-en-cinq-bd-de-daredevil-a-300_6819722_3246.html"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/frank-miller-legende-des-comics-s-est-eteint-a-69-ans_8320581.html#xtor=RSS-3-%5Bculture%5D"
+      },
+      {
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/culture/20261208-frank-miller-l-auteur-de-sin-city-et-de-the-dark-knight-returns-est-mort-%C3%A0-69-ans"
       }
      ]
     },
     {
-     "title": "Golden Globes : « L'Odyssée » en tête des nominations",
-     "summary": "Les nominations aux Golden Globes ont été dévoilées : « L'Odyssée » arrive en tête, suivi de près par « La Bola Negra » et « L'Invitation ». La sélection consacre les grandes productions américaines. La cérémonie aura lieu le 10 janvier et donne souvent un premier aperçu de la course aux Oscars.",
+     "title": "« Girls », l'adolescence féminine au Grand Palais",
+     "summary": "L'exposition « Girls », à découvrir au Grand Palais à Paris à partir de ce mercredi, explore l'adolescence féminine à travers le regard de la société et de la mode. Initialement conçue pour le musée de la mode d'Anvers, elle interroge les images et les codes qui façonnent les jeunes filles. Une exposition à voir en famille pendant les vacances.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/cinema/golden-globes-2027-l-odyssee-en-tete-des-nominations_8318403.html#xtor=RSS-3-%5Bculture%5D"
+       "url": "https://www.franceinfo.fr/culture/arts-expos/girls-au-grand-palais-l-adolescence-feminine-passee-au-crible-de-la-societe-et-de-la-mode_8318658.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     }
@@ -323,13 +343,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "À Nantes, des parents sauvent l'école de leurs enfants en treize jours",
-     "summary": "Mis devant le fait accompli par une décision qui menaçait l'école de leurs enfants, une poignée de parents nantais très déterminés ont réagi en un temps record. En seulement treize jours, ils ont monté une association et réussi à sauver l'établissement. Une belle démonstration de ce que la mobilisation collective et la solidarité entre familles peuvent accomplir.",
+     "title": "Une « ambassade » numérique pour les Bretons du monde",
+     "summary": "Une « ambassade des Bretons du monde » vient de voir le jour. Cette plateforme numérique vise à mettre en relation les Bretons expatriés et les amis de la Bretagne, partout sur la planète. Entraide, échanges culturels, réseau professionnel : l'objectif est de faire vivre la culture bretonne au-delà des frontières. Un bel exemple d'attachement à ses racines.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/nantes/mis-devant-le-fait-accompli-ces-parents-sauvent-l-ecole-de-leurs-enfants-en-un-temps-record-20261208"
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/societe/4268715-20261209-bretons-partout-quoi-ambassade-bretons-monde-vient-naitre?at_medium=display&at_campaign=149"
       }
      ]
     }
