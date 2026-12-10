@@ -1,92 +1,96 @@
 {
- "date": "2026-12-09",
- "generated_at": "2026-12-09T06:48+01:00",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T06:48+01:00",
  "reading_minutes": 8,
  "top": [
   {
-   "title": "Grand froid : la France a frôlé le blackout électrique",
-   "summary": "Avec la baisse des températures, la consommation d'électricité a fortement augmenté et la France a frôlé un seuil critique qui aurait pu provoquer des coupures. Parallèlement, quatre départements de l'Est sont en vigilance orange neige et verglas : Haute-Marne, Meurthe-et-Moselle, Vosges et Haute-Saône. Aux heures de pointe, le matin et en début de soirée, limiter son usage du chauffage électrique et des gros appareils aide à soulager le réseau.",
-   "perspective": "Une seule source (BFMTV) évoque le risque de blackout : le gestionnaire du réseau RTE n'est pas cité sur l'ampleur réelle de la menace.",
-   "sources": [
-    {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-face-aux-faibles-temperatures-la-france-a-frole-le-blackout-electrique_VN-202612090091.html"
-    },
-    {
-     "name": "Ouest-France",
-     "url": "https://www.ouest-france.fr/meteo/neige-et-verglas-quatre-departements-de-lest-en-vigilance-orange-des-chutes-de-neige-et-des-pluies-verglacantes-attendues-cfe99ee2-f38d-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-    },
-    {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/meteo/neige/video-neige-verglas-dans-les-vosges-les-saleuses-entrent-en-action-pour-securiser-les-routes_VN-202612090086.html"
-    }
-   ]
-  },
-  {
-   "title": "BeIN Sports décroche les droits télé de la Ligue 1 pour 2027-2032",
-   "summary": "La Ligue de football professionnel a attribué à BeIN Sports les droits de diffusion de la Ligue 1 pour la période 2027-2032, pour 300 millions d'euros en moyenne par saison. Disney+, qui semblait tenir la corde, a vu son offre rejetée. Pour les clubs, souvent en difficulté financière, c'est une bouffée d'oxygène. Pour les supporters, il faudra un abonnement BeIN pour suivre le championnat à partir de 2027.",
+   "title": "Mort de Ginette Kolinka, rescapée d'Auschwitz et passeuse de mémoire",
+   "summary": "Ginette Kolinka, l'une des dernières rescapées du camp d'Auschwitz-Birkenau, est morte le 9 décembre à 101 ans. Arrêtée en 1944 à 19 ans, elle avait survécu à trois camps nazis. Pendant des décennies, elle a témoigné inlassablement devant des milliers d'élèves pour transmettre la mémoire de la Shoah. « J'espère que la haine disparaîtra de nos vocabulaires et qu'on pourra vivre ensemble », disait-elle.",
    "perspective": "",
    "sources": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/football/article/2026/12/08/bein-sports-obtient-les-droits-televisuels-de-la-ligue-1-de-football-pour-la-periode-2027-2032_6819542_1616938.html"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/article/2026/12/08/une-bouffee-d-oxygene-pour-les-clubs-pour-300-millions-d-euros-par-saison-bein-sports-s-offre-les-droits-tv-de-la-ligue-1_6819557_3242.html"
-    },
-    {
-     "name": "20 Minutes",
-     "url": "https://www.20minutes.fr/sport/football/ligue-1/4268750-20261208-droits-tv-bein-sports-rafle-mise-contre-disney-offre-300-millions-euros-saison?at_medium=display&at_campaign=149"
-    }
-   ]
-  },
-  {
-   "title": "Ligue des champions : le PSG arrache le nul à Aston Villa",
-   "summary": "Largement dominé, le PSG a obtenu un match nul (1-1) mardi soir sur la pelouse d'Aston Villa, à Birmingham, grâce à un but de Willian Pacho à la 89e minute, sur son seul tir cadré. Privés de Désiré Doué et de Khvicha Kvaratskhelia, les Parisiens restent invaincus mais enchaînent un deuxième nul. Luis Enrique a parlé de leur « pire match en termes de précision », tout en se disant « fier ».",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/article/2026/12/09/ligue-des-champions-le-psg-arrache-un-match-nul-inespere-face-a-aston-villa-apres-avoir-ete-largement-domine_6819653_3242.html"
-    },
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-psg-evite-la-defaite-de-justesse-contre-aston-villa-et-reste-invaincu-en-ligue-des-champions_8320821.html#xtor=RSS-3-%5Bsports%5D"
+     "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html#xtor=RSS-3-%5Bculture%5D"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans"
     },
     {
      "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/aston-villa-psg-notre-pire-match-en-termes-de-precision-luis-enrique-agace-mais-fier-20261209"
+     "url": "https://www.lefigaro.fr/actualite-france/ginette-kolinka-rescapee-d-auschwitz-birkenau-est-morte-a-101-ans-20261209"
     },
     {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/article/2026/12/08/ligue-des-champions-le-resume-du-match-nul-poussif-du-psg-face-a-aston-villa_6819558_3242.html"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sports/foot/psg/en-ligue-des-champions-le-psg-cherche-encore-la-solution-pour-compenser-les-absences-de-desire-doue-et-khvicha-kvaratskhelia_8320845.html#xtor=RSS-3-%5Bsports%5D"
+     "name": "Le Figaro",
+     "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/j-espere-que-la-haine-disparaitra-de-nos-vocabulaires-et-qu-on-pourra-vivre-ensemble-le-message-d-espoir-de-ginette-kolinka-dans-quelle-epoque-20250126"
     }
    ]
   },
   {
-   "title": "La banquise arctique atteint son plus bas niveau",
-   "summary": "Selon un rapport américain, la banquise arctique est à son plus bas niveau. Ce recul, largement dû au changement climatique, s'accompagne de terres inhabituellement vertes et d'une acidification des eaux. L'Arctique se réchauffe plusieurs fois plus vite que le reste de la planète, avec des conséquences sur la faune, les populations locales et, plus largement, sur la circulation atmosphérique et le climat mondial.",
+   "title": "Le ralentissement d'un grand courant océanique pourrait refroidir l'ouest de l'Europe",
+   "summary": "Une étude publiée mercredi dans la revue Nature alerte sur un possible ralentissement marqué de l'AMOC, le grand système de courants de l'Atlantique dont fait partie le Gulf Stream. Ce courant transporte de la chaleur vers l'Europe. S'il faiblissait fortement, l'Irlande, le Royaume-Uni, voire la Bretagne pourraient connaître un net refroidissement, à rebours du réchauffement global.",
+   "perspective": "L'étude évoque une « baisse possible » : l'ampleur et le calendrier d'un tel ralentissement restent débattus entre scientifiques.",
+   "sources": [
+    {
+     "name": "Libération",
+     "url": "https://www.liberation.fr/environnement/climat/ralentissement-de-lamoc-lirlande-le-royaume-uni-voire-la-bretagne-pourraient-nettement-se-refroidir-20261210_S6MQNXHD7ZEKTJCT6AFGTDZHTE/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT : un demi-litre d'eau pour 40 à 75 requêtes, selon OpenAI",
+   "summary": "OpenAI a publié pour la première fois des chiffres sur l'empreinte environnementale de ChatGPT. Selon son étude, un demi-litre d'eau est utilisé pour environ 40 à 75 requêtes, notamment pour refroidir les centres de données, qui consomment aussi beaucoup d'électricité. Cette publication, saluée comme la plus complète à ce jour pour une entreprise du secteur, ne permet toutefois pas de mesurer tous les impacts.",
+   "perspective": "Ces chiffres proviennent d'OpenAI elle-même : Le Monde souligne qu'ils ne couvrent pas l'ensemble de l'impact environnemental.",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "name": "Frandroid",
+     "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3359359_combien-deau-consomme-vraiment-votre-usage-quotidien-de-chatgpt-openai-donne-enfin-les-chiffres"
+    }
+   ]
+  },
+  {
+   "title": "Ligue des champions : Mbappé brille, Lens et Lille se relancent",
+   "summary": "Kylian Mbappé a signé un doublé exceptionnel mercredi sur la pelouse d'Arsenal, permettant au Real Madrid de poursuivre son sans-faute en Ligue des champions. Côté français, Lens a écrasé Bodo/Glimt 4-0, son plus large succès dans la compétition, porté par Florian Thauvin. Lille s'est imposé 1-0 à Stuttgart. Les deux clubs entretiennent leurs espoirs de qualification pour les barrages.",
    "perspective": "",
    "sources": [
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/planete/article/2026/12/09/la-banquise-arctique-a-son-plus-bas-niveau-selon-un-rapport-americain_6819560_3244.html"
+     "url": "https://www.lemonde.fr/sport/article/2026/12/10/kylian-mbappe-illumine-le-choc-de-ligue-des-champions-face-a-arsenal-et-permet-au-real-madrid-de-s-imposer_6819855_3242.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/kylian-mbappe-assomme-arsenal-et-permet-au-real-madrid-de-poursuivre-son-sans-faute-en-ligue-des-champions_8322324.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/09/ligue-des-champions-les-resumes-des-victoires-du-rc-lens-et-de-lille-qui-se-relancent-pour-la-suite-de-la-competition_6819854_3242.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/vainqueur-a-stuttgart-lille-enchaine-un-deuxieme-succes-en-ligue-des-champions-et-entretient-l-espoir-d-une-qualification-en-barrages_8322348.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html#xtor=RSS-3-%5Bsports%5D"
     }
    ]
   }
  ],
  "figure": {
-  "value": "24 %",
-  "explanation": "La part des salariés qui attendent réellement avec plaisir les fêtes de fin d'année organisées par leur entreprise, selon une étude.",
+  "value": "+12 °C",
+  "explanation": "La hausse brutale des températures en 48 heures dans plusieurs villes comme Paris, Amiens, La Rochelle ou Metz, après une période de gel et de brouillard givrant.",
   "sources": [
    {
-    "name": "20 Minutes",
-    "url": "https://www.20minutes.fr/societe/4268689-20261208-secret-santa-flemme-enfer-fetes-entreprise-angoissent-racontez?at_medium=display&at_campaign=149"
+    "name": "BFMTV",
+    "url": "https://www.bfmtv.com/meteo/neige/video-paris-amiens-la-rochelle-metz-une-brusque-hausse-des-temperatures-avec-12-degres-supplementaires-en-48-heures_VN-202612100116.html"
    }
   ]
  },
@@ -97,35 +101,47 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Bourse et cryptos : les escrocs profitent de l'engouement des Français",
-     "summary": "Les Français ont retrouvé le goût de la Bourse et des cryptomonnaies, et les escrocs en profitent. Leurs moyens numériques se sont décuplés ces derniers mois : faux sites, fausses publicités avec des célébrités, faux conseillers. Avant d'investir, vérifiez que la plateforme figure sur les listes de l'Autorité des marchés financiers (AMF), et méfiez-vous des promesses de rendements élevés sans risque.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/economie/comment-les-escrocs-profitent-du-gout-retrouve-des-francais-pour-la-bourse-et-les-cryptomonnaies-20261208"
-      }
-     ]
-    },
-    {
-     "title": "Jouets : comment les magasins éphémères cassent les prix",
-     "summary": "À l'approche de Noël, des magasins éphémères proposent des jouets à prix réduits pour attirer les familles. franceinfo a enquêté sur la façon dont ils parviennent à casser les prix. Les affaires peuvent être réelles, mais mieux vaut comparer avec les prix habituels, vérifier l'état des produits, les conditions de retour et la présence du marquage CE sur les jouets.",
+     "title": "Le panier de Noël baisse pour la troisième année de suite",
+     "summary": "Le panier de Noël établi par ICI (ex-France Bleu) s'élève à 153,74 euros en 2026, en légère baisse pour la troisième année consécutive. Après une forte période d'inflation, les prix des produits typiques des fêtes reculent légèrement. Une petite bonne nouvelle pour le budget du réveillon, même si les écarts restent importants selon les produits et les enseignes.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/decouverte/noel/cadeaux-de-noel-comment-les-magasins-ephemeres-de-jouets-parviennent-ils-a-casser-les-prix_8320824.html#xtor=RSS-3-%5Beconomie%5D"
+       "url": "https://www.franceinfo.fr/economie/le-panier-de-noel-ici-2026-s-etablit-a-153-74-euros-en-legere-baisse-pour-la-3e-annee-consecutive_8322846.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     },
     {
-     "title": "Matériaux critiques : l'UE signe 19 partenariats pour moins dépendre de la Chine",
-     "summary": "La Commission européenne a publié mardi une liste de 19 nouveaux projets de partenariats avec des pays tiers pour sécuriser son approvisionnement en matériaux critiques. Ces ressources, comme certains métaux, sont indispensables aux batteries, aux éoliennes ou à l'électronique. L'objectif est de réduire la forte dépendance de l'Europe vis-à-vis de la Chine, principal fournisseur mondial.",
+     "title": "MaPrimeRénov' n'aidera plus les petits travaux d'économie d'énergie",
+     "summary": "Le budget de MaPrimeRénov' est réduit : l'enveloppe pour les rénovations globales de maisons individuelles sera divisée par deux, et l'aide ne financera plus les petits travaux d'économie d'énergie. D'autres dispositifs restent mobilisables, comme les certificats d'économies d'énergie (CEE), l'éco-prêt à taux zéro ou une TVA réduite. Si vous avez un projet, renseignez-vous auprès d'un conseiller France Rénov'.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conjoncture/pour-reduire-sa-dependance-a-la-chine-sur-les-materiaux-critiques-l-ue-annonce-19-partenariats-avec-des-pays-tiers-20261208"
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/societe/video-budget-ma-prime-renov-n-aidera-plus-au-financement-des-petits-travaux-d-economie-d-energie-et-voit-son-budget-reduit_VN-202612100091.html"
+      },
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/societe/video-apres-la-reduction-du-budget-de-ma-prime-renov-les-autres-aides-pour-realiser-des-travaux-d-economie-d-energie_VN-202612100097.html"
+      }
+     ]
+    },
+    {
+     "title": "TF1 relance son projet de rachat de M6",
+     "summary": "Quatre ans après l'échec d'un premier projet de fusion, Bouygues, TF1 et RTL Group ont signé mercredi un protocole d'accord pour que TF1 rachète M6. Le rapprochement pourrait intervenir en 2028, sous réserve du feu vert des autorités de la concurrence. Il réunirait les deux premiers groupes de télévision privée en France, dans un contexte de concurrence accrue des plateformes de streaming.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement_8322423.html#xtor=RSS-3-%5Beconomie%5D"
+      },
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/culture-tech/3359321_tf1-et-m6-retentent-la-fusion-quest-ce-qui-a-change-depuis-le-premier-echec-de-2022"
+      },
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/arts-stars/medias/4269018-20261210-tf1-relance-projet-rachat-m6-quatre-ans-apres-echec-fusion?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -137,35 +153,39 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Galilée aurait conçu une lunette avec plus de dix ans d'avance",
-     "summary": "Un indice retrouvé dans un manuscrit de 1666 laisse penser que Galilée aurait conçu un type de lunette astronomique plus de dix ans avant la date admise jusqu'ici. Si elle se confirme, cette découverte réécrirait une partie de l'histoire de l'instrument qui a révolutionné l'astronomie. Galilée avait observé avec ses lunettes les lunes de Jupiter et les phases de Vénus.",
-     "perspective": "Une seule source grand public (Futura) : l'interprétation du manuscrit reste à discuter par les historiens.",
+     "title": "Les Européens de l'ère glaciaire ont traversé le continent pour se métisser",
+     "summary": "L'ADN ancien révèle des métissages insoupçonnés entre les populations qui vivaient en Europe pendant la dernière glaciation. Une femme qui vivait il y a 23 000 ans dans le sud-ouest de la France présentait même des liens génétiques inattendus avec des populations de Sibérie. Ces travaux montrent que nos ancêtres se déplaçaient sur de longues distances, malgré des conditions climatiques extrêmes.",
+     "perspective": "",
      "sources": [
       {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/archeo-paleo/au-plus-fort-de-l-ere-glaciaire-les-anciens-europeens-ont-parcouru-des-kilometres-vers-le-sud-ouest-de-la-france_196752?xtor=RSS-4"
+      },
+      {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-galilee-aurait-concu-lunette-astronomique-plus-10-ans-avance-indice-dormait-manuscrit-1666-140001/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/sciences/actualites/prehistoire-il-y-23-000-ans-cette-femme-vivait-sud-ouest-france-son-adn-revele-liens-inattendus-siberie-139906/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "En Inde, un médicament vétérinaire a décimé les vautours",
-     "summary": "Dans les années 1990, l'Inde a utilisé un antidouleur vétérinaire pour soigner son bétail. Mais les vautours qui se nourrissaient des carcasses ont été empoisonnés, et leurs populations se sont effondrées. Sans ces nettoyeurs naturels, les carcasses se sont accumulées, favorisant les maladies, et la mortalité humaine a augmenté. Un exemple frappant des liens entre biodiversité et santé.",
+     "title": "Une étrange boule de bactéries pourrait éclairer nos origines",
+     "summary": "À Marseille, des chercheurs ont découvert une communauté étonnante de plus de 130 bactéries qui vivent, communiquent et se déplacent ensemble, comme un seul organisme. Cette organisation collective intrigue les scientifiques : elle pourrait aider à comprendre comment les premiers êtres vivants complexes, faits de plusieurs cellules, sont apparus sur Terre.",
      "perspective": "",
      "sources": [
       {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sante/actualites/medicaments-annees-1990-inde-utilise-medicament-soigner-son-betail-vautours-disparaissent-mortalite-humaine-augmente-139951/#xtor%3DRSS-8"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sciences/une-etrange-boule-de-bacteries-pourrait-nous-eclairer-sur-nos-origines_8321781.html#xtor=RSS-3-%5Bsciences%5D"
       }
      ]
     },
     {
-     "title": "Opérée pour une hernie, elle avait un parasite de serpent",
-     "summary": "Une équipe chirurgicale française a opéré une femme pour une suspicion de hernie. À la surprise des médecins, elle a découvert à la place un parasite habituellement présent chez les serpents. Ce cas rarissime intrigue les spécialistes, qui cherchent à comprendre comment la patiente a pu être infectée. Une découverte qui rappelle que certains parasites animaux peuvent, exceptionnellement, se retrouver chez l'humain.",
+     "title": "Des traces de découpe d'éléphant vieilles de 2,6 millions d'années",
+     "summary": "La découverte de restes d'éléphant âgés de 2,6 millions d'années, portant des marques de découpe et un crâne fracassé, fournit de nouvelles preuves que nos lointains ancêtres consommaient déjà la viande de très grands animaux. Ces traces, analysées dans la revue Nature, éclairent l'alimentation et les capacités techniques des premiers humains.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/08/des-chirurgiens-operent-une-femme-pour-suspicion-de-hernie-et-decouvrent-un-parasite-de-serpent_6819464_6579630.html"
+       "name": "Nature",
+       "url": "https://www.nature.com/articles/d41586-026-04029-4"
       }
      ]
     }
@@ -177,35 +197,39 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Un avion qui décolle presque tout seul, une première",
-     "summary": "Le constructeur brésilien Embraer a développé l'EATS, un système qui automatise une grande partie de la phase de décollage d'un avion. Les pilotes conservent toutefois certaines responsabilités et peuvent reprendre la main à tout moment. Une étape vers des cockpits plus automatisés, destinée à réduire la charge de travail des équipages lors de cette phase délicate du vol.",
+     "title": "LibreOffice bat des records de téléchargements",
+     "summary": "La suite bureautique gratuite et libre LibreOffice approche les 6 millions de téléchargements par mois, un niveau record depuis la rentrée. Traitement de texte, tableur, présentations : elle offre une alternative sans abonnement aux logiciels payants, et sans intelligence artificielle intégrée. Une option intéressante pour équiper un ordinateur sans frais.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/cet-avion-peut-decoller-presque-tout-seul-cest-une-premiere.html"
+       "url": "https://www.01net.com/actualites/pres-de-6-millions-de-telechargements-par-mois-libreoffice-bat-tous-les-records-sans-aucune-ia.html"
       }
      ]
     },
     {
-     "title": "GTA 6 jouable sans console sur les téléviseurs Samsung",
-     "summary": "Le jeu vidéo GTA 6 peut désormais être lancé sans console sur les téléviseurs Samsung sortis depuis 2021, grâce au service Xbox Cloud Gaming. Le jeu tourne sur des serveurs distants et l'image est transmise à la télévision par Internet. Il faut un abonnement, une manette compatible et une bonne connexion. Une façon d'y jouer sans acheter de PS5 ou de Xbox.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Frandroid",
-       "url": "https://www.frandroid.com/produits-android/console/3357805_plus-besoin-de-ps5-ou-de-xbox-gta-6-tourne-maintenant-sur-votre-tv-samsung-sans-console"
-      }
-     ]
-    },
-    {
-     "title": "Faute de fusée européenne, OneWeb s'appuie encore sur SpaceX",
-     "summary": "Une fusée Falcon 9 de SpaceX a placé en orbite 32 satellites du réseau OneWeb, construits par Airbus à Toulouse. Faute de lanceur européen disponible pour cette mission, le réseau satellitaire, partenaire de l'Europe, doit encore recourir à son concurrent américain. Un rappel de la dépendance européenne en matière d'accès à l'espace.",
+     "title": "Près d'un million d'études mises en ligne sans relecture en un an",
+     "summary": "Plus de 900 000 études scientifiques devraient avoir été publiées en ligne cette année sans relecture par les pairs, sous forme de « prépublications ». Ce format permet de partager rapidement des résultats, mais il expose aussi à des erreurs non corrigées. Quand un média cite une étude, il est utile de vérifier si elle a été publiée dans une revue scientifique après vérification.",
      "perspective": "",
      "sources": [
       {
        "name": "Numerama",
-       "url": "https://www.numerama.com/tech/2395695-pas-de-fusee-europeenne-pour-faire-le-job-le-reseau-satellitaire-oneweb-doit-encore-se-reposer-sur-spacex.html"
+       "url": "https://www.numerama.com/tech/2396625-pres-dun-million-detudes-mises-en-ligne-sans-relecture-en-un-an-la-science-croule-sous-les-prepublications.html"
+      }
+     ]
+    },
+    {
+     "title": "Rivian transforme son SUV R2 en robotaxi pour Uber",
+     "summary": "Le constructeur américain Rivian va transformer son SUV électrique R2 en taxi autonome, réservé à Uber. Le lancement est prévu en 2028 à San Francisco et Miami. Contrairement à Tesla, qui mise uniquement sur les caméras, Rivian équipe ses véhicules d'un lidar, un capteur laser qui mesure les distances. Les robotaxis ne sont pas encore autorisés en France.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/marques/rivian/3359291_rivian-transforme-son-r2-en-robotaxi-pour-uber-mais-il-faudra-attendre-2028"
+      },
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/marques/3359369_alors-que-volvo-abandonne-le-lidar-et-que-tesla-mise-tout-sur-les-cameras-rivian-fait-le-pari-inverse-sur-son-suv-r2"
       }
      ]
     }
@@ -217,28 +241,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Les culottes menstruelles remboursées rencontrent un grand succès",
-     "summary": "Depuis le 1er octobre, les culottes menstruelles sont remboursées en pharmacie pour les jeunes femmes. Plus de 160 000 adolescentes et jeunes femmes ont déjà bénéficié du dispositif. Ce succès se heurte toutefois à des stocks limités dans certaines pharmacies. Si vous êtes concernée, renseignez-vous auprès de votre pharmacien pour connaître les conditions d'âge et les disponibilités.",
+     "title": "Pastilles contre la toux : sont-elles vraiment efficaces ?",
+     "summary": "Maux de gorge, enrouement, toux sèche : face à ces symptômes banals, on se rue souvent sur les pastilles. Elles peuvent soulager temporairement en hydratant la gorge, mais ne soignent pas la cause. Boire régulièrement, se reposer et humidifier l'air restent efficaces. Si la toux dure plus de trois semaines ou s'accompagne de fièvre, consultez un médecin.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/info-franceinfo-le-succes-des-culottes-menstruelles-remboursees-en-pharmacie-malgre-des-stocks-limites_8320707.html#xtor=RSS-3-%5Beconomie%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/info-franceinfo-le-succes-des-culottes-menstruelles-remboursees-en-pharmacie-malgre-des-stocks-limites_8320707.html#xtor=RSS-3-[lestitres]"
+       "name": "Le Figaro",
+       "url": "https://sante.lefigaro.fr/mieux-etre/maux-de-gorge-enrouement-toux-seche-les-pastilles-contre-la-toux-sont-elles-vraiment-efficaces-20261210"
       }
      ]
     },
     {
-     "title": "Gelée royale : que valent vraiment ses promesses ?",
-     "summary": "Réputée renforcer les défenses immunitaires et lutter contre la fatigue, la gelée royale séduit de plus en plus de consommateurs en hiver. Mais les preuves scientifiques de son efficacité restent limitées. Elle peut aussi provoquer des allergies, notamment chez les personnes asthmatiques ou allergiques aux produits de la ruche. Mieux vaut demander l'avis d'un pharmacien avant d'en consommer.",
-     "perspective": "",
+     "title": "Foodwatch épingle dix produits avant les fêtes",
+     "summary": "L'association de défense des consommateurs Foodwatch dénonce dix produits vendus en supermarché, qu'elle juge trompeurs : emballages festifs, allégations exagérées ou composition décevante par rapport à la promesse. Elle appelle à redoubler de vigilance avant les fêtes. Le bon réflexe : lire la liste des ingrédients et comparer le prix au kilo plutôt que de se fier à l'emballage.",
+     "perspective": "Foodwatch est une association militante : les fabricants concernés peuvent contester son analyse.",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/alimentation/gelee-royale-que-valent-vraiment-les-promesses-de-ce-complement-alimentaire_8320296.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/economie/commerce/a-l-approche-des-fetes-foodwatch-epingle-dix-produits-vendus-en-supermarches-et-appelle-a-redoubler-de-vigilance-face-aux-arnaques_8321778.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
@@ -250,47 +270,39 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Ligue des champions : le Barça s'offre Manchester City",
-     "summary": "Le FC Barcelone a battu Manchester City mardi soir en Ligue des champions, et prend provisoirement la première place du classement. Un succès solide, sans être éclatant, face à l'un des favoris de la compétition. Lors de cette sixième journée, le Bayern Munich a de son côté sombré à domicile, tandis que le Slavia Prague a créé la sensation.",
+     "title": "Euro de handball : troisième victoire de rang pour les Bleues",
+     "summary": "Déjà qualifiées pour le tour principal, les handballeuses françaises ont battu l'Ukraine mercredi, pour une troisième victoire en trois matchs à l'Euro. La capitaine Grâce Zaadi espère que l'équipe va « monter en puissance » dans la suite de la compétition, où les adversaires seront plus redoutables.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/solide-sans-etre-transcendant-le-barca-s-offre-manchester-city-en-ligue-des-champions_8320737.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/les-francaises-deroulent-face-a-l-ukraine-et-signent-une-troisieme-victoire-de-rang-a-l-euro-de-handball_8322318.html#xtor=RSS-3-%5Bsports%5D"
       },
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/ligue-des-champions-la-sensation-slavia-prague-raphinha-et-de-bruyne-en-sauveurs-le-naufrage-bavarois-les-tops-et-les-flops-du-multiplex-20261209"
-      },
-      {
-       "name": "RFI",
-       "url": "https://www.rfi.fr/fr/sports/20261208-ligue-des-champions-le-psg-arrache-le-nul-face-%C3%A0-aston-villa-le-bayern-sombre-%C3%A0-domicile"
+       "url": "https://www.lefigaro.fr/sports/handball/euro-de-handball-apres-le-succes-face-a-l-ukraine-grace-zaadi-et-les-bleues-esperent-monter-en-puissance-20261209"
       }
      ]
     },
     {
-     "title": "Ligue 1 : Le Havre rétrogradé à titre conservatoire par la DNCG",
-     "summary": "En difficulté financière, Le Havre, lanterne rouge de Ligue 1, a été rétrogradé à titre conservatoire par la DNCG, le gendarme financier du football français. Le club a également reçu une interdiction de recruter des joueurs contre indemnités. Cette sanction, prise à titre conservatoire, n'est pas définitive à ce stade et pourra être réexaminée selon l'évolution de la situation financière du club.",
+     "title": "Christian Eriksen annonce sa retraite",
+     "summary": "Le footballeur danois Christian Eriksen, victime d'un arrêt cardiaque en plein match lors de l'Euro 2021, a annoncé la fin de sa carrière. Il avait de nouveau été victime d'un malaise lors d'un match amical en juin dernier. Son retour au plus haut niveau après son accident cardiaque avait ému le monde du football.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/foot/ligue-1/ligue-1-en-difficulte-financiere-le-havre-retrograde-a-titre-conservatoire-par-la-dncg_8320680.html#xtor=RSS-3-%5Bsports%5D"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/09/le-footballeur-danois-christian-eriksen-victime-d-un-arret-cardiaque-en-plein-match-en-2021-annonce-sa-retraite_6819805_3242.html"
       }
      ]
     },
     {
-     "title": "Échecs : Sindarov à un pas du titre mondial",
-     "summary": "Le challenger ouzbek Javokhir Sindarov, 21 ans, a remporté brillamment la 12e partie du championnat du monde d'échecs à Genève, en sacrifiant sa dame, le jour de son anniversaire. Il se rapproche du titre suprême, mais le champion du monde indien Dommaraju Gukesh est revenu à un point à trois rondes de la fin. Le suspense reste entier.",
-     "perspective": "Les deux articles du Figaro décrivent l'écart à des moments différents du match : le score exact évolue à chaque partie.",
+     "title": "Biathlon : Siegfried Mazet revient chez les Bleus",
+     "summary": "Après dix saisons passées à entraîner l'équipe de Norvège, Siegfried Mazet fait son retour avec l'équipe de France de biathlon comme entraîneur du tir. Il apporte, selon ses mots, « une vision radicalement différente » acquise auprès de la nation la plus titrée de la discipline. Un renfort de poids pour des Bleus déjà en tête de la Coupe du monde.",
+     "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/culture/championnat-du-monde-d-echecs-javokhir-sindarov-a-un-petit-pas-du-titre-supreme-20261208"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/culture/championnat-du-monde-d-echecs-gukesh-revient-vaillamment-a-un-point-de-sindarov-a-trois-rondes-de-la-fin-20261208"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/biathlon/biathlon-une-vision-radicalement-differente-apres-10-ans-en-norvege-siegfried-mazet-de-retour-avec-les-bleus-comme-entraineur-du-tir-96185cd2-f3cc-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -302,36 +314,32 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Mort de Frank Miller, légende des comics",
-     "summary": "L'auteur américain de comics Frank Miller est mort dimanche à New York, à 69 ans. Scénariste et dessinateur, il a profondément renouvelé la bande dessinée américaine avec « Batman : The Dark Knight Returns », « Daredevil », « Sin City » ou « 300 ». Ses œuvres, au style sombre et graphique, ont aussi inspiré plusieurs films à succès et influencé des générations d'auteurs.",
+     "title": "La poétesse Anne Carson reçoit son prix Nobel de littérature",
+     "summary": "L'écrivaine canadienne Anne Carson, installée en Islande, reçoit officiellement ce jeudi le prix Nobel de littérature 2026. Poétesse et helléniste, elle réinterprète les mythes grecs en vers, avec une grande liberté de forme. Ses textes ne sont pas toujours faciles d'accès : « Autobiographie du rouge » ou « Eros le doux-amer » sont de bonnes portes d'entrée.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/culture/mort-de-frank-miller-scenariste-et-dessinateur-qui-a-cree-300-batman-dark-knight-et-sin-city-20261208"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/culture/article/2026/12/09/frank-miller-en-cinq-bd-de-daredevil-a-300_6819722_3246.html"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/livres/prix-nobel-de-litterature-2026-anne-carson-une-poetesse-helleniste-qui-reinterprete-les-mythes-grecs-en-vers-et-en-toute-liberte_8264729.html#xtor=RSS-3-%5Bculture%5D"
       },
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/frank-miller-legende-des-comics-s-est-eteint-a-69-ans_8320581.html#xtor=RSS-3-%5Bculture%5D"
-      },
-      {
-       "name": "RFI",
-       "url": "https://www.rfi.fr/fr/culture/20261208-frank-miller-l-auteur-de-sin-city-et-de-the-dark-knight-returns-est-mort-%C3%A0-69-ans"
+       "url": "https://www.franceinfo.fr/culture/livres/autobiographie-du-rouge-eros-le-douxamer-atelier-albertine-anne-carson-prix-nobel-de-litterature-2026-en-cinq-livres-pour-les-neophytes_8319024.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     },
     {
-     "title": "« Girls », l'adolescence féminine au Grand Palais",
-     "summary": "L'exposition « Girls », à découvrir au Grand Palais à Paris à partir de ce mercredi, explore l'adolescence féminine à travers le regard de la société et de la mode. Initialement conçue pour le musée de la mode d'Anvers, elle interroge les images et les codes qui façonnent les jeunes filles. Une exposition à voir en famille pendant les vacances.",
-     "perspective": "",
+     "title": "La « robe de la vengeance » de Diana devient la plus chère du monde",
+     "summary": "La « revenge dress », la célèbre robe noire portée par la princesse Diana en 1994, a été vendue aux enchères pour plus de 5 millions d'euros. Elle devient ainsi la robe la plus chère au monde, devant celle portée par Marilyn Monroe pour chanter « Happy Birthday, Mr. President ». Un record qui témoigne de la fascination durable pour la princesse.",
+     "perspective": "franceinfo évoque 5,8 millions de dollars, Libération 7,2 millions : l'écart tient sans doute à l'inclusion ou non des frais d'enchères.",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/arts-expos/girls-au-grand-palais-l-adolescence-feminine-passee-au-crible-de-la-societe-et-de-la-mode_8318658.html#xtor=RSS-3-%5Bculture%5D"
+       "url": "https://www.franceinfo.fr/societe/familles-royales/vendue-a-plus-de-cinq-millions-d-euros-la-revenge-dress-de-la-princesse-diana-devient-la-robe-la-plus-chere-au-monde_8322411.html#xtor=RSS-3-%5Bculture%5D"
+      },
+      {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/lifestyle/mode/diana-surclasse-marilyn-la-robe-de-la-vengeance-bat-celle-de-happy-birthday-mr-president-aux-encheres-20261209_YVVRWI6CPVHELAVR245T66R3ZI/"
       }
      ]
     }
@@ -343,13 +351,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Une « ambassade » numérique pour les Bretons du monde",
-     "summary": "Une « ambassade des Bretons du monde » vient de voir le jour. Cette plateforme numérique vise à mettre en relation les Bretons expatriés et les amis de la Bretagne, partout sur la planète. Entraide, échanges culturels, réseau professionnel : l'objectif est de faire vivre la culture bretonne au-delà des frontières. Un bel exemple d'attachement à ses racines.",
+     "title": "Quand les animaux font de l'humour",
+     "summary": "Chaque année, les Comedy Wildlife Awards récompensent les photos d'animaux les plus drôles, saisies dans des postures ou des expressions inattendues. Le Monde présente une sélection des plus belles images finalistes : grimaces, chutes et situations cocasses. Au-delà du sourire, ce concours veut sensibiliser le public à la protection de la faune sauvage.",
      "perspective": "",
      "sources": [
       {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/societe/4268715-20261209-bretons-partout-quoi-ambassade-bretons-monde-vient-naitre?at_medium=display&at_campaign=149"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sciences/article/2026/12/09/lorsque-les-animaux-font-de-l-humour-notre-selection-des-plus-belles-photos-en-finale-du-prix-nikon_6819769_1650684.html"
       }
      ]
     }
