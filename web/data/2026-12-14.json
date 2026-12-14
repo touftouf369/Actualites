@@ -1,0 +1,367 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T06:49+01:00",
+ "reading_minutes": 9,
+ "top": [
+  {
+   "title": "Chine : un séisme de magnitude 5,8 fait au moins 61 morts dans le Gansu",
+   "summary": "Un tremblement de terre de magnitude 5,8 a frappé lundi à l'aube, vers 5 h 13, la province du Gansu, dans le nord-ouest de la Chine. Selon un bilan provisoire relayé par les médias d'État, il a fait au moins 61 morts et une centaine de blessés. Des bâtiments se sont effondrés et les opérations de secours sont en cours. Les autorités ont ordonné que tous les moyens soient mobilisés pour venir en aide aux sinistrés.",
+   "perspective": "Le bilan, provisoire, provient des médias d'État chinois et pourrait évoluer dans les prochaines heures.",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/monde/chine/en-chine-61-morts-dans-un-seisme-qui-a-secoue-le-nord-ouest-du-pays-selon-un-bilan-provisoire-a27d04c2-f77e-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/international/asie/chine/un-seisme-de-magnitude-5-8-fait-au-moins-61-morts-dans-le-nord-ouest-de-la-chine_AD-202612140066.html"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/monde/chine/4269738-20261214-batiments-effondres-magnitude-5-8-seisme-fait-moins-37-morts-chine?at_medium=display&at_campaign=149"
+    }
+   ]
+  },
+  {
+   "title": "Serbie : élan de solidarité après l'explosion d'une usine près de Belgrade",
+   "summary": "Au lendemain de l'explosion de l'usine d'explosifs Prva Iskra à Baric, à une trentaine de kilomètres au sud de Belgrade, le bilan atteint au moins 13 à 14 morts et plus de 1 800 blessés. Le bourg de 6 000 habitants est presque entièrement détruit et les recherches se poursuivent. Dans la capitale, des centaines d'habitants patientent dans le froid pour donner leur sang, tandis que les circonstances du drame restent à éclaircir.",
+   "perspective": "RFI compte 13 morts, franceinfo au moins 14 : les chiffres diffèrent encore selon les sources.",
+   "sources": [
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/fr/europe/20261213-serbie-apr%C3%A8s-l-explosion-de-l-usine-prva-iskra-le-pays-se-mobilise-pour-les-sinistr%C3%A9s"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html"
+    }
+   ]
+  },
+  {
+   "title": "Afrique de l'Est : l'ONU et la Croix-Rouge alertent sur un risque de famine",
+   "summary": "Le Programme alimentaire mondial, la FAO et la Croix-Rouge internationale s'inquiètent d'un risque de famine en Afrique de l'Est, où plusieurs millions de personnes sont en insécurité alimentaire aiguë. Près de 150 000 habitants du Soudan et du Soudan du Sud seraient même exposés à un niveau « catastrophique ». En cause : la sécheresse des derniers mois, qui a fait s'effondrer les récoltes et grimper les prix des denrées.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/fr/afrique/20261214-le-pam-la-fao-et-la-croix-rouge-internationale-s-inqui%C3%A8tent-d-un-risque-de-famine-en-afrique-de-l-est"
+    }
+   ]
+  },
+  {
+   "title": "Un message envoyé à travers la matière grâce à la gravité",
+   "summary": "Des physiciens de l'université du Queensland, en Australie, affirment avoir trouvé le moyen de coder et de transmettre un signal sous la forme d'un champ de gravité. Contrairement aux ondes radio, ce type de signal traverserait les obstacles, d'où son surnom de message « passe-muraille ». Les chercheurs y voient les prémices d'un tout nouveau mode de communication, dont les applications concrètes restent à démontrer.",
+   "perspective": "Une seule source pour l'instant : il s'agit d'une démonstration de laboratoire, pas encore d'une technologie utilisable.",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/un-message-passe-muraille_8282987.html#xtor=RSS-3-%5Bsciences%5D"
+    }
+   ]
+  }
+ ],
+ "figure": {
+  "value": "-87 %",
+  "explanation": "La réduction des captures de sole dans la Manche recommandée par les scientifiques pour 2027, face à l'épuisement des stocks.",
+  "sources": [
+   {
+    "name": "franceinfo",
+    "url": "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html#xtor=RSS-3-[lestitres]"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "eco",
+   "name": "Économie & conso",
+   "color": "#0F7A4A",
+   "items": [
+    {
+     "title": "Duralex obtient un prêt de l'État de 4 millions d'euros",
+     "summary": "L'État va accorder, via Bpifrance, un prêt de quatre millions d'euros à Duralex, le fabricant français des célèbres verres incassables. La verrerie du Loiret a été placée en redressement judiciaire pour la cinquième fois en une vingtaine d'années. En octobre, le tribunal de commerce d'Orléans a validé la reprise par Cédric Meston via sa holding Tomé. Ce prêt doit soutenir la relance de l'activité.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-l-entreprise-duralex_8327625.html#xtor=RSS-3-%5Beconomie%5D"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html"
+      }
+     ]
+    },
+    {
+     "title": "Le gazole repasse sous les 2 euros le litre",
+     "summary": "Bonne nouvelle pour les automobilistes avant les fêtes : depuis début novembre, le prix moyen du gazole a nettement baissé en France et est repassé sous la barre symbolique des deux euros le litre en décembre. Selon une étude de Roole Data, posséder une voiture coûte en moyenne 440 euros par mois, en tenant compte du carburant, de l'assurance, des péages et de l'entretien.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/economie/video-le-prix-moyen-du-litre-de-gazole-est-repasse-sous-la-barre-des-2-euros-en-decembre_VN-202612140050.html"
+      },
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/auto/video-carburant-assurance-peages-posseder-une-automobile-revient-chaque-mois-a-440-selon-une-etude_VN-202612140080.html"
+      }
+     ]
+    },
+    {
+     "title": "Pêche : les scientifiques recommandent de réduire de 87 % les prises de sole",
+     "summary": "Face à l'épuisement des stocks de sole dans la Manche, les scientifiques recommandent de réduire de 87 % les captures en 2027. En Normandie, les pêcheurs redoutent des conséquences économiques majeures, alors qu'ils subissent déjà une baisse des quotas de maquereau. Une telle baisse toucherait durement une filière déjà en difficulté, même si elle vise à laisser les stocks se reconstituer.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html#xtor=RSS-3-[lestitres]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences & planète",
+   "color": "#7A3FD1",
+   "items": [
+    {
+     "title": "Une vague « de 1 300 ans » mesurée au large du Canada",
+     "summary": "En novembre 2020, une bouée a enregistré au large de l'île de Vancouver une vague trois fois plus haute que les flots environnants. Ce type de vague scélérate, estimé à une occurrence tous les 1 300 ans, a failli passer inaperçu. Son analyse aide les océanographes à mieux comprendre ces phénomènes extrêmes, longtemps considérés comme des légendes de marins, et les risques qu'ils font peser sur la navigation.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/ocean-elle-ne-surviendrait-quune-fois-tous-1-300-ans-bouee-pourtant-mesure-vague-plus-extreme-canada-k8p9-140108/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Un scorpion fluorescent et un « diable noir » des abysses",
+     "summary": "Deux observations récentes lèvent le voile sur des espèces méconnues vivant dans l'obscurité : un scorpion fluorescent découvert dans un désert, actif la nuit, et un poisson des grands fonds surnommé « diable noir », qui aspire ses proies dans les abysses. Ces découvertes rappellent combien la biodiversité des milieux extrêmes reste mal connue, alors même que ces habitats sont de plus en plus sous pression.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/biodiversite-deux-extremites-monde-habitable-scorpion-fluorescent-decouvert-desert-diable-noir-aspire-proies-abysses-140043/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "L'Arctique verdit, puis brûle, selon le bilan 2026",
+     "summary": "Les satellites observent une transformation spectaculaire des paysages polaires : la neige recule, la végétation progresse et les terres brûlées se multiplient. Selon le bilan 2026 de l'Arctique, cette métamorphose s'accompagne d'une explosion du risque d'incendies dans les hautes latitudes. Un changement de nature profond pour une région longtemps dominée par la glace et la neige.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/arctique-blanc-vert-puis-noir-terres-brulees-bilan-2026-revele-point-arctique-train-changer-nature-140081/#xtor%3DRSS-8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "#1E46C8",
+   "items": [
+    {
+     "title": "Ryanair : les données de 500 000 voyageurs dérobées",
+     "summary": "Ryanair a été victime collatérale d'une cyberattaque visant APEXX, son prestataire de paiement. Les données d'environ 500 000 voyageurs ont été exposées : noms, coordonnées et références de réservation. Ces informations peuvent servir à des arnaques ciblées et crédibles. Si vous avez voyagé avec la compagnie, méfiez-vous des messages vous demandant de payer ou de confirmer une réservation.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/fuite-chez-ryanair-les-donnees-de-500-000-voyageurs-ont-ete-volees-apres-une-cyberattaque.html"
+      }
+     ]
+    },
+    {
+     "title": "115 millions de visages exposés par un moteur de reconnaissance faciale",
+     "summary": "Des chercheurs ont découvert une base de données d'environ 115 millions d'empreintes faciales, accessible à tous sans aucune protection. Elle appartenait à un moteur de recherche par reconnaissance faciale qui collectait des visages sur des photos publiées sur Instagram, Facebook ou LinkedIn. Une illustration des risques liés à la publication de photos personnelles en accès public sur les réseaux sociaux.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/115-millions-de-visages-un-moteur-de-recherche-par-reconnaissance-faciale-expose-une-base-de-donnees-geante.html"
+      }
+     ]
+    },
+    {
+     "title": "« AgentBaiting » : des pièges tendus aux assistants IA",
+     "summary": "Plus de 800 faux dépôts GitHub se font passer pour des outils destinés aux agents d'intelligence artificielle. Objectif : que ces assistants, qui cherchent des logiciels à la place des développeurs, recommandent eux-mêmes un programme malveillant. Baptisée « AgentBaiting », cette technique vise la confiance accordée aux IA. Les experts conseillent de vérifier systématiquement la provenance des outils suggérés.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "name": "Santé & bien-être",
+   "color": "#0E7C86",
+   "items": [
+    {
+     "title": "Drépanocytose : soigner le fœtus avant la naissance",
+     "summary": "Une équipe de chercheurs veut traiter la drépanocytose, la maladie génétique la plus fréquente en France, grâce à une thérapie génique administrée directement au fœtus, dans le ventre de sa mère. Ce projet ambitieux vise à corriger la maladie avant même l'apparition des symptômes. Il n'en est qu'à ses débuts et devra prouver sa sécurité avant tout essai chez l'humain.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/guerir-la-drepanocytose-avant-la-naissance-le-pari-ambitieux-d-une-equipe-de-chercheurs_8326686.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    },
+    {
+     "title": "Grains de beauté : des applis de détection peu fiables",
+     "summary": "Face à la pénurie de dermatologues, les dispositifs de détection des cancers de la peau se multiplient, y compris en pharmacie. Mais une étude américaine révèle des défaillances de ces applications fondées sur l'intelligence artificielle dans l'évaluation des grains de beauté. Un résultat rassurant ne remplace donc pas l'examen d'un médecin, surtout si une tache change d'aspect.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://sante.lefigaro.fr/social/sante-publique/votre-grain-de-beaute-est-benin-peut-on-vraiment-faire-confiance-a-l-intelligence-artificielle-pour-detecter-un-melanome-20261213"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "#C0306A",
+   "items": [
+    {
+     "title": "Biathlon : Lou Jeanmonnot s'impose enfin au Grand-Bornand",
+     "summary": "Lou Jeanmonnot a remporté dimanche la mass start du Grand-Bornand, en Haute-Savoie, troisième étape de la Coupe du monde de biathlon. À 28 ans, la tenante du gros globe de cristal signe son premier succès de la saison, une délivrance après un début d'hiver difficile. Une victoire à domicile, en Haute-Savoie, qui relance ses ambitions pour la suite de la saison.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/13/biathlon-lou-jeanmonnot-decroche-son-premier-succes-de-la-saison-au-grand-bornand_6821379_3242.html"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/le-psg-deroule-lou-jeanmonnot-et-l-ubb-se-lancent-le-recap-sport-du-week-end_8327451.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    },
+    {
+     "title": "Ligue 1 : l'OM s'impose à Lyon et conforte sa 2e place",
+     "summary": "L'Olympique de Marseille a remporté dimanche l'Olympico sur la pelouse de Lyon (1-2), grâce à un doublé d'Amine Gouiri, en clôture de la 14e journée. Une victoire obtenue contre le cours du jeu, saluée par l'entraîneur Bruno Genesio comme « une belle victoire d'équipe ». Les Marseillais passeront la trêve à la deuxième place, avec trois points d'avance sur le Paris FC.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/sport/football/ligue-1/4269137-20261213-direct-ol-om-miam-droit-olympico-electrique-pleine-course-podium-suivez-choc-ligue-1-20h15?at_medium=display&at_campaign=149"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-1/lyon-marseille-une-belle-victoire-d-equipe-savoure-bruno-genesio-20261213"
+      },
+      {
+       "name": "BFMTV",
+       "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/passage-devant-la-dncg-eventuels-departs-profils-recherches-genesio-en-dit-plus-sur-les-objectifs-du-mercato-de-l-om_AV-202612130474.html"
+      }
+     ]
+    },
+    {
+     "title": "Euro de handball : les Bleues battues d'un but par l'Allemagne",
+     "summary": "Après quatre victoires, l'équipe de France féminine a concédé dimanche sa première défaite de l'Euro face à l'Allemagne (22-23), lors du tour principal. Les Bleues, réputées pour leur défense solide, se sont battues jusqu'au bout mais ont été dominées par des Allemandes très solides. Elles conservent néanmoins leurs chances de qualification pour les demi-finales.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/handball/sur-le-fil-l-equipe-de-france-s-incline-contre-l-allemagne-mais-conserve-ses-chances-de-qualification-en-demi-finale-de-l-euro-de-handball_8327997.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-les-bleues-subissent-leur-premiere-defaite-du-tournoi-contre-l-allemagne_6821414_3242.html"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-la-defense-de-fer-des-bleues-a-l-epreuve-des-allemandes_6821382_3242.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture & sorties",
+   "color": "#A07400",
+   "items": [
+    {
+     "title": "Lee Majors, « l'Homme qui valait trois milliards », est mort",
+     "summary": "L'acteur américain Lee Majors est mort samedi à l'âge de 87 ans. Il avait marqué l'histoire de la télévision avec « L'Homme qui valait trois milliards », dont une centaine d'épisodes ont été tournés de 1973 à 1978, où il incarnait le héros bionique Steve Austin. Dans les années 1980, « L'Homme qui tombe à pic », adapté au cinéma en 2024, lui avait valu une étoile à Hollywood.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-%5Bculture%5D"
+      },
+      {
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/culture/20261213-l-acteur-am%C3%A9ricain-lee-majors-star-de-l-homme-qui-valait-trois-milliards-est-mort-%C3%A0-87-ans"
+      },
+      {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/culture/series/lee-majors-lhomme-qui-valait-trois-milliards-est-mort-a-87-ans-20261213_DFHLZECW4NEFHLBLOWHBEBTVU4/"
+      }
+     ]
+    },
+    {
+     "title": "Astérix : le 42e album se déroulera au village",
+     "summary": "Après leur voyage en Lusitanie, Astérix et Obélix reviendront dans leur village gaulois pour leur 42e aventure, signée Fabcaro au scénario et Didier Conrad au dessin. L'album paraîtra le 28 octobre 2027. Les premières images ont été dévoilées, et l'intrigue promet l'arrivée d'un personnage perturbateur dans le quotidien des irréductibles Gaulois.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/culture/asterix/asterix-le-42e-album-par-fabcaro-et-didier-conrad-paraitra-le-28-octobre-2027-et-se-passera-au-village-voici-tout-ce-quon-en-sait-deja-f6a92634-f616-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      },
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/culture/video-exclu-bfmtv-les-premieres-images-du-prochain-album-d-asterix_VN-202612140062.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonne",
+   "name": "Bonne nouvelle",
+   "color": "#E8590C",
+   "items": [
+    {
+     "title": "Des pharmacies accompagnent gratuitement les jeunes mères",
+     "summary": "Allaitement, nuits sans sommeil, épuisement psychologique : pour aider les femmes durant les premiers mois après la naissance, le réseau Totum Pharmaciens propose des consultations gratuites consacrées au post-partum. L'objectif est de « réhumaniser cette période » souvent vécue dans l'isolement, en offrant une écoute et des conseils pratiques au plus près de chez soi, sans rendez-vous médical compliqué.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/grossesse/reportage-allaitement-nuits-sans-sommeil-epuisement-psychologique-des-pharmacies-prennent-soin-des-meres-apres-l-accouchement-pour-rehumaniser-cette-periode_8327715.html#xtor=RSS-3-%5Bsante%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/grossesse/reportage-allaitement-nuits-sans-sommeil-epuisement-psychologique-des-pharmacies-prennent-soin-des-meres-apres-l-accouchement-pour-rehumaniser-cette-periode_8327715.html#xtor=RSS-3-[lestitres]"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
