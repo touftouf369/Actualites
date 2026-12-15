@@ -1,80 +1,92 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T06:49+01:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T06:48+01:00",
  "reading_minutes": 9,
  "top": [
   {
-   "title": "Chine : un séisme de magnitude 5,8 fait au moins 61 morts dans le Gansu",
-   "summary": "Un tremblement de terre de magnitude 5,8 a frappé lundi à l'aube, vers 5 h 13, la province du Gansu, dans le nord-ouest de la Chine. Selon un bilan provisoire relayé par les médias d'État, il a fait au moins 61 morts et une centaine de blessés. Des bâtiments se sont effondrés et les opérations de secours sont en cours. Les autorités ont ordonné que tous les moyens soient mobilisés pour venir en aide aux sinistrés.",
-   "perspective": "Le bilan, provisoire, provient des médias d'État chinois et pourrait évoluer dans les prochaines heures.",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html"
-    },
-    {
-     "name": "Ouest-France",
-     "url": "https://www.ouest-france.fr/monde/chine/en-chine-61-morts-dans-un-seisme-qui-a-secoue-le-nord-ouest-du-pays-selon-un-bilan-provisoire-a27d04c2-f77e-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-    },
-    {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/international/asie/chine/un-seisme-de-magnitude-5-8-fait-au-moins-61-morts-dans-le-nord-ouest-de-la-chine_AD-202612140066.html"
-    },
-    {
-     "name": "20 Minutes",
-     "url": "https://www.20minutes.fr/monde/chine/4269738-20261214-batiments-effondres-magnitude-5-8-seisme-fait-moins-37-morts-chine?at_medium=display&at_campaign=149"
-    }
-   ]
-  },
-  {
-   "title": "Serbie : élan de solidarité après l'explosion d'une usine près de Belgrade",
-   "summary": "Au lendemain de l'explosion de l'usine d'explosifs Prva Iskra à Baric, à une trentaine de kilomètres au sud de Belgrade, le bilan atteint au moins 13 à 14 morts et plus de 1 800 blessés. Le bourg de 6 000 habitants est presque entièrement détruit et les recherches se poursuivent. Dans la capitale, des centaines d'habitants patientent dans le froid pour donner leur sang, tandis que les circonstances du drame restent à éclaircir.",
-   "perspective": "RFI compte 13 morts, franceinfo au moins 14 : les chiffres diffèrent encore selon les sources.",
-   "sources": [
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/fr/europe/20261213-serbie-apr%C3%A8s-l-explosion-de-l-usine-prva-iskra-le-pays-se-mobilise-pour-les-sinistr%C3%A9s"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html"
-    }
-   ]
-  },
-  {
-   "title": "Afrique de l'Est : l'ONU et la Croix-Rouge alertent sur un risque de famine",
-   "summary": "Le Programme alimentaire mondial, la FAO et la Croix-Rouge internationale s'inquiètent d'un risque de famine en Afrique de l'Est, où plusieurs millions de personnes sont en insécurité alimentaire aiguë. Près de 150 000 habitants du Soudan et du Soudan du Sud seraient même exposés à un niveau « catastrophique ». En cause : la sécheresse des derniers mois, qui a fait s'effondrer les récoltes et grimper les prix des denrées.",
+   "title": "Oiseaux et fleuves : la BCE dévoile les futurs billets en euros",
+   "summary": "La Banque centrale européenne a présenté lundi les futurs billets en euros, attendus en circulation au début des années 2030. Après cinq ans de consultations, elle a retenu le thème « Fleuves et oiseaux », largement plébiscité par le public, plutôt que des personnalités. Martin-pêcheur, cigogne blanche et autres espèces orneront les coupures, aux côtés de bâtiments évoquant les institutions européennes. Les billets actuels resteront valables d'ici là.",
    "perspective": "",
    "sources": [
     {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/fr/afrique/20261214-le-pam-la-fao-et-la-croix-rouge-internationale-s-inqui%C3%A8tent-d-un-risque-de-famine-en-afrique-de-l-est"
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/economie/la-bce-opte-finalement-pour-des-billets-de-banque-centres-sur-des-oiseaux-20261214"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/conjoncture/des-fleuves-et-des-oiseaux-decouvrez-les-visages-des-prochains-billets-en-euros-devoiles-ce-lundi-par-la-bce-20261214"
+    },
+    {
+     "name": "Numerama",
+     "url": "https://www.numerama.com/politique/2401607-martin-pecheur-cigogne-blanche-decouvrez-les-oiseaux-qui-orneront-les-prochains-billets-en-euros.html"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/economie/4270047-20261214-euros-nouveaux-billets-devoiles-voici-quoi-ressemblent?at_medium=display&at_campaign=149"
     }
    ]
   },
   {
-   "title": "Un message envoyé à travers la matière grâce à la gravité",
-   "summary": "Des physiciens de l'université du Queensland, en Australie, affirment avoir trouvé le moyen de coder et de transmettre un signal sous la forme d'un champ de gravité. Contrairement aux ondes radio, ce type de signal traverserait les obstacles, d'où son surnom de message « passe-muraille ». Les chercheurs y voient les prémices d'un tout nouveau mode de communication, dont les applications concrètes restent à démontrer.",
-   "perspective": "Une seule source pour l'instant : il s'agit d'une démonstration de laboratoire, pas encore d'une technologie utilisable.",
+   "title": "Le réseau mobile 2G s'éteint définitivement en France ce mardi",
+   "summary": "Après Orange en octobre, Bouygues Telecom et SFR éteignent leurs réseaux 2G ce mardi, mettant fin à cette technologie en France. Peu utilisée et énergivore, elle reste pourtant indispensable à certains appareils, notamment des systèmes d'alarme d'ascenseurs qui fonctionnent comme des téléphones pour joindre un centre d'assistance. Si vous possédez un vieux mobile, une alarme ou un équipement connecté ancien, vérifiez qu'il fonctionne encore en 3G, 4G ou 5G.",
+   "perspective": "",
    "sources": [
     {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-reseau-2g-disparait-definitivement-en-france-mardi_6821731_3234.html"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4270103-20261215-si-ascenseurs-dependent-encore-reseau-2g-eteint-mardi?at_medium=display&at_campaign=149"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/encore-utilise-dans-certains-ascenseurs-le-reseau-mobile-2g-definitivement-eteint-ce-mardi-20261215"
+    }
+   ]
+  },
+  {
+   "title": "Airbags Takata : un accord pour indemniser les clients de Stellantis",
+   "summary": "L'association de consommateurs Que Choisir Ensemble et Stellantis ont conclu un accord pour indemniser les automobilistes touchés par l'affaire des airbags défectueux Takata. L'association avait lancé une action de groupe en juillet 2025. Un peu plus d'un million de véhicules sont éligibles, selon le communiqué commun. D'après le directeur général de Citroën, l'indemnisation sera comprise entre 120 et 580 euros par mois, selon les situations.",
+   "perspective": "Le montant et ses modalités (« par mois ») sont rapportés par franceinfo d'après Citroën ; les conditions précises restent à consulter dans l'accord.",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/societes/poursuivi-par-que-choisir-stellantis-indemnisera-les-clients-impactes-par-l-affaire-des-airbags-takata-20261215"
+    },
+    {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/un-message-passe-muraille_8282987.html#xtor=RSS-3-%5Bsciences%5D"
+     "url": "https://www.franceinfo.fr/economie/automobile/airbags-takata/airbags-takata-les-automobilistes-leses-seront-indemnises-apres-un-accord-historique-entre-que-choisir-ensemble-et-stellantis_8329401.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+   ]
+  },
+  {
+   "title": "Meta présente une IA capable de traduire l'activité cérébrale en vidéo",
+   "summary": "Le laboratoire parisien de Meta, associé à des laboratoires académiques essentiellement français, a rendu public un modèle d'intelligence artificielle capable d'interpréter des données cérébrales issues de sources diverses. Un décodeur associé peut retranscrire en vidéo une partie de ce que voit une personne. Pour le chercheur Jean-Rémi King, qui a coordonné les travaux, ce modèle offre une voie pour unifier les neurosciences.",
+   "perspective": "Les deux articles du Monde s'appuient largement sur les chercheurs de Meta eux-mêmes : les performances restent à confirmer par des équipes indépendantes.",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/15/lire-dans-le-cerveau-ce-que-nous-voyons-et-le-retranscrire-en-video-l-avancee-fulgurante-de-meta-vers-un-modele-d-ia-universel-en-neurosciences_6821777_1650684.html"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/15/jean-remi-king-chercheur-cnrs-chez-meta-ai-notre-modele-de-cerveau-offre-une-voie-pour-unifier-les-neurosciences_6821769_1650684.html"
     }
    ]
   }
  ],
  "figure": {
-  "value": "-87 %",
-  "explanation": "La réduction des captures de sole dans la Manche recommandée par les scientifiques pour 2027, face à l'épuisement des stocks.",
+  "value": "110 km/h",
+  "explanation": "La vitesse des rafales attendues sur les côtes lors du coup de vent qui pourrait balayer une large partie de la France samedi, au début des vacances de Noël.",
   "sources": [
    {
-    "name": "franceinfo",
-    "url": "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html#xtor=RSS-3-[lestitres]"
+    "name": "Le Figaro",
+    "url": "https://www.lefigaro.fr/meteo/jusqu-a-110-km-h-sur-les-cotes-un-gros-coup-de-vent-pourrait-balayer-une-large-partie-de-la-france-en-fin-de-semaine-20261214"
    }
   ]
  },
@@ -85,43 +97,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Duralex obtient un prêt de l'État de 4 millions d'euros",
-     "summary": "L'État va accorder, via Bpifrance, un prêt de quatre millions d'euros à Duralex, le fabricant français des célèbres verres incassables. La verrerie du Loiret a été placée en redressement judiciaire pour la cinquième fois en une vingtaine d'années. En octobre, le tribunal de commerce d'Orléans a validé la reprise par Cédric Meston via sa holding Tomé. Ce prêt doit soutenir la relance de l'activité.",
-     "perspective": "",
+     "title": "Les 50 sites industriels les plus émetteurs ont réduit leurs rejets de 34 %",
+     "summary": "Selon un rapport du Réseau Action Climat et de France Nature Environnement publié mardi, les 50 sites industriels français les plus émetteurs ont diminué leurs émissions de gaz à effet de serre de 34 % depuis 2019. L'industrie reste le troisième secteur le plus émetteur en France, avec 16,3 % des émissions nationales. Une partie importante de cette baisse s'explique toutefois par le recul de l'activité.",
+     "perspective": "Le Monde souligne que la baisse tient surtout au déclin de l'activité industrielle, davantage qu'à une décarbonation des procédés.",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-l-entreprise-duralex_8327625.html#xtor=RSS-3-%5Beconomie%5D"
+       "url": "https://www.franceinfo.fr/environnement/crise-climatique/les-50-sites-industriels-francais-les-plus-emetteurs-ont-diminue-leurs-emissions-de-34-depuis-2019-selon-un-rapport_8329362.html#xtor=RSS-3-%5Beconomie%5D"
       },
       {
        "name": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html"
+       "url": "https://www.lemonde.fr/planete/article/2026/12/15/les-emissions-carbonees-des-50-sites-industriels-les-plus-polluants-de-france-diminuent-surtout-en-raison-du-declin-de-l-activite_6821778_3244.html"
       }
      ]
     },
     {
-     "title": "Le gazole repasse sous les 2 euros le litre",
-     "summary": "Bonne nouvelle pour les automobilistes avant les fêtes : depuis début novembre, le prix moyen du gazole a nettement baissé en France et est repassé sous la barre symbolique des deux euros le litre en décembre. Selon une étude de Roole Data, posséder une voiture coûte en moyenne 440 euros par mois, en tenant compte du carburant, de l'assurance, des péages et de l'entretien.",
+     "title": "Rappel de pommes de terre vendues chez E.Leclerc",
+     "summary": "La plateforme Rappel Conso signale le rappel de filets de pommes de terre de 5 kg vendus dans les magasins E.Leclerc de toute la France, en raison d'un risque de présence de corps étrangers métalliques. Si vous en avez acheté récemment, vérifiez le produit sur le site Rappel Conso et ne le consommez pas s'il est concerné. Il peut généralement être rapporté en magasin pour être remboursé.",
      "perspective": "",
      "sources": [
       {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/economie/video-le-prix-moyen-du-litre-de-gazole-est-repasse-sous-la-barre-des-2-euros-en-decembre_VN-202612140050.html"
-      },
-      {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/auto/video-carburant-assurance-peages-posseder-une-automobile-revient-chaque-mois-a-440-selon-une-etude_VN-202612140080.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/des-pommes-de-terre-vendues-chez-e-leclerc-rappelees-pour-un-risque-de-presence-de-corps-etrangers-metalliques-20261214"
       }
      ]
     },
     {
-     "title": "Pêche : les scientifiques recommandent de réduire de 87 % les prises de sole",
-     "summary": "Face à l'épuisement des stocks de sole dans la Manche, les scientifiques recommandent de réduire de 87 % les captures en 2027. En Normandie, les pêcheurs redoutent des conséquences économiques majeures, alors qu'ils subissent déjà une baisse des quotas de maquereau. Une telle baisse toucherait durement une filière déjà en difficulté, même si elle vise à laisser les stocks se reconstituer.",
+     "title": "La famille propriétaire de Lego rachète les parcs Legoland et le London Eye",
+     "summary": "La famille propriétaire de Lego s'offre la totalité de Merlin Entertainments, l'exploitant britannique des parcs Legoland, des musées de cire Madame Tussauds et de la grande roue London Eye. Présent dans plus de 20 pays, Merlin accueille plus de 60 millions de visiteurs par an, selon un communiqué. L'opération réunit sous un même toit les jouets de la marque danoise et une partie des parcs qui portent son nom.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/il-y-aura-des-consequences-economiques-majeures-en-normandie-les-pecheurs-de-sole-redoutent-une-baisse-drastique-des-quotas_8327073.html#xtor=RSS-3-[lestitres]"
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/economie/entreprises/les-legoland-mais-aussi-les-musees-madame-tussauds-et-la-grande-roue-london-eye-la-famille-proprietaire-de-lego-s-offre-la-totalite-de-merlin-entertainments_AV-202612150097.html"
       }
      ]
     }
@@ -133,35 +141,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Une vague « de 1 300 ans » mesurée au large du Canada",
-     "summary": "En novembre 2020, une bouée a enregistré au large de l'île de Vancouver une vague trois fois plus haute que les flots environnants. Ce type de vague scélérate, estimé à une occurrence tous les 1 300 ans, a failli passer inaperçu. Son analyse aide les océanographes à mieux comprendre ces phénomènes extrêmes, longtemps considérés comme des légendes de marins, et les risques qu'ils font peser sur la navigation.",
+     "title": "Le couple de trous noirs géants le plus serré de l'Univers jeune",
+     "summary": "Grâce à l'observatoire spatial de rayons X Chandra de la Nasa et à l'instrument Muse du Very Large Telescope de l'ESO, des astronomes ont confirmé l'existence de la paire de trous noirs supermassifs la plus rapprochée jamais découverte dans l'Univers primordial. L'observation a été rendue possible par une « loupe cosmique », un effet qui amplifie la lumière d'objets très lointains. Elle éclaire la formation des premières galaxies.",
      "perspective": "",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/planete/actualites/ocean-elle-ne-surviendrait-quune-fois-tous-1-300-ans-bouee-pourtant-mesure-vague-plus-extreme-canada-k8p9-140108/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/sciences/actualites/trou-noir-loupe-cosmique-revele-couple-record-trous-noirs-geants-univers-primordial-140159/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "Un scorpion fluorescent et un « diable noir » des abysses",
-     "summary": "Deux observations récentes lèvent le voile sur des espèces méconnues vivant dans l'obscurité : un scorpion fluorescent découvert dans un désert, actif la nuit, et un poisson des grands fonds surnommé « diable noir », qui aspire ses proies dans les abysses. Ces découvertes rappellent combien la biodiversité des milieux extrêmes reste mal connue, alors même que ces habitats sont de plus en plus sous pression.",
+     "title": "Eau de Javel et vinaigre blanc : un mélange dangereux, alerte l'Anses",
+     "summary": "Présenté comme une alternative écologique aux produits ménagers, le vinaigre blanc peut devenir dangereux s'il est mélangé à de l'eau de Javel. La réaction libère du chlore gazeux, un gaz toxique responsable de deux décès en France en 2023, rappelle l'Agence nationale de sécurité sanitaire. Le conseil est simple : n'associez jamais ces deux produits et aérez bien la pièce lorsque vous faites le ménage.",
      "perspective": "",
      "sources": [
       {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/planete/actualites/biodiversite-deux-extremites-monde-habitable-scorpion-fluorescent-decouvert-desert-diable-noir-aspire-proies-abysses-140043/#xtor%3DRSS-8"
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/sante/produits-menagers-l-anses-alerte-sur-les-risques-d-intoxication-au-chlore-gazeux_196847?xtor=RSS-16"
       }
      ]
     },
     {
-     "title": "L'Arctique verdit, puis brûle, selon le bilan 2026",
-     "summary": "Les satellites observent une transformation spectaculaire des paysages polaires : la neige recule, la végétation progresse et les terres brûlées se multiplient. Selon le bilan 2026 de l'Arctique, cette métamorphose s'accompagne d'une explosion du risque d'incendies dans les hautes latitudes. Un changement de nature profond pour une région longtemps dominée par la glace et la neige.",
+     "title": "Des chercheurs piègent des IA pirates avec Tetris et Space Invaders",
+     "summary": "Pour contrer les agents d'intelligence artificielle capables de mener des cyberattaques, des chercheurs ont imaginé un piège inattendu. En les incitant à jouer à des jeux vidéo classiques comme Tetris ou Space Invaders, ils sont parvenus à détourner ces programmes de leur objectif de piratage. Une piste originale pour protéger des systèmes informatiques, qui montre aussi combien le comportement de ces agents reste difficile à prévoir.",
      "perspective": "",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/planete/actualites/arctique-blanc-vert-puis-noir-terres-brulees-bilan-2026-revele-point-arctique-train-changer-nature-140081/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-tetris-hackers-cette-astuce-improbable-piege-ia-attaquent-reseaux-140176/#xtor%3DRSS-8"
       }
      ]
     }
@@ -173,35 +181,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Ryanair : les données de 500 000 voyageurs dérobées",
-     "summary": "Ryanair a été victime collatérale d'une cyberattaque visant APEXX, son prestataire de paiement. Les données d'environ 500 000 voyageurs ont été exposées : noms, coordonnées et références de réservation. Ces informations peuvent servir à des arnaques ciblées et crédibles. Si vous avez voyagé avec la compagnie, méfiez-vous des messages vous demandant de payer ou de confirmer une réservation.",
+     "title": "Smartphones et PC : de nouvelles hausses de prix attendues en 2027",
+     "summary": "Le cabinet d'analyse IDC prévoit une hausse des prix des smartphones pouvant atteindre 16,5 % en 2027, après près de 30 % cette année. Les ordinateurs fixes et portables devraient eux aussi continuer à connaître de fortes augmentations. Si vous comptiez changer d'appareil prochainement, un achat anticipé pourrait donc s'avérer moins coûteux, même si ces prévisions restent des estimations.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/fuite-chez-ryanair-les-donnees-de-500-000-voyageurs-ont-ete-volees-apres-une-cyberattaque.html"
+       "url": "https://www.01net.com/actualites/achetez-votre-nouveau-smartphone-maintenant-il-sera-encore-plus-cher-demain.html"
       }
      ]
     },
     {
-     "title": "115 millions de visages exposés par un moteur de reconnaissance faciale",
-     "summary": "Des chercheurs ont découvert une base de données d'environ 115 millions d'empreintes faciales, accessible à tous sans aucune protection. Elle appartenait à un moteur de recherche par reconnaissance faciale qui collectait des visages sur des photos publiées sur Instagram, Facebook ou LinkedIn. Une illustration des risques liés à la publication de photos personnelles en accès public sur les réseaux sociaux.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/115-millions-de-visages-un-moteur-de-recherche-par-reconnaissance-faciale-expose-une-base-de-donnees-geante.html"
-      }
-     ]
-    },
-    {
-     "title": "« AgentBaiting » : des pièges tendus aux assistants IA",
-     "summary": "Plus de 800 faux dépôts GitHub se font passer pour des outils destinés aux agents d'intelligence artificielle. Objectif : que ces assistants, qui cherchent des logiciels à la place des développeurs, recommandent eux-mêmes un programme malveillant. Baptisée « AgentBaiting », cette technique vise la confiance accordée aux IA. Les experts conseillent de vérifier systématiquement la provenance des outils suggérés.",
+     "title": "iOS 27.3 disponible avec une nouvelle app Santé",
+     "summary": "Apple publie iOS 27.3, sa dernière grosse mise à jour de l'année pour iPhone, sept semaines après iOS 27.2. Au programme notamment : une nouvelle application Santé, la reconnaissance faciale sur l'iPhone Duo et un mode sombre adaptatif dans Safari. La mise à jour est disponible dans les réglages de l'iPhone, rubrique Général, puis Mise à jour logicielle. Pensez à sauvegarder vos données avant de l'installer.",
      "perspective": "",
      "sources": [
       {
        "name": "Numerama",
-       "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html"
+       "url": "https://www.numerama.com/tech/2401449-ios-27-3-est-disponible-quelles-sont-les-nouveautes-sur-iphone.html"
+      }
+     ]
+    },
+    {
+     "title": "Renault veut payer les voitures électriques branchées la nuit en immeuble",
+     "summary": "Renault et Tohmo déploient en France la première offre de recharge bidirectionnelle conçue pour les parkings d'immeubles. Le principe : la voiture branchée la nuit peut restituer une partie de son énergie au réseau. La promesse affichée est de diviser par deux le prix du plein pour les automobilistes qui laissent leur véhicule branché, mais l'offre est assortie de conditions à examiner de près.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/survoltes/voitures-electriques/3364965_recharge-en-appartement-comment-renault-veut-remunerer-les-residents-qui-laissent-leur-voiture-electrique-branchee-la-nuit"
       }
      ]
     }
@@ -213,24 +221,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Drépanocytose : soigner le fœtus avant la naissance",
-     "summary": "Une équipe de chercheurs veut traiter la drépanocytose, la maladie génétique la plus fréquente en France, grâce à une thérapie génique administrée directement au fœtus, dans le ventre de sa mère. Ce projet ambitieux vise à corriger la maladie avant même l'apparition des symptômes. Il n'en est qu'à ses débuts et devra prouver sa sécurité avant tout essai chez l'humain.",
+     "title": "Grippe, Covid et bronchiolite : une triple épidémie avant les fêtes",
+     "summary": "À l'approche des vacances de Noël, l'épidémie de grippe touche une large partie de l'Hexagone, tandis que le Covid-19 et la bronchiolite gagnent aussi du terrain. Avant les réunions de famille, les gestes simples restent utiles : se laver les mains, aérer, porter un masque en cas de symptômes et protéger les personnes fragiles et les nourrissons. La vaccination contre la grippe reste possible.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/guerir-la-drepanocytose-avant-la-naissance-le-pari-ambitieux-d-une-equipe-de-chercheurs_8326686.html#xtor=RSS-3-%5Bsante%5D"
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/sante/4270085-20261215-grippe-covid-19-bronchiolite-triple-epidemie-menace-fetes?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "title": "Grains de beauté : des applis de détection peu fiables",
-     "summary": "Face à la pénurie de dermatologues, les dispositifs de détection des cancers de la peau se multiplient, y compris en pharmacie. Mais une étude américaine révèle des défaillances de ces applications fondées sur l'intelligence artificielle dans l'évaluation des grains de beauté. Un résultat rassurant ne remplace donc pas l'examen d'un médecin, surtout si une tache change d'aspect.",
-     "perspective": "",
+     "title": "Le Zoladex, traitement hormonal contre certains cancers, n'est plus remboursé",
+     "summary": "Depuis ce mardi 15 décembre, le Zoladex, une hormonothérapie prescrite pour certains cancers du sein et de la prostate, n'est plus remboursé. Des alternatives aussi efficaces existent, mais l'annonce a suscité beaucoup d'inquiétude chez les patients concernés, dont certains disent avoir « le sentiment de repartir de zéro ». Les personnes traitées sont invitées à en parler avec leur médecin pour adapter leur prescription.",
+     "perspective": "Un seul média (Libération) couvre le sujet ; l'existence d'alternatives équivalentes y est confirmée.",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://sante.lefigaro.fr/social/sante-publique/votre-grain-de-beaute-est-benin-peut-on-vraiment-faire-confiance-a-l-intelligence-artificielle-pour-detecter-un-melanome-20261213"
+       "name": "Libération",
+       "url": "https://www.liberation.fr/societe/sante/deremboursement-du-zoladex-un-traitement-contre-le-cancer-pour-certains-patients-le-sentiment-de-repartir-de-zero-20261215_FGNW4NQRJ5FGRFBWCGWISPRTQU/"
       }
      ]
     }
@@ -242,55 +250,51 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Biathlon : Lou Jeanmonnot s'impose enfin au Grand-Bornand",
-     "summary": "Lou Jeanmonnot a remporté dimanche la mass start du Grand-Bornand, en Haute-Savoie, troisième étape de la Coupe du monde de biathlon. À 28 ans, la tenante du gros globe de cristal signe son premier succès de la saison, une délivrance après un début d'hiver difficile. Une victoire à domicile, en Haute-Savoie, qui relance ses ambitions pour la suite de la saison.",
+     "title": "Euro de handball : les Bleues doivent battre la Suède ce soir",
+     "summary": "Battue d'un but par l'Allemagne dimanche, l'équipe de France féminine de handball affronte la Suède ce mardi à 18 heures, à l'Euro 2026 organisé en Pologne. Une victoire permettrait aux Bleues de quasiment s'assurer une place en demi-finale. La Norvège est déjà qualifiée pour le dernier carré après sa victoire face à l'Espagne lundi.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sport/article/2026/12/13/biathlon-lou-jeanmonnot-decroche-son-premier-succes-de-la-saison-au-grand-bornand_6821379_3242.html"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/les-bleues-a-leuro-de-handball-face-a-la-suede-le-direct-sport-du-jour-sur-le-site-de-ouest-france-58da7bb4-f7d4-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       },
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/le-psg-deroule-lou-jeanmonnot-et-l-ubb-se-lancent-le-recap-sport-du-week-end_8327451.html#xtor=RSS-3-%5Bsports%5D"
-      }
-     ]
-    },
-    {
-     "title": "Ligue 1 : l'OM s'impose à Lyon et conforte sa 2e place",
-     "summary": "L'Olympique de Marseille a remporté dimanche l'Olympico sur la pelouse de Lyon (1-2), grâce à un doublé d'Amine Gouiri, en clôture de la 14e journée. Une victoire obtenue contre le cours du jeu, saluée par l'entraîneur Bruno Genesio comme « une belle victoire d'équipe ». Les Marseillais passeront la trêve à la deuxième place, avec trois points d'avance sur le Paris FC.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/sport/football/ligue-1/4269137-20261213-direct-ol-om-miam-droit-olympico-electrique-pleine-course-podium-suivez-choc-ligue-1-20h15?at_medium=display&at_campaign=149"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/handball/equipe-de-france-feminine/france-suede-a-quelle-heure-et-sur-quelles-chaines-tv-suivre-le-match-de-leuro-feminin-de-handball-2acde81a-f7c4-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       },
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/ligue-1/lyon-marseille-une-belle-victoire-d-equipe-savoure-bruno-genesio-20261213"
-      },
-      {
-       "name": "BFMTV",
-       "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/passage-devant-la-dncg-eventuels-departs-profils-recherches-genesio-en-dit-plus-sur-les-objectifs-du-mercato-de-l-om_AV-202612130474.html"
+       "url": "https://www.lefigaro.fr/sports/handball/euro-de-handball-f-les-norvegiennes-premieres-qualifiees-pour-le-dernier-carre-20261214"
       }
      ]
     },
     {
-     "title": "Euro de handball : les Bleues battues d'un but par l'Allemagne",
-     "summary": "Après quatre victoires, l'équipe de France féminine a concédé dimanche sa première défaite de l'Euro face à l'Allemagne (22-23), lors du tour principal. Les Bleues, réputées pour leur défense solide, se sont battues jusqu'au bout mais ont été dominées par des Allemandes très solides. Elles conservent néanmoins leurs chances de qualification pour les demi-finales.",
+     "title": "F1 : Frédéric Vasseur quitte la direction de Ferrari",
+     "summary": "Frédéric Vasseur a annoncé quitter la direction de l'écurie Ferrari pour « raisons personnelles », après quatre saisons. En poste depuis janvier 2023, le Français de 58 ans n'est pas parvenu à ramener la Scuderia au sommet de la Formule 1. Sa dernière année a été marquée par une rivalité tendue entre ses deux pilotes, Lewis Hamilton et Charles Leclerc.",
      "perspective": "",
      "sources": [
       {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/14/la-demission-de-frederic-vasseur-a-la-tete-de-ferrari-acte-son-echec-a-ramener-l-ecurie-au-sommet-de-la-f1_6821573_3242.html"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/14/en-f1-frederic-vasseur-demissionne-de-son-poste-de-directeur-de-ferrari-pour-raisons-personnelles_6821549_3242.html"
+      }
+     ]
+    },
+    {
+     "title": "Tennis : Elena Rybakina élue joueuse de l'année",
+     "summary": "Elena Rybakina a été désignée lundi meilleure joueuse de l'année par la WTA, après une saison marquée par deux victoires en Grand Chelem. Elle succède à Aryna Sabalenka, distinguée les deux années précédentes. Côté français, Moïse Kouamé et Clara Burel ont reçu une invitation pour le tableau principal du prochain Open d'Australie, grâce à l'accord entre le tournoi et la Fédération française de tennis.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/tennis/tennis-elena-rybakina-nommee-joueuse-de-l-annee-par-la-wta-apres-ses-deux-victoires-en-grand-chelem-20261214"
+      },
+      {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/handball/sur-le-fil-l-equipe-de-france-s-incline-contre-l-allemagne-mais-conserve-ses-chances-de-qualification-en-demi-finale-de-l-euro-de-handball_8327997.html#xtor=RSS-3-%5Bsports%5D"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-les-bleues-subissent-leur-premiere-defaite-du-tournoi-contre-l-allemagne_6821414_3242.html"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-la-defense-de-fer-des-bleues-a-l-epreuve-des-allemandes_6821382_3242.html"
+       "url": "https://www.franceinfo.fr/sports/tennis/moise-kouame-et-clara-burel-invites-dans-le-tableau-principal-de-l-open-d-australie-par-la-federation-francaise-de-tennis_8328702.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     }
@@ -302,40 +306,40 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Lee Majors, « l'Homme qui valait trois milliards », est mort",
-     "summary": "L'acteur américain Lee Majors est mort samedi à l'âge de 87 ans. Il avait marqué l'histoire de la télévision avec « L'Homme qui valait trois milliards », dont une centaine d'épisodes ont été tournés de 1973 à 1978, où il incarnait le héros bionique Steve Austin. Dans les années 1980, « L'Homme qui tombe à pic », adapté au cinéma en 2024, lui avait valu une étoile à Hollywood.",
-     "perspective": "",
+     "title": "« Dune 3 » et « Avengers: Doomsday » sortent le même jour",
+     "summary": "Deux superproductions américaines arrivent ce mercredi 16 décembre en salles, en France comme aux États-Unis : « Dune. Troisième partie », qui clôt la trilogie de Denis Villeneuve, et « Avengers: Doomsday », le nouveau Marvel. Les Américains ont même baptisé cette journée le « Dunesday ». Le réalisateur dit s'être davantage investi dans ce dernier volet, qui divise déjà la critique.",
+     "perspective": "L'accueil critique diverge : Le Figaro juge le film laborieux, quand RFI met en avant l'investissement du réalisateur.",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html"
-      },
-      {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html#xtor=RSS-3-%5Bculture%5D"
+       "url": "https://www.franceinfo.fr/culture/cinema/la-sortie-d-avengers-doomsday-et-dune-troisieme-partie-le-meme-jour-affole-le-box-office_8328570.html#xtor=RSS-3-%5Bculture%5D"
       },
       {
        "name": "RFI",
-       "url": "https://www.rfi.fr/fr/culture/20261213-l-acteur-am%C3%A9ricain-lee-majors-star-de-l-homme-qui-valait-trois-milliards-est-mort-%C3%A0-87-ans"
+       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261214-le-r%C3%A9alisateur-denis-villeneuve-cl%C3%B4t-sa-trilogie-dune-j-ai-d%C3%BB-plus-m-investir-dans-ce-film-que-dans-les-autres"
       },
       {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/culture/series/lee-majors-lhomme-qui-valait-trois-milliards-est-mort-a-87-ans-20261213_DFHLZECW4NEFHLBLOWHBEBTVU4/"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/cinema/dune-troisieme-partie-denis-villeneuve-s-ensable-definitivement-20261209"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/cinema/david-lynch-ou-denis-villeneuve-qui-a-realise-la-meilleure-adaptation-de-dune-20261213"
       }
      ]
     },
     {
-     "title": "Astérix : le 42e album se déroulera au village",
-     "summary": "Après leur voyage en Lusitanie, Astérix et Obélix reviendront dans leur village gaulois pour leur 42e aventure, signée Fabcaro au scénario et Didier Conrad au dessin. L'album paraîtra le 28 octobre 2027. Les premières images ont été dévoilées, et l'intrigue promet l'arrivée d'un personnage perturbateur dans le quotidien des irréductibles Gaulois.",
+     "title": "Victoires de la musique : les nommés de la 42e édition dévoilés",
+     "summary": "Les nommés de la 42e cérémonie des Victoires de la musique ont été annoncés : TeddyBear fait figure de favori, devant Adèle Castillon, Vianney, Camille Yembe, Bernard Lavilliers ou Suzane. Julien Clerc recevra une Victoire d'honneur et Michel Polnareff sera président d'honneur. La soirée aura lieu le 12 février à la Seine Musicale, en direct sur France 2 et France Inter.",
      "perspective": "",
      "sources": [
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/culture/asterix/asterix-le-42e-album-par-fabcaro-et-didier-conrad-paraitra-le-28-octobre-2027-et-se-passera-au-village-voici-tout-ce-quon-en-sait-deja-f6a92634-f616-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/musique/victoires-de-la-musique/bernard-lavilliers-vianney-suzane-adele-castillon-parmi-les-nommes-de-la-42e-edition-des-victoires-de-la-musique-julien-clerc-recevra-une-victoire-d-honneur_8329191.html#xtor=RSS-3-%5Bculture%5D"
       },
       {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/culture/video-exclu-bfmtv-les-premieres-images-du-prochain-album-d-asterix_VN-202612140062.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/musique/42e-victoires-de-la-musique-teddybear-favori-adele-castillon-vianney-et-camille-yembe-bien-places-20261214"
       }
      ]
     }
@@ -347,17 +351,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Des pharmacies accompagnent gratuitement les jeunes mères",
-     "summary": "Allaitement, nuits sans sommeil, épuisement psychologique : pour aider les femmes durant les premiers mois après la naissance, le réseau Totum Pharmaciens propose des consultations gratuites consacrées au post-partum. L'objectif est de « réhumaniser cette période » souvent vécue dans l'isolement, en offrant une écoute et des conseils pratiques au plus près de chez soi, sans rendez-vous médical compliqué.",
+     "title": "Deux frères unis par le triathlon depuis dix ans",
+     "summary": "Depuis dix ans, Valentin Francavilla et son frère Théophile, polyhandicapé, forment un binôme handi-valide et participent ensemble à des triathlons extrêmes à travers le monde. Ensemble, ils relèvent des défis que Théophile ne pourrait pas affronter seul. Une aventure sportive et fraternelle qui fait du triathlon un véritable trait d'union entre eux, et montre que le sport peut se partager au-delà du handicap.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/grossesse/reportage-allaitement-nuits-sans-sommeil-epuisement-psychologique-des-pharmacies-prennent-soin-des-meres-apres-l-accouchement-pour-rehumaniser-cette-periode_8327715.html#xtor=RSS-3-%5Bsante%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/grossesse/reportage-allaitement-nuits-sans-sommeil-epuisement-psychologique-des-pharmacies-prennent-soin-des-meres-apres-l-accouchement-pour-rehumaniser-cette-periode_8327715.html#xtor=RSS-3-[lestitres]"
+       "url": "https://www.franceinfo.fr/sports/triathlon/le-triathlon-trait-d-union-entre-valentin-et-son-frere-theophile-polyhandicape_8329050.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     }

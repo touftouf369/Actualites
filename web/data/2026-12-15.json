@@ -1,0 +1,367 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T06:48+01:00",
+ "reading_minutes": 9,
+ "top": [
+  {
+   "title": "Oiseaux et fleuves : la BCE dévoile les futurs billets en euros",
+   "summary": "La Banque centrale européenne a présenté lundi les futurs billets en euros, attendus en circulation au début des années 2030. Après cinq ans de consultations, elle a retenu le thème « Fleuves et oiseaux », largement plébiscité par le public, plutôt que des personnalités. Martin-pêcheur, cigogne blanche et autres espèces orneront les coupures, aux côtés de bâtiments évoquant les institutions européennes. Les billets actuels resteront valables d'ici là.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/economie/la-bce-opte-finalement-pour-des-billets-de-banque-centres-sur-des-oiseaux-20261214"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/conjoncture/des-fleuves-et-des-oiseaux-decouvrez-les-visages-des-prochains-billets-en-euros-devoiles-ce-lundi-par-la-bce-20261214"
+    },
+    {
+     "name": "Numerama",
+     "url": "https://www.numerama.com/politique/2401607-martin-pecheur-cigogne-blanche-decouvrez-les-oiseaux-qui-orneront-les-prochains-billets-en-euros.html"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/economie/4270047-20261214-euros-nouveaux-billets-devoiles-voici-quoi-ressemblent?at_medium=display&at_campaign=149"
+    }
+   ]
+  },
+  {
+   "title": "Le réseau mobile 2G s'éteint définitivement en France ce mardi",
+   "summary": "Après Orange en octobre, Bouygues Telecom et SFR éteignent leurs réseaux 2G ce mardi, mettant fin à cette technologie en France. Peu utilisée et énergivore, elle reste pourtant indispensable à certains appareils, notamment des systèmes d'alarme d'ascenseurs qui fonctionnent comme des téléphones pour joindre un centre d'assistance. Si vous possédez un vieux mobile, une alarme ou un équipement connecté ancien, vérifiez qu'il fonctionne encore en 3G, 4G ou 5G.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-reseau-2g-disparait-definitivement-en-france-mardi_6821731_3234.html"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4270103-20261215-si-ascenseurs-dependent-encore-reseau-2g-eteint-mardi?at_medium=display&at_campaign=149"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/encore-utilise-dans-certains-ascenseurs-le-reseau-mobile-2g-definitivement-eteint-ce-mardi-20261215"
+    }
+   ]
+  },
+  {
+   "title": "Airbags Takata : un accord pour indemniser les clients de Stellantis",
+   "summary": "L'association de consommateurs Que Choisir Ensemble et Stellantis ont conclu un accord pour indemniser les automobilistes touchés par l'affaire des airbags défectueux Takata. L'association avait lancé une action de groupe en juillet 2025. Un peu plus d'un million de véhicules sont éligibles, selon le communiqué commun. D'après le directeur général de Citroën, l'indemnisation sera comprise entre 120 et 580 euros par mois, selon les situations.",
+   "perspective": "Le montant et ses modalités (« par mois ») sont rapportés par franceinfo d'après Citroën ; les conditions précises restent à consulter dans l'accord.",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/societes/poursuivi-par-que-choisir-stellantis-indemnisera-les-clients-impactes-par-l-affaire-des-airbags-takata-20261215"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/automobile/airbags-takata/airbags-takata-les-automobilistes-leses-seront-indemnises-apres-un-accord-historique-entre-que-choisir-ensemble-et-stellantis_8329401.html#xtor=RSS-3-%5Beconomie%5D"
+    }
+   ]
+  },
+  {
+   "title": "Meta présente une IA capable de traduire l'activité cérébrale en vidéo",
+   "summary": "Le laboratoire parisien de Meta, associé à des laboratoires académiques essentiellement français, a rendu public un modèle d'intelligence artificielle capable d'interpréter des données cérébrales issues de sources diverses. Un décodeur associé peut retranscrire en vidéo une partie de ce que voit une personne. Pour le chercheur Jean-Rémi King, qui a coordonné les travaux, ce modèle offre une voie pour unifier les neurosciences.",
+   "perspective": "Les deux articles du Monde s'appuient largement sur les chercheurs de Meta eux-mêmes : les performances restent à confirmer par des équipes indépendantes.",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/15/lire-dans-le-cerveau-ce-que-nous-voyons-et-le-retranscrire-en-video-l-avancee-fulgurante-de-meta-vers-un-modele-d-ia-universel-en-neurosciences_6821777_1650684.html"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/15/jean-remi-king-chercheur-cnrs-chez-meta-ai-notre-modele-de-cerveau-offre-une-voie-pour-unifier-les-neurosciences_6821769_1650684.html"
+    }
+   ]
+  }
+ ],
+ "figure": {
+  "value": "110 km/h",
+  "explanation": "La vitesse des rafales attendues sur les côtes lors du coup de vent qui pourrait balayer une large partie de la France samedi, au début des vacances de Noël.",
+  "sources": [
+   {
+    "name": "Le Figaro",
+    "url": "https://www.lefigaro.fr/meteo/jusqu-a-110-km-h-sur-les-cotes-un-gros-coup-de-vent-pourrait-balayer-une-large-partie-de-la-france-en-fin-de-semaine-20261214"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "eco",
+   "name": "Économie & conso",
+   "color": "#0F7A4A",
+   "items": [
+    {
+     "title": "Les 50 sites industriels les plus émetteurs ont réduit leurs rejets de 34 %",
+     "summary": "Selon un rapport du Réseau Action Climat et de France Nature Environnement publié mardi, les 50 sites industriels français les plus émetteurs ont diminué leurs émissions de gaz à effet de serre de 34 % depuis 2019. L'industrie reste le troisième secteur le plus émetteur en France, avec 16,3 % des émissions nationales. Une partie importante de cette baisse s'explique toutefois par le recul de l'activité.",
+     "perspective": "Le Monde souligne que la baisse tient surtout au déclin de l'activité industrielle, davantage qu'à une décarbonation des procédés.",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/crise-climatique/les-50-sites-industriels-francais-les-plus-emetteurs-ont-diminue-leurs-emissions-de-34-depuis-2019-selon-un-rapport_8329362.html#xtor=RSS-3-%5Beconomie%5D"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/planete/article/2026/12/15/les-emissions-carbonees-des-50-sites-industriels-les-plus-polluants-de-france-diminuent-surtout-en-raison-du-declin-de-l-activite_6821778_3244.html"
+      }
+     ]
+    },
+    {
+     "title": "Rappel de pommes de terre vendues chez E.Leclerc",
+     "summary": "La plateforme Rappel Conso signale le rappel de filets de pommes de terre de 5 kg vendus dans les magasins E.Leclerc de toute la France, en raison d'un risque de présence de corps étrangers métalliques. Si vous en avez acheté récemment, vérifiez le produit sur le site Rappel Conso et ne le consommez pas s'il est concerné. Il peut généralement être rapporté en magasin pour être remboursé.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/des-pommes-de-terre-vendues-chez-e-leclerc-rappelees-pour-un-risque-de-presence-de-corps-etrangers-metalliques-20261214"
+      }
+     ]
+    },
+    {
+     "title": "La famille propriétaire de Lego rachète les parcs Legoland et le London Eye",
+     "summary": "La famille propriétaire de Lego s'offre la totalité de Merlin Entertainments, l'exploitant britannique des parcs Legoland, des musées de cire Madame Tussauds et de la grande roue London Eye. Présent dans plus de 20 pays, Merlin accueille plus de 60 millions de visiteurs par an, selon un communiqué. L'opération réunit sous un même toit les jouets de la marque danoise et une partie des parcs qui portent son nom.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/economie/entreprises/les-legoland-mais-aussi-les-musees-madame-tussauds-et-la-grande-roue-london-eye-la-famille-proprietaire-de-lego-s-offre-la-totalite-de-merlin-entertainments_AV-202612150097.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences & planète",
+   "color": "#7A3FD1",
+   "items": [
+    {
+     "title": "Le couple de trous noirs géants le plus serré de l'Univers jeune",
+     "summary": "Grâce à l'observatoire spatial de rayons X Chandra de la Nasa et à l'instrument Muse du Very Large Telescope de l'ESO, des astronomes ont confirmé l'existence de la paire de trous noirs supermassifs la plus rapprochée jamais découverte dans l'Univers primordial. L'observation a été rendue possible par une « loupe cosmique », un effet qui amplifie la lumière d'objets très lointains. Elle éclaire la formation des premières galaxies.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/trou-noir-loupe-cosmique-revele-couple-record-trous-noirs-geants-univers-primordial-140159/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Eau de Javel et vinaigre blanc : un mélange dangereux, alerte l'Anses",
+     "summary": "Présenté comme une alternative écologique aux produits ménagers, le vinaigre blanc peut devenir dangereux s'il est mélangé à de l'eau de Javel. La réaction libère du chlore gazeux, un gaz toxique responsable de deux décès en France en 2023, rappelle l'Agence nationale de sécurité sanitaire. Le conseil est simple : n'associez jamais ces deux produits et aérez bien la pièce lorsque vous faites le ménage.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/sante/produits-menagers-l-anses-alerte-sur-les-risques-d-intoxication-au-chlore-gazeux_196847?xtor=RSS-16"
+      }
+     ]
+    },
+    {
+     "title": "Des chercheurs piègent des IA pirates avec Tetris et Space Invaders",
+     "summary": "Pour contrer les agents d'intelligence artificielle capables de mener des cyberattaques, des chercheurs ont imaginé un piège inattendu. En les incitant à jouer à des jeux vidéo classiques comme Tetris ou Space Invaders, ils sont parvenus à détourner ces programmes de leur objectif de piratage. Une piste originale pour protéger des systèmes informatiques, qui montre aussi combien le comportement de ces agents reste difficile à prévoir.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-tetris-hackers-cette-astuce-improbable-piege-ia-attaquent-reseaux-140176/#xtor%3DRSS-8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "#1E46C8",
+   "items": [
+    {
+     "title": "Smartphones et PC : de nouvelles hausses de prix attendues en 2027",
+     "summary": "Le cabinet d'analyse IDC prévoit une hausse des prix des smartphones pouvant atteindre 16,5 % en 2027, après près de 30 % cette année. Les ordinateurs fixes et portables devraient eux aussi continuer à connaître de fortes augmentations. Si vous comptiez changer d'appareil prochainement, un achat anticipé pourrait donc s'avérer moins coûteux, même si ces prévisions restent des estimations.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/achetez-votre-nouveau-smartphone-maintenant-il-sera-encore-plus-cher-demain.html"
+      }
+     ]
+    },
+    {
+     "title": "iOS 27.3 disponible avec une nouvelle app Santé",
+     "summary": "Apple publie iOS 27.3, sa dernière grosse mise à jour de l'année pour iPhone, sept semaines après iOS 27.2. Au programme notamment : une nouvelle application Santé, la reconnaissance faciale sur l'iPhone Duo et un mode sombre adaptatif dans Safari. La mise à jour est disponible dans les réglages de l'iPhone, rubrique Général, puis Mise à jour logicielle. Pensez à sauvegarder vos données avant de l'installer.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/tech/2401449-ios-27-3-est-disponible-quelles-sont-les-nouveautes-sur-iphone.html"
+      }
+     ]
+    },
+    {
+     "title": "Renault veut payer les voitures électriques branchées la nuit en immeuble",
+     "summary": "Renault et Tohmo déploient en France la première offre de recharge bidirectionnelle conçue pour les parkings d'immeubles. Le principe : la voiture branchée la nuit peut restituer une partie de son énergie au réseau. La promesse affichée est de diviser par deux le prix du plein pour les automobilistes qui laissent leur véhicule branché, mais l'offre est assortie de conditions à examiner de près.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/survoltes/voitures-electriques/3364965_recharge-en-appartement-comment-renault-veut-remunerer-les-residents-qui-laissent-leur-voiture-electrique-branchee-la-nuit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "name": "Santé & bien-être",
+   "color": "#0E7C86",
+   "items": [
+    {
+     "title": "Grippe, Covid et bronchiolite : une triple épidémie avant les fêtes",
+     "summary": "À l'approche des vacances de Noël, l'épidémie de grippe touche une large partie de l'Hexagone, tandis que le Covid-19 et la bronchiolite gagnent aussi du terrain. Avant les réunions de famille, les gestes simples restent utiles : se laver les mains, aérer, porter un masque en cas de symptômes et protéger les personnes fragiles et les nourrissons. La vaccination contre la grippe reste possible.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/sante/4270085-20261215-grippe-covid-19-bronchiolite-triple-epidemie-menace-fetes?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "title": "Le Zoladex, traitement hormonal contre certains cancers, n'est plus remboursé",
+     "summary": "Depuis ce mardi 15 décembre, le Zoladex, une hormonothérapie prescrite pour certains cancers du sein et de la prostate, n'est plus remboursé. Des alternatives aussi efficaces existent, mais l'annonce a suscité beaucoup d'inquiétude chez les patients concernés, dont certains disent avoir « le sentiment de repartir de zéro ». Les personnes traitées sont invitées à en parler avec leur médecin pour adapter leur prescription.",
+     "perspective": "Un seul média (Libération) couvre le sujet ; l'existence d'alternatives équivalentes y est confirmée.",
+     "sources": [
+      {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/societe/sante/deremboursement-du-zoladex-un-traitement-contre-le-cancer-pour-certains-patients-le-sentiment-de-repartir-de-zero-20261215_FGNW4NQRJ5FGRFBWCGWISPRTQU/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "#C0306A",
+   "items": [
+    {
+     "title": "Euro de handball : les Bleues doivent battre la Suède ce soir",
+     "summary": "Battue d'un but par l'Allemagne dimanche, l'équipe de France féminine de handball affronte la Suède ce mardi à 18 heures, à l'Euro 2026 organisé en Pologne. Une victoire permettrait aux Bleues de quasiment s'assurer une place en demi-finale. La Norvège est déjà qualifiée pour le dernier carré après sa victoire face à l'Espagne lundi.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/les-bleues-a-leuro-de-handball-face-a-la-suede-le-direct-sport-du-jour-sur-le-site-de-ouest-france-58da7bb4-f7d4-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      },
+      {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/handball/equipe-de-france-feminine/france-suede-a-quelle-heure-et-sur-quelles-chaines-tv-suivre-le-match-de-leuro-feminin-de-handball-2acde81a-f7c4-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/handball/euro-de-handball-f-les-norvegiennes-premieres-qualifiees-pour-le-dernier-carre-20261214"
+      }
+     ]
+    },
+    {
+     "title": "F1 : Frédéric Vasseur quitte la direction de Ferrari",
+     "summary": "Frédéric Vasseur a annoncé quitter la direction de l'écurie Ferrari pour « raisons personnelles », après quatre saisons. En poste depuis janvier 2023, le Français de 58 ans n'est pas parvenu à ramener la Scuderia au sommet de la Formule 1. Sa dernière année a été marquée par une rivalité tendue entre ses deux pilotes, Lewis Hamilton et Charles Leclerc.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/14/la-demission-de-frederic-vasseur-a-la-tete-de-ferrari-acte-son-echec-a-ramener-l-ecurie-au-sommet-de-la-f1_6821573_3242.html"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/14/en-f1-frederic-vasseur-demissionne-de-son-poste-de-directeur-de-ferrari-pour-raisons-personnelles_6821549_3242.html"
+      }
+     ]
+    },
+    {
+     "title": "Tennis : Elena Rybakina élue joueuse de l'année",
+     "summary": "Elena Rybakina a été désignée lundi meilleure joueuse de l'année par la WTA, après une saison marquée par deux victoires en Grand Chelem. Elle succède à Aryna Sabalenka, distinguée les deux années précédentes. Côté français, Moïse Kouamé et Clara Burel ont reçu une invitation pour le tableau principal du prochain Open d'Australie, grâce à l'accord entre le tournoi et la Fédération française de tennis.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/tennis/tennis-elena-rybakina-nommee-joueuse-de-l-annee-par-la-wta-apres-ses-deux-victoires-en-grand-chelem-20261214"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/tennis/moise-kouame-et-clara-burel-invites-dans-le-tableau-principal-de-l-open-d-australie-par-la-federation-francaise-de-tennis_8328702.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture & sorties",
+   "color": "#A07400",
+   "items": [
+    {
+     "title": "« Dune 3 » et « Avengers: Doomsday » sortent le même jour",
+     "summary": "Deux superproductions américaines arrivent ce mercredi 16 décembre en salles, en France comme aux États-Unis : « Dune. Troisième partie », qui clôt la trilogie de Denis Villeneuve, et « Avengers: Doomsday », le nouveau Marvel. Les Américains ont même baptisé cette journée le « Dunesday ». Le réalisateur dit s'être davantage investi dans ce dernier volet, qui divise déjà la critique.",
+     "perspective": "L'accueil critique diverge : Le Figaro juge le film laborieux, quand RFI met en avant l'investissement du réalisateur.",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/cinema/la-sortie-d-avengers-doomsday-et-dune-troisieme-partie-le-meme-jour-affole-le-box-office_8328570.html#xtor=RSS-3-%5Bculture%5D"
+      },
+      {
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261214-le-r%C3%A9alisateur-denis-villeneuve-cl%C3%B4t-sa-trilogie-dune-j-ai-d%C3%BB-plus-m-investir-dans-ce-film-que-dans-les-autres"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/cinema/dune-troisieme-partie-denis-villeneuve-s-ensable-definitivement-20261209"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/cinema/david-lynch-ou-denis-villeneuve-qui-a-realise-la-meilleure-adaptation-de-dune-20261213"
+      }
+     ]
+    },
+    {
+     "title": "Victoires de la musique : les nommés de la 42e édition dévoilés",
+     "summary": "Les nommés de la 42e cérémonie des Victoires de la musique ont été annoncés : TeddyBear fait figure de favori, devant Adèle Castillon, Vianney, Camille Yembe, Bernard Lavilliers ou Suzane. Julien Clerc recevra une Victoire d'honneur et Michel Polnareff sera président d'honneur. La soirée aura lieu le 12 février à la Seine Musicale, en direct sur France 2 et France Inter.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/musique/victoires-de-la-musique/bernard-lavilliers-vianney-suzane-adele-castillon-parmi-les-nommes-de-la-42e-edition-des-victoires-de-la-musique-julien-clerc-recevra-une-victoire-d-honneur_8329191.html#xtor=RSS-3-%5Bculture%5D"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/musique/42e-victoires-de-la-musique-teddybear-favori-adele-castillon-vianney-et-camille-yembe-bien-places-20261214"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonne",
+   "name": "Bonne nouvelle",
+   "color": "#E8590C",
+   "items": [
+    {
+     "title": "Deux frères unis par le triathlon depuis dix ans",
+     "summary": "Depuis dix ans, Valentin Francavilla et son frère Théophile, polyhandicapé, forment un binôme handi-valide et participent ensemble à des triathlons extrêmes à travers le monde. Ensemble, ils relèvent des défis que Théophile ne pourrait pas affronter seul. Une aventure sportive et fraternelle qui fait du triathlon un véritable trait d'union entre eux, et montre que le sport peut se partager au-delà du handicap.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/triathlon/le-triathlon-trait-d-union-entre-valentin-et-son-frere-theophile-polyhandicape_8329050.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
