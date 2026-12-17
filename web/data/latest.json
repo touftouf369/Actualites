@@ -1,84 +1,92 @@
 {
- "date": "2026-12-16",
- "generated_at": "2026-12-16T06:48+01:00",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T06:48+01:00",
  "reading_minutes": 8,
  "top": [
   {
-   "title": "Le PSG affronte les Mamelodi Sundowns en finale de la Coupe intercontinentale",
-   "summary": "Le PSG, champion d'Europe, dispute ce mercredi au Qatar la finale de la Coupe intercontinentale face aux Sud-Africains des Mamelodi Sundowns, champions d'Afrique. Vainqueurs du trophée l'an dernier, les Parisiens affrontent un club en pleine progression, propriété du milliardaire Patrice Motsepe et connu pour ses maillots inspirés de la sélection brésilienne. La dotation totale de la compétition reste fixée à 13,5 millions de dollars.",
+   "title": "Le PSG conserve la Coupe intercontinentale face aux Mamelodi Sundowns",
+   "summary": "Le PSG a remporté mercredi soir à Al Rayyan, au Qatar, la finale de la Coupe intercontinentale face aux Sud-Africains des Mamelodi Sundowns (2-0). Face à une équipe très défensive, les Parisiens ont fait la différence grâce à des buts de Ferran Torres et Quentin Ndjantou. Ils conservent ainsi ce trophée, déjà remporté en 2025, et enrichissent encore leur collection de titres.",
    "perspective": "",
    "sources": [
     {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/16/le-psg-remporte-sa-deuxieme-coupe-intercontinentale-et-etoffe-un-peu-plus-sa-collection-de-trophees_6822270_3242.html"
+    },
+    {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sports/foot/propriete-du-milliardaire-patrice-motsepe-maillots-inspires-de-la-selection-bresilienne-qui-sont-les-mamelodi-sundowns-adversaires-du-psg-en-finale-de-la-coupe-intercontinentale_8328804.html#xtor=RSS-3-%5Bsports%5D"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/psg-mamelodi-sundowns-quel-montant-promis-au-vainqueur-de-la-coupe-intercontinentale-20261216"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://video.lefigaro.fr/figaro/sports/foot-a-combien-s-eleve-le-montant-promis-au-vainqueur-de-la-coupe-intercontinentale-20261216"
+     "url": "https://www.franceinfo.fr/sports/foot/le-psg-conserve-la-coupe-intercontinentale-en-dominant-le-club-sud-africain-des-mamelodi-sundowns_8332266.html#xtor=RSS-3-%5Bsports%5D"
     },
     {
      "name": "Libération",
-     "url": "https://www.liberation.fr/sports/football/finale-de-coupe-intercontinentale-entre-le-psg-et-les-mamelodi-sundowns-une-bouffee-dair-face-a-luniformisation-du-foot-elitaire-20261216_ICB7KJSJSBBWXO7RNAUKVDTLNE/"
+     "url": "https://www.liberation.fr/sports/football/le-psg-remporte-sa-deuxieme-coupe-intercontinentale-en-battant-les-mamelodi-sundowns-20261216_HDQRUMD55JCTHK5JRIJDYAFFRE/"
     }
    ]
   },
   {
-   "title": "L'Europe se prépare à envoyer elle-même ses astronautes dans l'espace",
-   "summary": "Réunis à Rome mardi, les États membres de l'Agence spatiale européenne ont approuvé le lancement immédiat de travaux préparatoires pour que l'ESA fasse voler elle-même ses astronautes, sans dépendre d'un pays tiers. La décision finale interviendra fin 2028. En parallèle, le vaisseau cargo réutilisable franco-allemand NYX est en cours de fabrication, en partie près de Bordeaux, avec un premier vol prévu en 2028.",
+   "title": "Euro de handball : les Bleues en demi-finale face à la Norvège",
+   "summary": "L'équipe de France féminine de handball s'est qualifiée mercredi pour les demi-finales de l'Euro. Les Bleues ont largement battu la Croatie (23-15) à Katowice, en Pologne, puis ont profité de la victoire de l'Allemagne sur les Pays-Bas (31-29) pour valider leur place dans le dernier carré. Elles affronteront la Norvège dans deux jours, avec une place en finale à la clé.",
    "perspective": "",
    "sources": [
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sciences/article/2026/12/15/l-agence-spatiale-europeenne-met-le-cap-sur-le-vol-spatial-habite-autonome_6821898_1650684.html"
+     "url": "https://www.lemonde.fr/sport/article/2026/12/16/euro-de-handball-victorieuse-de-la-croatie-la-france-se-qualifie-pour-les-demi-finales_6822246_3243.html"
     },
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sciences/espace/reportage-on-est-au-milieu-du-processus-de-fabrication-pres-de-bordeaux-dans-les-coulisses-de-la-conception-du-futur-vaisseau-spatial-reutilisable-franco-allemand_8329380.html#xtor=RSS-3-%5Bsciences%5D"
+     "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-domine-la-croatie-et-peut-encore-esperer-se-qualifier-pour-les-demi-finales-de-l-euro_8332341.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/handball/les-handballeuses-francaises-remplissent-leur-part-du-contrat-mais-ne-sont-pas-encore-qualifiees-pour-les-demi-finales-de-l-euro_8332128.html#xtor=RSS-3-%5Bsports%5D"
     }
    ]
   },
   {
-   "title": "Nvidia a perdu la moitié de sa valeur boursière depuis octobre",
-   "summary": "L'action Nvidia, champion des puces pour l'intelligence artificielle, a clôturé mardi à 119,18 dollars, soit une baisse d'environ 50 % depuis son record du 6 octobre. Près de 2 900 milliards de dollars de valorisation se sont envolés et le titre est au plus bas depuis mai 2025. Plus largement, les grandes Bourses mondiales sont gagnées par le doute sur l'IA et par la hausse des taux d'intérêt.",
+   "title": "L'Espagnol Pablo Hernández de Cos nommé à la tête de la BCE",
+   "summary": "Les dirigeants européens ont formellement nommé mercredi l'économiste espagnol Pablo Hernández de Cos à la présidence de la Banque centrale européenne. Âgé de 55 ans, ancien gouverneur de la Banque d'Espagne et actuel directeur de la Banque des règlements internationaux, il prendra ses fonctions le 8 février 2027, au lendemain du départ de Christine Lagarde. La BCE fixe notamment les taux d'intérêt de la zone euro.",
    "perspective": "",
    "sources": [
     {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/secteur/high-tech/l-action-nvidia-a-perdu-50-de-sa-valeur-depuis-son-record-des-milliers-de-milliards-de-dollars-envoles-20261215"
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html"
     },
     {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/economie/les-marches-financiers-bouscules-par-les-doutes-sur-l-ia-et-les-hausses-de-taux-20261215"
+     "name": "RFI",
+     "url": "https://www.rfi.fr/fr/europe/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-pr%C3%A9sidence-de-la-bce"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/monde/4270566-20261217-union-europeenne-officiel-espagnol-pablo-hernandez-cos-va-prendre-tete-bce?at_medium=display&at_campaign=149"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/leconomiste-espagnol-pablo-hernandez-de-cos-succede-a-christine-lagarde-a-la-presidence-de-la-bce-df474446-f9a7-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
     }
    ]
   },
   {
-   "title": "La baisse des naissances ralentit nettement en 2026",
-   "summary": "Selon le rapport annuel de l'Institut national d'études démographiques, les naissances n'ont reculé que de 1,1 % sur les dix premiers mois de 2026 par rapport à 2025, contre des baisses de 2,6 % en 2025 et 2,8 % en 2024. Côté couples, 251 000 mariages ont été célébrés en 2025, un niveau inédit depuis 2010, tandis que les divorces ont diminué de 9 % entre 2016 et 2024.",
-   "perspective": "Le Monde évoque un possible « point de bascule », mais l'Ined juge trop tôt pour parler de tendance durable.",
+   "title": "Ariane 6 lance ce jeudi un satellite pour améliorer la météo",
+   "summary": "Un nouveau satellite météorologique européen doit être lancé ce jeudi depuis la Guyane à bord d'une fusée Ariane 6. Placé en orbite à près de 830 kilomètres d'altitude, il doit permettre de mieux anticiper les phénomènes météorologiques. Ce lancement intervient alors que l'Europe affiche sa volonté de renforcer son autonomie spatiale, défendue notamment par l'astronaute française Sophie Adenot.",
+   "perspective": "",
    "sources": [
     {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html"
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sciences/astronomie/le-nouveau-satellite-europeen-qui-doit-ameliorer-les-previsions-meteo-sera-lance-jeudi-en-guyane-par-ariane-6_8332953.html#xtor=RSS-3-%5Bsciences%5D"
     },
     {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/societe/video-d-apres-l-ined-le-nombre-de-divorces-entre-2016-et-2024-a-diminue-de-9_VN-202612160095.html"
+     "name": "Sciences et Avenir",
+     "url": "https://www.sciencesetavenir.fr/espace/exploration/sophie-adenot-une-marche-historique-pour-l-europe-de-se-lancer-dans-le-vol-habite_196864?xtor=RSS-9"
     }
    ]
   }
  ],
  "figure": {
-  "value": "56 %",
-  "explanation": "La part des Français interrogés par l'Ifop qui estiment que l'alcool n'est pas indispensable lors des fêtes de fin d'année.",
+  "value": "1 468 km",
+  "explanation": "La distance parcourue avec un seul plein par le Hyundai Nexo à hydrogène, nouveau record du monde devant la Toyota Mirai.",
   "sources": [
    {
-    "name": "BFMTV",
-    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-56-des-francais-interroges-estiment-que-l-alcool-n-est-pas-indispensable-lors-des-fetes-de-fin-d-annee_VN-202612160092.html"
+    "name": "01net",
+    "url": "https://www.01net.com/actualites/1-468-km-un-seul-plein-voiture-hydrogene-hyundai-relance-match-face-lelectrique.html"
    }
   ]
  },
@@ -89,47 +97,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Climate Impulse, l'avion à hydrogène, se construit en Vendée",
-     "summary": "Raphaël Dinelli et Bertrand Piccard construisent actuellement en Vendée Climate Impulse, un avion fonctionnant à l'hydrogène et sans kérosène. Leur objectif : réaliser un tour du monde avec cet appareil en 2030. Le projet se veut une démonstration des possibilités d'une aviation décarbonée, même si le passage de ce prototype à des avions de ligne commerciaux reste un défi technique et industriel de taille.",
+     "title": "L'Insee prévoit une croissance quasi nulle début 2027",
+     "summary": "Dans sa note de conjoncture, l'Insee anticipe une « morosité persistante » pour l'économie française, avec une croissance de seulement 0,1 % au cours de chacun des deux premiers trimestres 2027. Le contexte reste difficile pour les entreprises : la hausse des taux d'intérêt renchérit le crédit et pèse sur leurs investissements, après une année de croissance atone.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/aeronautique/climate-impulse-l-avion-du-futur-qui-vole-sans-kerosene-est-en-cours-de-construction-en-france_8330943.html#xtor=RSS-3-%5Beconomie%5D"
+       "url": "https://www.franceinfo.fr/economie/croissance/l-insee-prevoit-une-morosite-persistante-pour-l-economie-francaise-debut-2027_8332569.html#xtor=RSS-3-%5Beconomie%5D"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/societes/avec-la-hausse-des-taux-d-interet-le-credit-cher-pese-sur-l-investissement-des-entreprises-20261216"
       }
      ]
     },
     {
-     "title": "Le jouet d'occasion séduit de plus en plus les familles à Noël",
-     "summary": "À l'approche des fêtes, le marché du jouet d'occasion est en plein essor en France. Les plateformes comme Vinted et Leboncoin concentrent l'essentiel des ventes entre particuliers, avec des millions d'annonces, mais d'autres acteurs se positionnent aussi sur ce créneau. Leur principal argument : des prix souvent bien inférieurs à ceux du neuf, à un moment où le budget des cadeaux pèse sur les ménages.",
+     "title": "Cigarettes : l'UE abaisse les quantités rapportées de l'étranger",
+     "summary": "Les États membres de l'Union européenne se sont accordés pour abaisser le seuil indicatif de cigarettes qu'un particulier peut rapporter d'un autre pays de l'UE. La réforme prévoit aussi, pour la première fois, une taxation européenne des produits de vapotage. Si vous avez l'habitude d'acheter votre tabac dans un pays voisin, les quantités tolérées seront donc plus faibles.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/decouverte/noel/infographies-millions-d-annonces-beaucoup-moins-cher-que-le-neuf-ventes-entre-particuliers-pourquoi-le-jouet-d-occasion-emballe-de-plus-en-plus-les-francais-pour-noel_8328516.html#xtor=RSS-3-%5Bculture%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/decouverte/noel/infographies-millions-d-annonces-beaucoup-moins-cher-que-le-neuf-ventes-entre-particuliers-pourquoi-le-jouet-d-occasion-emballe-de-plus-en-plus-les-francais-pour-noel_8328516.html#xtor=RSS-3-[lestitres]"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/tabac-l-ue-serre-la-vis-sur-le-nombre-de-cartouches-de-cigarettes-que-l-on-peut-rapporter-d-un-pays-etranger-20261216"
       }
      ]
     },
     {
-     "title": "L'UE autorise la conduite assistée de Tesla",
-     "summary": "Une majorité des pays de l'Union européenne a approuvé mardi, en comité technique, le système de conduite assistée de Tesla, qui pourra être déployé sur le continent. La voiture gère seule sa trajectoire et sa vitesse, mais le conducteur doit rester vigilant et prêt à intervenir. Selon le constructeur, son système serait sept fois plus fiable qu'un humain, une affirmation qui n'a pas été vérifiée de façon indépendante.",
-     "perspective": "Frandroid rapporte que Tesla a reconnu aux États-Unis que son aide à la conduite était active juste avant un accident mortel impliquant un enfant.",
+     "title": "45 % des logements comptent au moins deux pièces de trop",
+     "summary": "Selon une étude de l'Institut Paris Région publiée jeudi, 26 % des ménages d'Île-de-France vivent dans un logement comptant au moins deux pièces de plus que nécessaire. Ce taux grimpe à 45 % à l'échelle nationale. Un écart important entre la région parisienne, où l'espace est rare, et le reste du pays.",
+     "perspective": "",
      "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/securite-routiere/conduite-assistee-l-union-europeenne-autorise-tesla-a-poursuivre-son-projet-de-voiture-du-futur_8330946.html#xtor=RSS-3-%5Beconomie%5D"
-      },
       {
        "name": "BFMTV",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-les-pays-de-l-ue-donnent-leur-feu-vert-au-deploiement-de-la-conduite-assistee-de-tesla_VN-202612160099.html"
-      },
-      {
-       "name": "Frandroid",
-       "url": "https://www.frandroid.com/marques/tesla/3366615_tesla-reconnait-quun-enfant-de-12-ans-est-mort-dans-un-accident-sous-aide-a-la-conduite-autonome"
+       "url": "https://www.bfmtv.com/immobilier/au-moins-deux-pieces-de-trop-26-des-logements-d-ile-de-france-sont-trop-grands-par-rapport-aux-besoins-reels-le-taux-grimpe-a-45-a-l-echelle-nationale_AD-202612170075.html"
       }
      ]
     }
@@ -141,35 +141,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Les Néandertaliens utilisaient l'ocre pour travailler les peaux",
-     "summary": "Des traces de pigment d'ocre ont été retrouvées sur des lissoirs en os de cheval découverts en Allemagne et vieux de plus de 50 000 ans. Selon les chercheurs, ces outils auraient servi à traiter des peaux de bêtes. Cette découverte témoigne du savoir-faire technique de l'homme de Néandertal, notre cousin disparu, dont les capacités ont longtemps été sous-estimées.",
+     "title": "Titan livre un nouvel indice sur les origines de la vie",
+     "summary": "Sur Titan, la plus grande lune de Saturne, où il pleut du méthane, des astronomes ont détecté pour la première fois une molécule susceptible de participer à la formation d'acides aminés et de constituants de l'ADN. Souvent décrite comme une « Terre primitive au congélateur », Titan offre un laboratoire naturel pour comprendre les étapes chimiques qui ont pu précéder l'apparition de la vie.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/titan-titan-cette-terre-primitive-congelateur-livre-nouvel-indice-origines-vie-140252/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Une tempête solaire géante il y a 14 300 ans confirmée",
+     "summary": "Il y a 14 300 ans, une tempête solaire d'une violence exceptionnelle a frappé la Terre. Soupçonné depuis 2023 grâce à des arbres fossiles découverts dans la Durance, dans les Alpes françaises, cet événement vient d'être confirmé par une autre preuve retrouvée dans les glaces de l'Antarctique. Mieux connaître ces tempêtes extrêmes aide à évaluer les risques pour nos réseaux et satellites actuels.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/terre-2023-arbres-fossiles-durance-revelent-tempete-solaire-geante-preuve-decisive-vient-etre-retrouvee-antarctique-140210/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Le mystère des couches qui virent au bleu enfin résolu",
+     "summary": "Depuis plus de soixante ans, une maladie familiale rare intriguait les médecins : chez les nourrissons atteints, les couches prennent une teinte bleutée, tandis que des dépôts de calcium s'accumulent dans les reins. Des chercheurs viennent d'en identifier la cause génétique. Une avancée qui devrait faciliter le diagnostic de cette « maladie des langes bleus » et ouvrir la voie à une meilleure prise en charge.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/15/des-neandertaliens-auraient-utilise-l-ocre-pour-traiter-les-peaux-de-betes_6821812_1650684.html"
-      }
-     ]
-    },
-    {
-     "title": "Galileo, le GPS européen, fête ses dix ans",
-     "summary": "Lancé le 15 décembre 2016, le système européen de navigation par satellite Galileo sert aujourd'hui à plus de 4,5 milliards de personnes dans le monde. Il offre à l'Europe sa propre solution face aux systèmes concurrents, comme le GPS américain. Son agence d'exploitation est installée à Prague, qui joue un rôle central dans le fonctionnement du système.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sciences/espace/le-systeme-europeen-de-navigation-par-satellite-galileo-fete-ses-dix-ans-qu-est-ce-qui-le-distingue-de-ses-concurrents_8330268.html#xtor=RSS-3-%5Bsciences%5D"
-      }
-     ]
-    },
-    {
-     "title": "Parkinson : une piste pour expliquer des symptômes méconnus",
-     "summary": "Au-delà des tremblements et de la rigidité musculaire, la maladie de Parkinson s'accompagne souvent d'anxiété, de dépression ou de troubles de la mémoire, parfois des années avant le diagnostic. Des chercheurs ont mis en évidence dans le cerveau des anomalies qui pourraient expliquer ces symptômes invalidants. Une piste pour mieux les comprendre, et à terme mieux les prendre en charge.",
-     "perspective": "Étude relayée par une seule source grand public (Futura) : les résultats demandent à être confirmés.",
-     "sources": [
-      {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sante/actualites/parkinson-parkinson-cette-decouverte-cerveau-pourrait-expliquer-certains-symptomes-meconnus-invalidants-maladie-140196/#xtor%3DRSS-8"
+       "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/16/maladie-des-langes-bleus-le-mystere-de-la-couche-qui-vire-a-l-indigo-resolu-apres-six-decennies_6822245_6579630.html"
       }
      ]
     }
@@ -181,35 +181,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Cyberattaque : 60 aéroports, dont Roissy et Orly, visés par des pirates",
-     "summary": "Le gang de cybercriminels Ven0m revendique le piratage de BTEE, une entreprise suisse dont le logiciel aide les aéroports à gérer les risques liés aux animaux. Plus de 60 aéroports, dont Paris-Charles de Gaulle et Paris-Orly, seraient concernés. Les pirates affirment détenir une grande quantité de données volées. Contactée par 01net, BTEE a confirmé avoir été victime d'une attaque.",
-     "perspective": "L'ampleur des données dérobées n'est connue que par la revendication des pirates.",
+     "title": "Linxo victime d'un vol de données touchant 400 000 personnes",
+     "summary": "L'application de gestion de budget Linxo a été victime d'un vol de données : environ 400 000 personnes sont « potentiellement concernées ». L'entreprise assure que les identifiants et mots de passe des comptes bancaires agrégés n'ont pas été compromis et qu'aucune opération n'a pu être réalisée sans l'accord des utilisateurs. Si vous l'utilisez, restez vigilant face aux messages frauduleux.",
+     "perspective": "",
      "sources": [
       {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/une-vague-de-cyberattaques-sans-precedent-le-prestataire-de-cdg-orly-et-60-autres-aeroports-confirme-avoir-ete-touche.html"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/16/l-application-linxo-victime-d-un-vol-de-donnees-400-000-personnes-potentiellement-concernees_6822276_4408996.html"
       }
      ]
     },
     {
-     "title": "EDF Tempo : un site gratuit pour anticiper les jours rouges",
-     "summary": "Les abonnés à l'offre EDF Tempo ne connaissent la couleur du lendemain, qui fixe le prix de l'électricité, que la veille. Un site gratuit baptisé Calendrier Tempo propose d'estimer les jours rouges, les plus chers, jusqu'à deux semaines à l'avance. Une prévision forcément incertaine, mais utile pour planifier lessives, recharges ou usages du chauffage d'appoint.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Numerama",
-       "url": "https://www.numerama.com/sciences/2402227-edf-tempo-ce-site-gratuit-tente-danticiper-les-jours-rouges-jusqua-2-semaines-a-lavance.html"
-      }
-     ]
-    },
-    {
-     "title": "La future BYD Dolphin promet 500 km d'autonomie",
-     "summary": "Le constructeur chinois BYD prépare une nouvelle version de sa compacte électrique Dolphin. Équipée de la batterie Blade 2.0, elle promettrait environ 500 kilomètres d'autonomie et une recharge en cinq minutes. Elle devrait arriver en Europe pour remplacer le modèle actuel. Ces chiffres restent ceux annoncés par le constructeur et devront être confirmés lors d'essais en conditions réelles.",
+     "title": "Arnaques au faux conseiller : les banques devront rembourser",
+     "summary": "Le Parlement européen a adopté de nouvelles règles obligeant les banques à rembourser, sous certaines conditions, les victimes d'usurpation d'identité par de faux conseillers bancaires. Les grandes plateformes du web pourront aussi être contraintes d'indemniser les banques si elles n'ont pas retiré des publicités ou publications frauduleuses qui leur avaient été signalées.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/recharge-5-minutes-500-km-autonomie-future-byd-dolphin-frappera-fort-conquerir-europe.html"
+       "url": "https://www.01net.com/actualites/arnaques-bancaires-leurope-oblige-les-banques-a-rembourser-les-victimes.html"
+      }
+     ]
+    },
+    {
+     "title": "L'Assurance maladie préparera une IA de santé gratuite",
+     "summary": "L'État et l'Assurance maladie préparent un assistant d'intelligence artificielle gratuit et souverain consacré à la santé, dont le déploiement doit débuter au printemps 2027. Il pourra répondre aux questions d'ordre médical du public, sans toutefois poser de diagnostic ni recommander de traitement. Il restera donc un outil d'information, et non un substitut à la consultation d'un médecin.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/lassurance-maladie-va-lancer-une-ia-medicale-gratuite-pour-repondre-a-toutes-vos-questions-de-sante.html"
       }
      ]
     }
@@ -221,28 +221,28 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Faire goûter de l'alcool aux enfants n'est pas sans risque",
-     "summary": "À l'approche des fêtes, une étude américaine alerte sur la pratique consistant à laisser les enfants goûter de l'alcool en famille. Selon ses auteurs, elle favoriserait une consommation d'alcool non autorisée par les parents au cours des années suivantes. Un spécialiste appelle à davantage de prévention dès le plus jeune âge. Mieux vaut donc proposer aux enfants des boissons sans alcool à table.",
+     "title": "Grippe : l'épidémie touche tout l'Hexagone",
+     "summary": "L'épidémie de grippe touche désormais la quasi-totalité du territoire, et le Covid-19 progresse chez les personnes âgées. Santé publique France prévoit une hausse du recours aux soins en ville et à l'hôpital dans les deux à trois semaines à venir. Les hôpitaux se préparent à tous les scénarios et espèrent éviter une circulation simultanée des virus qui saturerait leurs services pendant les fêtes.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/drogue-addictions/trempe-tes-levres-dans-le-champagne-avant-les-fetes-une-etude-alerte-de-nouveau-sur-les-risques-de-laisser-les-enfants-gouter-de-l-alcool_8330064.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/sante/maladie/grippe/l-epidemie-de-grippe-sevit-dans-tout-l-hexagone-le-covid-19-progresse-chez-les-personnes-agees_8332389.html#xtor=RSS-3-%5Bsante%5D"
       },
       {
-       "name": "Le Figaro",
-       "url": "https://sante.lefigaro.fr/social/enfance-famille/faire-gouter-de-l-alcool-a-son-enfant-bonne-ou-mauvaise-idee-20261215"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/societe/article/2026/12/16/avec-l-epidemie-de-grippe-de-covid-ou-de-bronchiolite-durant-les-fetes-l-hopital-se-prepare-a-tous-les-scenarios_6822263_3224.html"
       }
      ]
     },
     {
-     "title": "Morilles séchées : bien les cuire pour éviter l'intoxication",
-     "summary": "L'Anses alerte sur les morilles, souvent servies pendant les fêtes : consommées crues ou insuffisamment cuites, elles peuvent provoquer des intoxications parfois graves. Les troubles vont des problèmes digestifs à des complications rénales, voire des atteintes neurologiques. Le conseil : ne jamais les consommer crues et toujours bien les cuire, y compris lorsqu'elles sont séchées.",
+     "title": "AVC : un implant innovant mis au point à Limoges",
+     "summary": "Des neuroradiologues du CHU de Limoges ont mis au point un implant bioactif pour traiter les anévrismes cérébraux et prévenir les AVC hémorragiques. Enveloppés de peptides, ces stents de nouvelle génération se faufilent dans le cerveau et aident l'artère à cicatriser. Une avancée prometteuse, présentée par le professeur Aymeric Rouchaud, qui devra encore faire ses preuves à plus grande échelle.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/alimentation/les-morilles-sechees-peuvent-provoquer-des-intoxications-parfois-graves-souvent-par-manque-de-cuisson-alerte-l-anses_8330112.html#xtor=RSS-3-%5Bsante%5D"
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/sante/avc-un-implant-qui-se-faufile-dans-le-cerveau-pour-traiter-les-anevrismes_196878?xtor=RSS-16"
       }
      ]
     }
@@ -254,39 +254,43 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Euro de handball : les Bleues accrochées par la Suède",
-     "summary": "L'équipe de France féminine de handball a été tenue en échec par la Suède (28-28) mardi, lors de la troisième journée du tour principal de l'Euro. Les Bleues avaient l'occasion de faire un grand pas vers les demi-finales. Après leur défaite contre l'Allemagne dimanche, elles n'ont désormais plus leur destin en main et dépendront aussi des autres résultats.",
+     "title": "Ligue des champions féminine : le PSG et le Paris FC en barrages",
+     "summary": "Le PSG et le Paris FC se sont qualifiés mercredi pour les barrages de la Ligue des champions féminine, grâce à leurs victoires face à la Juventus Turin (1-0) et au Servette Genève (0-1) lors de la dernière journée. L'OL Lyonnes, déjà qualifié pour les quarts de finale, a battu Häcken (2-0) et termine la phase de ligue à la première place.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/handball/l-equipe-de-france-de-handball-accrochee-par-la-suede-a-l-euro-n-a-plus-son-destin-en-main-dans-la-course-aux-demi-finales_8330628.html#xtor=RSS-3-%5Bsports%5D"
-      }
-     ]
-    },
-    {
-     "title": "Ligue des champions féminine : dernière journée décisive ce soir",
-     "summary": "La sixième et dernière journée de la phase de ligue de la Ligue des champions féminine se joue ce mercredi soir dans toute l'Europe. L'OL Lyonnes est déjà qualifié pour les quarts de finale. Le PSG et le Paris FC ont leur sort entre les mains et peuvent encore décrocher leur place dans la suite de la compétition en cas de bons résultats.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/ol-lyonnes-deja-qualifiees-pour-les-quarts-le-psg-et-le-pfc-ont-leur-sort-en-main-les-enjeux-de-la-derniere-journee-de-ligue-des-champions-feminine_8330139.html#xtor=RSS-3-%5Bsports%5D"
-      }
-     ]
-    },
-    {
-     "title": "Euroligue : la série du Paris Basketball stoppée par l'Olympiakos",
-     "summary": "Le Paris Basketball a vu sa série de neuf victoires consécutives en Euroligue prendre fin mardi à l'Adidas Arena, face aux champions d'Europe de l'Olympiakos, emmenés notamment par le Français Evan Fournier. Les Parisiens ont manqué d'adresse, au point que leur entraîneur Maxime Lefèvre a reconnu ne pas avoir d'explication. Ils restent toutefois sur un début de saison remarquable.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/basket/euroligue-je-ne-crois-pas-qu-il-y-ait-une-explication-le-coach-du-paris-basketball-sans-voix-face-a-la-maladresse-de-ses-joueurs-20261216"
+       "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-paris-saint-germain-et-le-paris-fc-respectivement-vainqueurs-de-la-juventus-et-du-servette-se-qualifient-pour-les-barrages-de-la-ligue-des-champions-feminine_8332617.html#xtor=RSS-3-%5Bsports%5D"
       },
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/basket/euroligue-retour-sur-terre-et-fin-de-serie-pour-paris-musele-par-l-olympiakos-de-fournier-20261215"
+       "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/ligue-des-champions-f-l-ol-lyonnes-termine-en-tete-le-psg-et-le-paris-fc-filent-en-barrages-20261216"
+      }
+     ]
+    },
+    {
+     "title": "Cyclisme : Paul Seixas au départ du Tour de France 2027",
+     "summary": "Quatrième de son premier Tour de France en 2026, à seulement 19 ans, Paul Seixas a dévoilé son programme pour 2027. Le coureur de Decathlon-CMA CGM sera au départ de la Grande Boucle, le 2 juillet à Édimbourg, plutôt que de disputer le Giro. Il visera ensuite les championnats du monde organisés en Haute-Savoie, qu'il présente comme le « point d'orgue » de sa saison.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/16/paul-seixas-repart-pour-un-tour-de-france-en-2027-avant-le-point-d-orgue-des-mondiaux-a-la-maison_6822236_3242.html"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/cyclisme/paul-seixas/fin-du-suspense-paul-seixas-participera-bien-au-tour-de-france-2027_8331921.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    },
+    {
+     "title": "Patinage : Cizeron et Fournier Beaudry forfaits aux championnats de France",
+     "summary": "Guillaume Cizeron, souffrant, et sa partenaire Laurence Fournier Beaudry ont déclaré forfait pour les championnats de France de patinage, prévus ce week-end à Vaujany, en Isère, a annoncé la fédération. Le duo, champion olympique, du monde et d'Europe de danse sur glace, renonce ainsi à cette compétition nationale.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/sports-d-hiver/patinage-artistique/souffrant-guillaume-cizeron-est-contraint-de-declarer-forfait-pour-les-championnats-de-france-de-patinage-avec-laurence-fournier-beaudry_8332557.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     }
@@ -298,24 +302,24 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "« Minotaure » représentera la France aux Oscars",
-     "summary": "Récompensé au dernier Festival de Cannes, le film « Minotaure » a été présélectionné pour représenter la France lors de la prochaine cérémonie des Oscars, prévue en mars 2027. Il devra encore figurer parmi les nommés de la catégorie du meilleur film international pour espérer concourir pour la statuette. Une belle vitrine pour le cinéma français à l'international.",
+     "title": "La BnF acquiert 900 manuscrits et documents de Marcel Proust",
+     "summary": "La Bibliothèque nationale de France a acquis un fonds de 900 manuscrits et documents de l'écrivain Marcel Proust, jusqu'ici détenu par des particuliers. Le montant de 7,7 millions d'euros a été réuni grâce à des souscripteurs, des mécènes et l'État. Cette acquisition fait entrer dans les collections publiques un ensemble précieux pour les chercheurs et les amateurs de l'auteur d'« À la recherche du temps perdu ».",
      "perspective": "",
      "sources": [
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/cinema/les-oscars/le-film-minotaure-porte-par-la-france-preselectionne-aux-oscars-24886d22-f8e6-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2026/12/16/la-bibliotheque-nationale-de-france-acquiert-900-manuscrits-et-documents-de-l-ecrivain-marcel-proust_6822221_3246.html"
       }
      ]
     },
     {
-     "title": "Le Seigneur des anneaux : premières images de « La Traque de Gollum »",
-     "summary": "Les premières images de « La Traque de Gollum », nouveau film de l'univers du Seigneur des anneaux réalisé par Andy Serkis, ont été dévoilées. Les images confirment le retour d'Elijah Wood en Frodon et de Ian McKellen en Gandalf. La sortie en salles est prévue en décembre 2027, de quoi patienter avec une nouvelle aventure en Terre du Milieu.",
+     "title": "Loto du patrimoine : 20 millions d'euros pour 100 projets",
+     "summary": "La Fondation du patrimoine a annoncé jeudi que près de 20 millions d'euros seront versés à 100 projets départementaux de restauration grâce au Loto du patrimoine. Depuis la première édition en 2018, plus de 416 millions d'euros ont été récoltés pour sauvegarder des monuments et sites à travers la France. Ces fonds financent la restauration de sites patrimoniaux dans chaque département.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/cinema/gollum-retrouve-son-precieux-dans-la-bande-annonce-du-prochain-seigneur-des-anneaux-20261215"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/patrimoine/loto-du-patrimoine/pres-de-20-millions-d-euros-seront-verses-aux-100-projets-departementaux-grace-au-loto-du-patrimoine_8332905.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     }
@@ -327,13 +331,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "En Normandie, la Saâne retrouve la mer et la nature renaît",
-     "summary": "À Quiberville-sur-Mer, en Seine-Maritime, l'artificialisation de l'embouchure de la Saâne avait nui aux animaux et provoqué des inondations. Un projet de reconnexion du fleuve à la mer a été engagé pour anticiper ces difficultés. Il favorise aujourd'hui la renaissance du biotope local, un exemple concret de la manière dont on peut redonner sa place à la nature sur le littoral.",
+     "title": "Dans le Morbihan, des résidents d'Ehpad stars de leur calendrier",
+     "summary": "Dans un Ehpad du Morbihan, des résidents se sont glissés dans les costumes de stars de cinéma pour réaliser leur propre calendrier. Objectif : récolter des fonds afin de financer un voyage. Devenus de véritables vedettes locales, ces retraités ont vu l'aventure créer « une nouvelle émulation » au sein de l'établissement.",
      "perspective": "",
      "sources": [
       {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/forums/jai-decide-danticiper-en-normandie-la-saane-de-corps-et-desprit-20261216_5EL7QS2ARJDA7FICSNKNNMEWAA/"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/senior/maltraitance-dans-les-ehpad/ca-a-cree-une-nouvelle-emulation-dans-le-morbihan-des-residents-d-un-ehpad-en-vedette-de-leur-propre-calendrier-sur-le-cinema_8332149.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
