@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T06:48+01:00",
+ "reading_minutes": 8,
+ "top": [
+  {
+   "title": "Euro de handball : les Bleues visent le titre face à l'Allemagne",
+   "summary": "Après leur exploit contre la Norvège en demi-finale, les handballeuses françaises disputent ce dimanche, en Pologne, la finale de l'Euro face à l'Allemagne. C'est leur première finale européenne depuis 2020. Les Bleues ont une revanche à prendre et un titre en ligne de mire. Selon franceinfo, cette finale représente un tournant pour le handball français, qui retrouve les sommets européens après plusieurs années d'attente.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/revanche-a-prendre-perspective-de-titre-pourquoi-la-finale-des-bleues-a-l-euro-est-un-tournant-pour-le-handball-francais_8336355.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "title": "François Walthéry, le créateur de « Natacha », est mort à 80 ans",
+   "summary": "Le dessinateur belge François Walthéry est mort samedi 19 décembre à Liège, à l'âge de 80 ans. Il était surtout connu pour avoir créé Natacha, une hôtesse de l'air qui incarne l'aventure au féminin depuis plus de cinquante ans et dont les aventures ont été reprises par de nombreux scénaristes. Les éditions Dupuis saluent une « figure majeure de l'histoire du journal Spirou » et de la bande dessinée franco-belge.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-%5Bculture%5D"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/arts-stars/culture/4271147-20261220-francois-walthery-figure-bande-dessinee-createur-natacha-mort-80-ans?at_medium=display&at_campaign=149"
+    }
+   ]
+  },
+  {
+   "title": "Orange, Free et Bouygues s'engagent à racheter SFR pour 20,35 milliards",
+   "summary": "Orange, Free et Bouygues Telecom ont signé un accord pour racheter SFR pour 20,35 milliards d'euros. Après un premier protocole conclu en juin, cette signature marque une nouvelle étape dans la vente de l'opérateur à ses trois concurrents Une opération majeure pour le secteur des télécoms en France, qui redessine le paysage des opérateurs.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/orange-free-et-bouygues-telecom-s-engagent-a-racheter-sfr-pour-20-35-milliards-d-euros-20261219"
+    }
+   ]
+  },
+  {
+   "title": "Tempête Diane : vigilance jaune sur le littoral atlantique",
+   "summary": "La tempête Diane a balayé l'ouest de la France ce week-end, avec des rafales dépassant souvent 100 km/h. Du Finistère au Pays basque, le littoral atlantique est en vigilance jaune « vagues-submersion », avec des creux de 10 à 12 mètres au large et de 7 à 8 mètres près des côtes. Des averses et un vent soutenu sont encore attendus ce dimanche, avant une accalmie dans l'après-midi.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/meteo/tempete/depression-diane-averses-frequentes-et-renforcement-des-vents-ce-dimanche-mais-pas-dalerte-orange-850d4f20-fc18-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/meteo/video-tempete-diane-le-littoral-atlantique-en-vigilance-jaune-vagues-submersion_VN-202612200041.html"
+    }
+   ]
+  }
+ ],
+ "figure": {
+  "value": "18 mètres",
+  "explanation": "La hauteur que pouvaient atteindre les vagues au Portugal samedi, placé en alerte rouge pour mer agitée lors du passage de la tempête Diane.",
+  "sources": [
+   {
+    "name": "franceinfo",
+    "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html#xtor=RSS-3-[lestitres]"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "eco",
+   "name": "Économie & conso",
+   "color": "#0F7A4A",
+   "items": [
+    {
+     "title": "Les librairies Gibert obtiennent six mois de sursis",
+     "summary": "En redressement judiciaire, le groupe de librairies Gibert a obtenu du tribunal des activités économiques de Paris un délai supplémentaire de six mois. Ce temps doit lui permettre de trouver de nouveaux investisseurs ou un plan de cession, afin de « donner sa chance à la société » et de « trouver une issue favorable », selon la direction. Un répit pour cette enseigne historique de la vente de livres.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-de-nouveaux-investisseurs-ou-un-plan-de-cession_8336643.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    },
+    {
+     "title": "CSG : certains retraités pourraient payer davantage en 2027",
+     "summary": "Le barème de la contribution sociale généralisée appliquée aux pensions sera revalorisé de 0,9 % en 2027. Mais certains retraités pourraient tout de même basculer dans une tranche supérieure, à cause de la hausse de 2,2 % accordée aux retraites de base en 2025. Conséquence : un taux de prélèvement plus élevé sur leur pension. Vérifiez votre revenu fiscal de référence pour anticiper ce changement.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/social/la-mauvaise-surprise-qui-attend-certains-retraites-en-janvier-2027-deux-ans-apres-la-revalorisation-de-leur-pension-20261219"
+      }
+     ]
+    },
+    {
+     "title": "Faute de fourrage, des éleveurs vendent une partie de leurs bêtes",
+     "summary": "Après une sécheresse qui les a obligés à distribuer du foin dès cet été, de nombreux éleveurs manquent déjà de fourrage à l'entrée de l'hiver, « partout en France ». Pour réussir à passer la saison froide, certains préfèrent vendre une partie de leur cheptel avant l'heure. Une décision difficile, qui pèse sur leurs revenus et illustre les effets concrets des sécheresses à répétition.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/economie/agriculture/crise-agricole/manque-de-fourrage-les-eleveurs-preferent-vendre-une-partie-de-leur-cheptel-pour-reussir-a-passer-lhiver-ce6d9df0-fa3d-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences & planète",
+   "color": "#7A3FD1",
+   "items": [
+    {
+     "title": "Une nouvelle musaraigne minuscule découverte aux États-Unis",
+     "summary": "Des chercheurs de l'université du Colorado ont identifié une nouvelle espèce de musaraigne « minuscule », décrite dans le Journal of Mammalogy. Il s'agit de la première nouvelle espèce de mammifère terrestre découverte aux États-Unis depuis plus de 80 ans. Une preuve que, même dans des régions très étudiées, la biodiversité réserve encore des surprises aux scientifiques.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sciences/une-nouvelle-espece-de-musaraigne-minuscule-a-ete-decouverte_8335542.html#xtor=RSS-3-%5Bsciences%5D"
+      }
+     ]
+    },
+    {
+     "title": "Éthiopie : un volcan relâche 38 000 tonnes de méthane sans entrer en éruption",
+     "summary": "En Éthiopie, le volcan Fentale a relâché plus de 38 000 tonnes de méthane en quelques semaines, sans pour autant entrer en éruption. Un dégazage d'une ampleur inédite, qui révèle un mécanisme souterrain jusqu'ici inconnu. Le méthane étant un puissant gaz à effet de serre, cette découverte intéresse aussi les scientifiques qui cherchent à mieux mesurer les sources naturelles de ce gaz.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/fondamental/le-secret-du-volcan-cracheur-de-methane_196828?xtor=RSS-10"
+      }
+     ]
+    },
+    {
+     "title": "Le dôme géant du futur plus grand télescope du monde a pivoté",
+     "summary": "Au Chili, le dôme de l'ELT, le futur plus grand télescope jamais construit, a effectué le 9 novembre son premier tour électrique. Haut de 80 mètres et pesant 6 000 tonnes, plus que six cents camions, il a pivoté sur lui-même avec la douceur d'une horloge. Une étape spectaculaire avant l'installation du télescope, qui doit scruter l'Univers avec une précision inégalée.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/elt-futur-plus-grand-telescope-monde-franchit-etape-spectaculaire-regardez-son-immense-dome-6-000-tonnes-pivoter-plein-desert-140203/#xtor%3DRSS-8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "#1E46C8",
+   "items": [
+    {
+     "title": "Fausses primes de Noël de la CAF : attention aux arnaques",
+     "summary": "Alors que le versement de la prime de Noël bat son plein, les arnaques promettant de fausses aides de la CAF se multiplient par SMS, e-mail ou courrier. Objectif des escrocs : récolter des données personnelles, voler des coordonnées bancaires ou se faire passer pour des conseillers. Ne cliquez jamais sur un lien reçu par message et ne communiquez aucune information bancaire.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/fausses-primes-de-noel-attention-a-la-vague-darnaques-qui-deferle-en-france.html"
+      }
+     ]
+    },
+    {
+     "title": "Seattle confie ses feux rouges à l'IA de Google et publie les résultats",
+     "summary": "La ville de Seattle a laissé l'intelligence artificielle de Google optimiser ses feux de signalisation. Feux rouges écourtés, « vagues vertes » : la municipalité chiffre à plusieurs dizaines de milliers d'heures le temps rendu aux automobilistes. Mais l'écart entre ces résultats et les promesses initiales du programme reste important, ce qui invite à relativiser les gains annoncés.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/laisseriez-vous-google-gerer-vos-feux-de-signalisation-cette-ville-la-fait-et-publie-les-resultats.html"
+      }
+     ]
+    },
+    {
+     "title": "Nio propose de changer la batterie de sa voiture après l'achat",
+     "summary": "Le constructeur chinois Nio permet à ses clients de changer la batterie de leur voiture électrique après l'achat pour gagner en autonomie, moyennant 419 euros. Une solution pratique pour ceux qui estiment s'être trompés de capacité au moment de l'achat. Une option encore rare sur le marché de la voiture électrique.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/trop-peu-autonomie-votre-voiture-electrique-cette-marque-change-votre-batterie-apres-achat-pour-419-euros.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "name": "Santé & bien-être",
+   "color": "#0E7C86",
+   "items": [
+    {
+     "title": "Grippe : toutes les régions en alerte épidémie avant Noël",
+     "summary": "Santé publique France a placé mercredi toutes les régions de l'Hexagone en alerte « épidémie » de grippe. La hausse se poursuit aussi pour la bronchiolite et le Covid-19. À l'approche des repas de famille, les gestes barrières restent de mise : aérer, se laver les mains et porter un masque en cas de symptômes, surtout en présence de personnes âgées, fragiles ou de nourrissons.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/maladie/grippe/visualisez-la-recrudescence-de-la-grippe-et-du-covid-19-dans-l-hexagone-a-quelques-jours-de-noel_8334771.html#xtor=RSS-3-%5Bsante%5D"
+      },
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/sante/video-grippe-covid-faut-il-remettre-le-masque-pour-les-repas-de-famille-a-noel_VN-202612200049.html"
+      }
+     ]
+    },
+    {
+     "title": "Traiter la dépression pendant la grossesse bénéficierait au bébé",
+     "summary": "Selon une étude américaine, traiter la dépression maternelle par psychothérapie pendant la grossesse pourrait favoriser le bon développement cérébral du bébé. Un argument supplémentaire pour ne pas négliger la santé mentale des futures mères. Les femmes enceintes qui se sentent déprimées sont invitées à en parler à leur médecin ou à leur sage-femme, des solutions d'accompagnement existant.",
+     "perspective": "Résultat d'une seule étude, rapporté par Sciences et Avenir : il devra être confirmé par d'autres travaux.",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/sante/depression-pendant-la-grossesse-soigner-la-mere-pour-proteger-le-cerveau-du-bebe_196829?xtor=RSS-16"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "#C0306A",
+   "items": [
+    {
+     "title": "Coupe de France : le PSG déroule, Nantes déjà sorti",
+     "summary": "Le PSG s'est qualifié sans trembler pour les 16es de finale de la Coupe de France en s'imposant 6-0 face aux amateurs de Milizac, club de National 2, samedi à Brest. Le gardien Lucas Chevalier a retrouvé la cage parisienne pour l'occasion. Auxerre, Brest et Le Havre se sont qualifiés dans la douleur, tandis que Nantes avait été éliminé dès vendredi.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/le-psg-fait-le-metier-face-aux-amateurs-de-milizac-et-se-qualifie-sans-ciller-pour-les-16e-de-finale-de-la-coupe-de-france_8336913.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/nantes-deja-sorti-auxerre-brest-le-havre-qualifies-dans-la-douleur-et-la-surprise-des-ulis-le-recap-des-32e-de-finale-de-la-coupe-de-france_8336385.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/sport/football/coupe-de-france/4270717-20261219-direct-milizac-psg-amateurs-finistere-face-double-champion-europe-titre-suivez-match?at_medium=display&at_campaign=149"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/19/lucas-chevalier-declasse-au-psg-retrouve-la-cage-parisienne-pour-la-parenthese-de-la-coupe-de-france_6823431_3242.html"
+      }
+     ]
+    },
+    {
+     "title": "Stan Wawrinka met fin à sa carrière",
+     "summary": "Le Suisse Stan Wawrinka a officiellement mis un terme à sa carrière de joueur de tennis samedi, à Genève. Pour beaucoup d'observateurs, c'est la fin d'une ère. Une page se tourne pour le tennis suisse et mondial, avec le départ de l'un de ses joueurs les plus appréciés du public.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/tennis/tennis-stan-wawrinka-un-dernier-revers-pour-cloturer-un-beau-chapitre-20261220"
+      }
+     ]
+    },
+    {
+     "title": "Plus de 30 000 spectateurs pour les Girondins en sixième division",
+     "summary": "Les Girondins de Bordeaux ont établi un record samedi : plus de 30 000 spectateurs pour un match de sixième division, dans leur historique stade Chaban-Delmas. Dans une immense ferveur, teintée de nostalgie, les Bordelais se sont imposés 3-0 face aux Croisés de Bayonne. Deuxième du classement, le club, racheté cette saison par des investisseurs anglo-américains, espère remonter rapidement.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/20/plus-de-30-000-spectateurs-au-stade-chaban-delmas-pour-un-match-de-sixieme-division-les-girondins-de-bordeaux-etablissent-un-nouveau-record_6823579_3242.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture & sorties",
+   "color": "#A07400",
+   "items": [
+    {
+     "title": "« Chien bleu » revient, plus de trente ans après",
+     "summary": "Nadja, autrice du livre jeunesse culte « Chien bleu », paru en 1989, imagine une suite dans laquelle son célèbre labrador fait la paix avec l'Esprit des bois. L'autrice explique avoir été mue par un besoin de douceur : « Est-ce qu'on n'en a pas assez, de l'affrontement permanent ? » De quoi ravir plusieurs générations de lecteurs qui ont grandi avec cet album.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/livres/article/2026/12/19/rencontre-avec-nadja-creatrice-du-mythique-album-chien-bleu-est-ce-qu-on-n-en-a-pas-assez-de-l-affrontement-permanent_6823442_3260.html"
+      }
+     ]
+    },
+    {
+     "title": "Alban Lenoir enfile le costume de Lucky Luke",
+     "summary": "Connu pour ses rôles musclés dans le cinéma d'action, l'acteur Alban Lenoir incarne Lucky Luke, le célèbre cow-boy de bande dessinée, dans une série de France Télévisions. Il est aussi à l'affiche de « Mariage au goût d'orange » de Christophe Honoré et fait une apparition dans « Changer l'eau des fleurs » de Jean-Pierre Jeunet. « Je ne vais pas casser des gueules toute ma vie ! », sourit-il.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/series/portrait-je-ne-vais-pas-casser-des-gueules-toute-ma-vie-alban-lenoir-l-homme-qui-voulait-semer-son-ombre-incarne-lucky-luke-dans-la-serie-de-france-televisions_8325429.html#xtor=RSS-3-%5Bculture%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonne",
+   "name": "Bonne nouvelle",
+   "color": "#E8590C",
+   "items": [
+    {
+     "title": "75 000 LED : il transforme son quartier en fête de Noël",
+     "summary": "Il pensait simplement illuminer sa maison pour Noël. Cinq ans plus tard, Samuel Choudar a embarqué ses voisins dans l'aventure et transformé son quartier en véritable discothèque à ciel ouvert. Chaque soir, sa maison s'éclaire grâce à 75 000 LED, pour le plus grand bonheur des riverains, et les vidéos de ce spectacle lumineux affolent les compteurs sur les réseaux sociaux.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/societe/video-illuminations-de-noel-il-transforme-son-quartier-en-discotheque-a-ciel-ouvert_VN-202612200045.html"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
