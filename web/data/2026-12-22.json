@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T06:48+01:00",
+ "reading_minutes": 8,
+ "top": [
+  {
+   "title": "Starship : SpaceX réussit à rattraper le Super Heavy avec sa tour",
+   "summary": "La fusée géante Starship de SpaceX a décollé lundi soir, peu après 22 heures, heure de Paris, pour son 16e vol d'essai, après un report la veille. Peu après le décollage, le propulseur Super Heavy a bien été rattrapé par les bras de la tour de lancement, surnommée Mechazilla. Une première grande étape réussie dans l'objectif d'une fusée entièrement réutilisable, l'entreprise voulant aussi récupérer le second étage.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Numerama",
+     "url": "https://www.numerama.com/sciences/2405139-16e-vol-du-starship-premiere-grande-etape-reussie-pour-spacex-le-rattrapage-du-super-heavy-par-la-tour-mechazilla.html"
+    },
+    {
+     "name": "Numerama",
+     "url": "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-lundi-soir-suivez-ce-16e-vol-en-direct.html"
+    }
+   ]
+  },
+  {
+   "title": "Cyberattaques : la BCE conseille de garder des espèces chez soi",
+   "summary": "Face à la multiplication des cyberattaques visant les banques, la Banque centrale européenne recommande aux particuliers de conserver suffisamment d'argent liquide chez eux pour faire face aux urgences. Les incidents informatiques signalés par les banques à la BCE ont doublé en 2026, passant de 45 à 90. Une précaution pour pouvoir payer l'essentiel en cas de panne prolongée des paiements électroniques.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/je-mettrai-de-l-argent-sous-le-matelas-avec-la-multiplication-des-cyberattaques-dans-les-banques-faut-il-stocker-de-l-argent-liquide_8339036.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/economie/video-cyberattaques-piratages-nos-banques-sont-elles-sures_VN-202612220056.html"
+    }
+   ]
+  },
+  {
+   "title": "Égypte : découverte « exceptionnelle » d'une tombe liée à Ramsès II",
+   "summary": "Une tombe liée à la famille du pharaon Ramsès II a été découverte à Saqqara, à une trentaine de kilomètres au sud du Caire. Elle semble abriter les sarcophages du prince héritier Khâemouaset, fils du célèbre pharaon, et de sa mère. Une découverte qualifiée d'« exceptionnelle », qui pourrait apporter de précieuses informations sur l'entourage de l'un des souverains les plus célèbres de l'Égypte ancienne.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/21/en-egypte-decouverte-exceptionnelle-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824119_1650684.html"
+    }
+   ]
+  },
+  {
+   "title": "Paris-Toulouse : les trains Intercités reprennent le 24 décembre",
+   "summary": "Après le déraillement d'une rame d'essai le 10 décembre sur la ligne Paris-Orléans-Limoges-Toulouse, les travaux de réparation avancent plus vite que prévu, a annoncé la SNCF. Le trafic des trains Intercités reprendra donc jeudi 24 décembre, veille de Noël. Le tronçon entre Brive et Cahors rouvre quant à lui dès ce mardi, comme prévu. Un soulagement pour les voyageurs qui comptaient sur cette ligne pour les fêtes.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/transports/le-trafic-sur-la-ligne-intercites-paris-toulouse-polt-reprendra-le-24-decembre_8339174.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/21/intercites-paris-toulouse-reprise-du-trafic-prevue-pour-le-24-decembre_6824120_3234.html"
+    }
+   ]
+  }
+ ],
+ "figure": {
+  "value": "157 millions €",
+  "explanation": "Le gain remporté à l'Euromillions par une famille des Deux-Sèvres, le plus gros de l'année en France et le dixième de l'histoire du pays.",
+  "sources": [
+   {
+    "name": "franceinfo",
+    "url": "https://www.franceinfo.fr/culture/c-est-une-famille-des-deux-sevres-qui-a-remporte-les-157-millions-d-euros-de-l-euromillions-le-plus-gros-gain-de-l-annee-en-france_8339195.html#xtor=RSS-3-%5Bculture%5D"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "eco",
+   "name": "Économie & conso",
+   "color": "#0F7A4A",
+   "items": [
+    {
+     "title": "Prix de l'eau : jusqu'à +37 % dans certaines villes au 1er janvier",
+     "summary": "Au 1er janvier 2027, le prix de l'eau devrait augmenter de 20 % dans l'agglomération de Strasbourg et de 37 % dans le sud de la Sarthe. Ces hausses s'expliquent notamment par des travaux d'assainissement et de rénovation des canalisations. Pour limiter la facture, il reste utile de surveiller sa consommation et de repérer d'éventuelles fuites, qui peuvent représenter des volumes importants.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/facture-d-eau-pourquoi-les-prix-vont-augmenter-dans-plusieurs-villes-des-le-1er-janvier-2027_8339144.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    },
+    {
+     "title": "Orange confie à Suez le recyclage de son vieux réseau cuivre",
+     "summary": "Orange a confié à Suez le recyclage de son ancien réseau téléphonique en cuivre dans le cadre d'un contrat de cinq ans. L'opérateur restera propriétaire du cuivre récupéré et pourra tirer des bénéfices de sa revente. Une façon de valoriser une infrastructure devenue obsolète plutôt que de la laisser à l'abandon.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/voici-comment-orange-transformer-vieux-reseau-cuivre-veritable-mine-dor.html"
+      }
+     ]
+    },
+    {
+     "title": "Inflation : les Français adaptent leur menu de Noël",
+     "summary": "Avec la hausse des prix des produits frais, le repas de Noël descend en gamme : la truite fumée remplace par exemple le saumon sur de nombreuses tables. Des alternatives existent pour se faire plaisir à moindre coût. Un chef a ainsi relevé le défi de préparer un menu de fête pour quatre personnes avec Saint-Jacques, volaille rôtie et soufflé à la clémentine, pour 63,60 euros au total.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/economie/la-truite-fumee-remplace-le-saumon-avec-l-inflation-les-francais-adaptent-leur-menu-de-noel-20261221"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/decouverte/noel/saint-jacques-volaille-rotie-souffle-a-clementine-le-menu-de-noel-d-un-chef-a-moins-de-20-euros-par-personne_8338751.html#xtor=RSS-3-%5Bculture%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences & planète",
+   "color": "#7A3FD1",
+   "items": [
+    {
+     "title": "STORM 58, peut-être la première exoplanète aux trois lunes",
+     "summary": "Le télescope spatial James Webb a détecté autour de la super-Jupiter STORM 58, située dans la constellation d'Orion, des indices de la présence de trois satellites naturels. Si elle se confirme, cette configuration inédite serait une première pour une planète extérieure au système solaire. Elle élargirait notre compréhension de la formation des planètes et de leurs lunes.",
+     "perspective": "La détection reste à confirmer : Sciences et Avenir parle d'une configuration que l'observation « laisse entrevoir ».",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/espace/voie-lactee/storm-58-premiere-exoplanete-contenant-potentiellement-trois-lunes_196730?xtor=RSS-9"
+      }
+     ]
+    },
+    {
+     "title": "Un « mini-univers » de 24 000 atomes bouscule notre vision du temps",
+     "summary": "Un physicien de l'université de Birmingham a mené une expérience avec un « mini-univers » de 24 000 atomes, qui suggère que le temps pourrait naître spontanément des transformations de la matière. Selon cette approche, le temps ne serait donc pas une propriété fondamentale de l'Univers, mais une conséquence de son évolution. Une piste fascinante qui ébranle nos certitudes et demandera d'autres travaux pour être confirmée.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/temps-grace-mini-univers-24-000-atomes-cette-experience-ebranle-nos-certitudes-temps-139884/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Noël aux urgences : une classification des accidents festifs",
+     "summary": "Des chirurgiens d'Édimbourg ont analysé une série d'études publiées entre 1946 et 2025 sur les problèmes de santé directement liés à Noël. Ces accidents et troubles médicaux, parfois graves, souvent insolites, font désormais l'objet d'une classification baptisée FESTIVUS. De quoi rappeler, avec une pointe d'humour, que les fêtes ne sont pas sans risques et qu'un peu de prudence s'impose.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/21/noel-aux-urgences-des-medecins-passent-au-crible-quatre-vingts-ans-de-mesaventures-festives_6824070_6579630.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "#1E46C8",
+   "items": [
+    {
+     "title": "OpenAI affirme avoir résolu un des grands problèmes mathématiques du millénaire",
+     "summary": "OpenAI a proposé samedi une démonstration de la conjecture de Birch et Swinnerton-Dyer, l'un des sept « problèmes du millénaire » en mathématiques, grâce à un modèle d'intelligence artificielle non public. L'entreprise y voit une possible percée pour la recherche. En parallèle, elle lance un programme donnant à quelques partenaires un accès anticipé à ses IA les plus avancées, dont un modèle baptisé GPT-Ada.",
+     "perspective": "La démonstration n'a pas encore été vérifiée par la communauté mathématique, étape indispensable avant de la considérer comme acquise.",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/secteur/high-tech/openai-affirme-avoir-resolu-l-un-des-sept-grands-problemes-mathematiques-du-millenaire-grace-a-un-modele-secret-20261221"
+      },
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html"
+      }
+     ]
+    },
+    {
+     "title": "Proton lance un traducteur gratuit axé sur la confidentialité",
+     "summary": "L'entreprise suisse Proton a lancé Proton Translate, un outil de traduction gratuit capable de traduire des textes, des images et des documents dans 75 langues. Fidèle à son positionnement, elle met en avant la confidentialité, avec un système qui promet de chiffrer les données et de ne collecter aucune information pendant l'utilisation. Une alternative aux traducteurs des grandes plateformes américaines.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/google-traduction-a-du-souci-a-se-faire-proton-lance-son-propre-traducteur-ultra-confidentiel.html"
+      }
+     ]
+    },
+    {
+     "title": "Meta veut utiliser son agent IA Muse pour cibler ses publicités",
+     "summary": "Meta a annoncé un connecteur baptisé « Interests », qui permettra à son agent d'intelligence artificielle Muse de transmettre un résumé de vos centres d'intérêt à Facebook et Instagram. Objectif : personnaliser davantage les publicités affichées l'an prochain. Muse promet de gérer courses, e-mails ou voyages, mais à condition de lui confier de nombreuses données personnelles.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/meta-veut-utiliser-les-donnees-de-muse-lagent-ia-qui-cartonne-pour-faire-de-la-pub.html"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/secteur/high-tech/courses-mails-voyages-le-figaro-a-teste-muse-l-assistant-ia-de-meta-qui-promet-de-tout-faire-a-notre-place-20261221"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "name": "Santé & bien-être",
+   "color": "#0E7C86",
+   "items": [
+    {
+     "title": "Infarctus et AVC : des signes visibles jusqu'à 30 ans avant",
+     "summary": "Une vaste étude internationale portant sur plus de 100 000 personnes révèle que plusieurs anomalies peuvent être présentes 10 à 30 ans avant un infarctus ou un AVC. Le corps enverrait donc des signaux d'alerte des décennies à l'avance. De quoi encourager un dépistage précoce et un suivi médical régulier, pour agir à temps sur les facteurs de risque.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sante/actualites/maladies-cardiovasculaires-ils-font-infarctus-avc-chez-eux-signes-caches-etaient-pourtant-presents-jusqua-30-ans-avant-140018/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Épidémies : les médecins débordés avant les fêtes",
+     "summary": "Grippe, Covid-19 et bronchiolite circulent activement en France à l'approche de Noël et du jour de l'an. Les cabinets médicaux et les services d'urgence sont sous pression : en Île-de-France, le Samu a enregistré 34 % d'appels supplémentaires le week-end des 19 et 20 décembre. Avant d'appeler, pensez au médecin de garde ou au pharmacien pour les symptômes bénins, afin de ne pas engorger les urgences.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/maladie/grippe-covid-bronchiolite-les-medecins-debordes-face-a-la-multiplication-des-epidemies-avant-les-fetes-de-fin-d-annee_8338676.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "#C0306A",
+   "items": [
+    {
+     "title": "Ski alpin : Clément Noël deuxième du slalom d'Alta Badia",
+     "summary": "Le Français Clément Noël a pris la deuxième place du slalom nocturne d'Alta Badia, en Italie, lundi soir, dans des conditions difficiles sous la neige. Il n'a été devancé que par le Suisse Loïc Meillard, champion olympique, déjà en tête après la première manche. Il s'agit du 35e podium de la carrière de Clément Noël. Paco Rassat figurait aussi dans le top 6 après la première manche.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/le-francais-clement-noel-s-empare-de-la-2e-place-sur-le-slalom-d-alta-badia-simplement-battu-par-le-suisse-loic-meillard_8339153.html#xtor=RSS-3-%5Bsports%5D"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/sports-d-hiver/ski-alpin-meillard-en-tete-du-slalom-d-alta-badia-apres-la-premiere-manche-les-francais-bien-places-20261221"
+      }
+     ]
+    },
+    {
+     "title": "Tony Parker bientôt au Hall of Fame de la Fiba",
+     "summary": "L'ancien meneur de l'équipe de France de basket Tony Parker va être intronisé au temple de la renommée de la Fédération internationale de basket, en compagnie de son ancien coéquipier argentin Manu Ginobili. Une nouvelle reconnaissance pour l'un des plus grands joueurs de l'histoire du basket français, qui rejoint ainsi les légendes du jeu au niveau international.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/basket/basket-tony-parker-bientot-intronise-au-hall-of-fame-de-la-fiba-20261221"
+      }
+     ]
+    },
+    {
+     "title": "Au Bénin, un essaim d'abeilles interrompt un match de football",
+     "summary": "Scène insolite au Bénin : un essaim d'abeilles a envahi le terrain lors d'un match de première division, dimanche 20 décembre à Savalou. Les joueurs ont été contraints de se coucher sur la pelouse, puis de ramper jusqu'aux vestiaires pour se mettre à l'abri. Une interruption pour le moins inhabituelle dans un championnat de football.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/un-nuage-d-abeilles-interrompt-un-match-de-foot-au-benin_8338847.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture & sorties",
+   "color": "#A07400",
+   "items": [
+    {
+     "title": "L'actrice Geneviève Bujold est morte à 84 ans",
+     "summary": "La comédienne franco-canadienne Geneviève Bujold est morte à l'âge de 84 ans. Magnétique et indépendante, elle a tourné près de 80 films entre la France, le Canada et Hollywood, sous la direction de grands cinéastes comme Alain Resnais, Brian De Palma ou David Cronenberg. Une carrière riche et internationale, menée des deux côtés de l'Atlantique.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/culture/cinema/la-comedienne-genevieve-bujold-est-morte-a-lage-de-84-ans-20261221_4YIAEO2V2VCPZDD3HKJR2PF3BY/"
+      }
+     ]
+    },
+    {
+     "title": "« Avengers: Doomsday » frôle le milliard de dollars en une semaine",
+     "summary": "Malgré des critiques loin d'être élogieuses, « Avengers: Doomsday » signe un démarrage record, avec près d'un milliard de dollars de recettes mondiales en moins d'une semaine, dont 365 millions au box-office nord-américain dès le premier week-end. Le film réunit les Avengers, les Quatre Fantastiques, les X-Men et les guerriers du Wakanda. En France, il est en concurrence directe avec « Dune. Troisième partie ».",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/cinema/avec-365-millions-de-dollars-pour-son-premier-week-end-avengers-doomsday-signe-un-demarrage-record-20261221"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/noel-comment-ces-volailles-elevees-dans-les-landes-arrivent-jusqu-a-hong-kong-en-48-heures_8339156.html#xtor=RSS-3-%5Bculture%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonne",
+   "name": "Bonne nouvelle",
+   "color": "#E8590C",
+   "items": [
+    {
+     "title": "En Nouvelle-Calédonie, une mangrove disparue reprend vie",
+     "summary": "À Nouméa, l'association SOS Mangroves NC achève un chantier de replantation qui a permis de recréer une mangrove disparue, l'un des poumons verts de la ville. Un bel exemple d'action collective en faveur du climat et de la biodiversité, mis en avant par Le Monde dans sa série consacrée à celles et ceux qui agissent concrètement.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
