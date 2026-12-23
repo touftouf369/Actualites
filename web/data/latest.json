@@ -1,76 +1,96 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T06:48+01:00",
- "reading_minutes": 8,
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T06:48+01:00",
+ "reading_minutes": 9,
  "top": [
   {
-   "title": "Starship : SpaceX réussit à rattraper le Super Heavy avec sa tour",
-   "summary": "La fusée géante Starship de SpaceX a décollé lundi soir, peu après 22 heures, heure de Paris, pour son 16e vol d'essai, après un report la veille. Peu après le décollage, le propulseur Super Heavy a bien été rattrapé par les bras de la tour de lancement, surnommée Mechazilla. Une première grande étape réussie dans l'objectif d'une fusée entièrement réutilisable, l'entreprise voulant aussi récupérer le second étage.",
+   "title": "Clint Eastwood, légende du cinéma américain, est mort à 96 ans",
+   "summary": "L'acteur et réalisateur américain Clint Eastwood est mort mardi 22 décembre à l'âge de 96 ans, a annoncé son agente. Révélé chez Sergio Leone puis dans « L'Inspecteur Harry », il était devenu un cinéaste prolifique, récompensé par les Oscars du meilleur réalisateur pour « Impitoyable » et « Million Dollar Baby ». Également compositeur et passionné de jazz, il reçoit les hommages de Steven Spielberg et Arnold Schwarzenegger, entre autres.",
    "perspective": "",
    "sources": [
     {
-     "name": "Numerama",
-     "url": "https://www.numerama.com/sciences/2405139-16e-vol-du-starship-premiere-grande-etape-reussie-pour-spacex-le-rattrapage-du-super-heavy-par-la-tour-mechazilla.html"
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/culture/video-l-acteur-clint-eastwood-legende-d-hollywood-est-mort-a-l-age-de-96-ans_VN-202612230072.html"
     },
     {
-     "name": "Numerama",
-     "url": "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-lundi-soir-suivez-ce-16e-vol-en-direct.html"
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-pianiste-compositeur-et-meme-chanteur-a-quelques-occasions-7100-s-revise-avril-2025_6824738_3382.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/il-a-signe-certains-des-meilleurs-films-de-ces-55-dernieres-annees-salue-steven-spielberg-apres-la-mort-de-clint-eastwood_8340944.html#xtor=RSS-3-%5Bculture%5D"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-%5Bculture%5D"
     }
    ]
   },
   {
-   "title": "Cyberattaques : la BCE conseille de garder des espèces chez soi",
-   "summary": "Face à la multiplication des cyberattaques visant les banques, la Banque centrale européenne recommande aux particuliers de conserver suffisamment d'argent liquide chez eux pour faire face aux urgences. Les incidents informatiques signalés par les banques à la BCE ont doublé en 2026, passant de 45 à 90. Une précaution pour pouvoir payer l'essentiel en cas de panne prolongée des paiements électroniques.",
+   "title": "Starship : SpaceX récupère les deux étages de sa fusée, une première",
+   "summary": "Au lendemain de la capture du propulseur Super Heavy, SpaceX a rattrapé mardi le vaisseau Starship, l'étage supérieur, avec les bras de sa tour, environ 22 heures et demie après le décollage de ce 16e vol d'essai. C'est la première fois que les deux étages de la fusée géante sont récupérés lors d'un même vol. Une étape majeure vers une fusée entièrement réutilisable, qui pourrait réduire les coûts et augmenter la fréquence des lancements.",
+   "perspective": "Le Monde rappelle que l'intérêt économique dépendra de la capacité à remettre en état et réutiliser rapidement les deux étages.",
+   "sources": [
+    {
+     "name": "Numerama",
+     "url": "https://www.numerama.com/sciences/2406797-starship-vol-16-spacex-reussit-la-recuperation-du-vaisseau-au-lendemain-de-celle-du-super-heavy-le-premier-double-orbital-de-lhistoire.html"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/spacex/spacex-a-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double-historique_8340656.html#xtor=RSS-3-%5Bsciences%5D"
+    },
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-seizi%C3%A8me-vol-d-essai-du-starship-nouveau-pari-r%C3%A9ussi-pour-l-entreprise-spacex"
+    }
+   ]
+  },
+  {
+   "title": "El Niño restera « très fort » jusqu'en mars, 2027 pourrait battre des records",
+   "summary": "Selon l'Organisation météorologique mondiale, l'épisode El Niño 2026-2027 atteindra son pic en janvier, avec une eau de surface du Pacifique 3,7 °C au-dessus de la normale, avant de redescendre à 2,8 °C en mars. Même en baissant, il restera « très fort » et devrait faire de 2027 une année record. Ce phénomène est déjà associé à des pluies torrentielles meurtrières au Pérou, où une coulée de boue a fait au moins 23 morts.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Numerama",
+     "url": "https://www.numerama.com/sciences/2406517-el-nino-2026-2027-meme-en-baissant-il-restera-tres-fort-jusquen-mars-selon-lonu-et-fera-de-2027-un-record.html"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html"
+    }
+   ]
+  },
+  {
+   "title": "Départs en vacances : journée rouge sur les routes ce mercredi",
+   "summary": "À l'approche de Noël, Bison Futé classe la journée de mercredi rouge dans le sens des départs en Auvergne-Rhône-Alpes et en Île-de-France, avec des difficultés prévues tout le week-end partout en France. Côté météo, le ciel sera chargé le matin puis plutôt ensoleillé l'après-midi, avec des températures douces pour la saison. Mieux vaut anticiper son trajet et éviter si possible les heures de pointe.",
    "perspective": "",
    "sources": [
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/je-mettrai-de-l-argent-sous-le-matelas-avec-la-multiplication-des-cyberattaques-dans-les-banques-faut-il-stocker-de-l-argent-liquide_8339036.html#xtor=RSS-3-%5Beconomie%5D"
+     "url": "https://www.franceinfo.fr/decouverte/vacances/la-journee-de-mercredi-classee-rouge-dans-le-sens-des-departs-en-auvergne-rhone-alpes-et-en-ile-de-france_8340557.html#xtor=RSS-3-[lestitres]"
     },
     {
      "name": "BFMTV",
-     "url": "https://www.bfmtv.com/economie/video-cyberattaques-piratages-nos-banques-sont-elles-sures_VN-202612220056.html"
-    }
-   ]
-  },
-  {
-   "title": "Égypte : découverte « exceptionnelle » d'une tombe liée à Ramsès II",
-   "summary": "Une tombe liée à la famille du pharaon Ramsès II a été découverte à Saqqara, à une trentaine de kilomètres au sud du Caire. Elle semble abriter les sarcophages du prince héritier Khâemouaset, fils du célèbre pharaon, et de sa mère. Une découverte qualifiée d'« exceptionnelle », qui pourrait apporter de précieuses informations sur l'entourage de l'un des souverains les plus célèbres de l'Égypte ancienne.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sciences/article/2026/12/21/en-egypte-decouverte-exceptionnelle-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824119_1650684.html"
-    }
-   ]
-  },
-  {
-   "title": "Paris-Toulouse : les trains Intercités reprennent le 24 décembre",
-   "summary": "Après le déraillement d'une rame d'essai le 10 décembre sur la ligne Paris-Orléans-Limoges-Toulouse, les travaux de réparation avancent plus vite que prévu, a annoncé la SNCF. Le trafic des trains Intercités reprendra donc jeudi 24 décembre, veille de Noël. Le tronçon entre Brive et Cahors rouvre quant à lui dès ce mardi, comme prévu. Un soulagement pour les voyageurs qui comptaient sur cette ligne pour les fêtes.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/economie/transports/le-trafic-sur-la-ligne-intercites-paris-toulouse-polt-reprendra-le-24-decembre_8339174.html#xtor=RSS-3-%5Beconomie%5D"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/21/intercites-paris-toulouse-reprise-du-trafic-prevue-pour-le-24-decembre_6824120_3234.html"
+     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-un-ciel-charge-en-matinee-et-un-temps-globalement-ensoleille-dans-l-apres-midi-la-meteo-du-mercredi-23-decembre_VN-202612230067.html"
     }
    ]
   }
  ],
  "figure": {
-  "value": "157 millions €",
-  "explanation": "Le gain remporté à l'Euromillions par une famille des Deux-Sèvres, le plus gros de l'année en France et le dixième de l'histoire du pays.",
+  "value": "9 milliards $",
+  "explanation": "Le montant record des vols de cryptomonnaies en 2026 selon TRM Labs, en hausse de 210 % sur un an.",
   "sources": [
    {
-    "name": "franceinfo",
-    "url": "https://www.franceinfo.fr/culture/c-est-une-famille-des-deux-sevres-qui-a-remporte-les-157-millions-d-euros-de-l-euromillions-le-plus-gros-gain-de-l-annee-en-france_8339195.html#xtor=RSS-3-%5Bculture%5D"
+    "name": "Le Figaro",
+    "url": "https://www.lefigaro.fr/secteur/high-tech/ombre-de-la-coree-du-nord-ia-les-vols-de-cryptomonnaies-ont-atteint-des-records-en-2026-20261222"
    }
   ]
  },
@@ -81,39 +101,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Prix de l'eau : jusqu'à +37 % dans certaines villes au 1er janvier",
-     "summary": "Au 1er janvier 2027, le prix de l'eau devrait augmenter de 20 % dans l'agglomération de Strasbourg et de 37 % dans le sud de la Sarthe. Ces hausses s'expliquent notamment par des travaux d'assainissement et de rénovation des canalisations. Pour limiter la facture, il reste utile de surveiller sa consommation et de repérer d'éventuelles fuites, qui peuvent représenter des volumes importants.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/facture-d-eau-pourquoi-les-prix-vont-augmenter-dans-plusieurs-villes-des-le-1er-janvier-2027_8339144.html#xtor=RSS-3-%5Beconomie%5D"
-      }
-     ]
-    },
-    {
-     "title": "Orange confie à Suez le recyclage de son vieux réseau cuivre",
-     "summary": "Orange a confié à Suez le recyclage de son ancien réseau téléphonique en cuivre dans le cadre d'un contrat de cinq ans. L'opérateur restera propriétaire du cuivre récupéré et pourra tirer des bénéfices de sa revente. Une façon de valoriser une infrastructure devenue obsolète plutôt que de la laisser à l'abandon.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/voici-comment-orange-transformer-vieux-reseau-cuivre-veritable-mine-dor.html"
-      }
-     ]
-    },
-    {
-     "title": "Inflation : les Français adaptent leur menu de Noël",
-     "summary": "Avec la hausse des prix des produits frais, le repas de Noël descend en gamme : la truite fumée remplace par exemple le saumon sur de nombreuses tables. Des alternatives existent pour se faire plaisir à moindre coût. Un chef a ainsi relevé le défi de préparer un menu de fête pour quatre personnes avec Saint-Jacques, volaille rôtie et soufflé à la clémentine, pour 63,60 euros au total.",
+     "title": "Vols de cryptomonnaies : un record de 9 milliards de dollars en 2026",
+     "summary": "Selon la société spécialisée TRM Labs, le montant total des pertes liées aux vols de cryptomonnaies a atteint 9 milliards de dollars en 2026, un record en hausse de 210 % par rapport à l'année précédente. L'intelligence artificielle et des groupes de pirates très organisés sont pointés du doigt. Une raison de plus de sécuriser ses portefeuilles et de se méfier des sollicitations suspectes.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/economie/la-truite-fumee-remplace-le-saumon-avec-l-inflation-les-francais-adaptent-leur-menu-de-noel-20261221"
+       "url": "https://www.lefigaro.fr/secteur/high-tech/ombre-de-la-coree-du-nord-ia-les-vols-de-cryptomonnaies-ont-atteint-des-records-en-2026-20261222"
+      }
+     ]
+    },
+    {
+     "title": "Fêtes : anticipez vos virements bancaires",
+     "summary": "Les virements bancaires classiques vont être suspendus pendant plusieurs jours à l'occasion de Noël et du Nouvel An, les jours fériés n'étant pas des jours ouvrés pour le système de paiement. Pour éviter les mauvaises surprises, mieux vaut anticiper ses transferts d'argent. D'autres solutions existent toutefois, comme le virement instantané, qui fonctionne en continu, pour envoyer de l'argent pendant cette période.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/argent/article/2026/12/23/noel-et-nouvel-an-anticiper-ses-virements-pour-eviter-les-mauvaises-surprises_6824833_1657007.html"
+      }
+     ]
+    },
+    {
+     "title": "Métro : la ligne 18 du Grand Paris Express espérée début 2027",
+     "summary": "Après plusieurs reports, la mise en service de la ligne 18 du Grand Paris Express est désormais espérée au premier trimestre 2027. Cette nouvelle ligne de métro automatique doit relier à terme Versailles à l'aéroport d'Orly, au sud-ouest de Paris. L'autorité des transports poursuit les essais, notamment du logiciel d'automatisation, avant de fixer une date définitive d'ouverture aux voyageurs.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/22/grand-paris-express-la-mise-en-service-de-la-ligne-18-desormais-esperee-au-premier-trimestre-de-l-annee-2027_6824566_3234.html"
       },
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/decouverte/noel/saint-jacques-volaille-rotie-souffle-a-clementine-le-menu-de-noel-d-un-chef-a-moins-de-20-euros-par-personne_8338751.html#xtor=RSS-3-%5Bculture%5D"
+       "url": "https://www.franceinfo.fr/economie/transports/grand-paris-express-la-ligne-18-devrait-entrer-en-service-au-1er-trimestre-2027_8340683.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     }
@@ -125,35 +145,39 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "STORM 58, peut-être la première exoplanète aux trois lunes",
-     "summary": "Le télescope spatial James Webb a détecté autour de la super-Jupiter STORM 58, située dans la constellation d'Orion, des indices de la présence de trois satellites naturels. Si elle se confirme, cette configuration inédite serait une première pour une planète extérieure au système solaire. Elle élargirait notre compréhension de la formation des planètes et de leurs lunes.",
-     "perspective": "La détection reste à confirmer : Sciences et Avenir parle d'une configuration que l'observation « laisse entrevoir ».",
+     "title": "Égypte : le mystère de la pyramide de Sahourê résolu",
+     "summary": "Explorée depuis 2019, la pyramide du pharaon Sahourê, deuxième roi de la Ve dynastie, a livré son secret, selon Sciences et Avenir. Les archéologues cherchaient depuis des années à retrouver la chambre funéraire et la momie royale. Cette avancée s'ajoute à une fin d'année riche pour l'égyptologie, marquée aussi par la découverte à Saqqara d'une tombe liée à la famille de Ramsès II.",
+     "perspective": "",
      "sources": [
       {
        "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/espace/voie-lactee/storm-58-premiere-exoplanete-contenant-potentiellement-trois-lunes_196730?xtor=RSS-9"
-      }
-     ]
-    },
-    {
-     "title": "Un « mini-univers » de 24 000 atomes bouscule notre vision du temps",
-     "summary": "Un physicien de l'université de Birmingham a mené une expérience avec un « mini-univers » de 24 000 atomes, qui suggère que le temps pourrait naître spontanément des transformations de la matière. Selon cette approche, le temps ne serait donc pas une propriété fondamentale de l'Univers, mais une conséquence de son évolution. Une piste fascinante qui ébranle nos certitudes et demandera d'autres travaux pour être confirmée.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sciences/actualites/temps-grace-mini-univers-24-000-atomes-cette-experience-ebranle-nos-certitudes-temps-139884/#xtor%3DRSS-8"
-      }
-     ]
-    },
-    {
-     "title": "Noël aux urgences : une classification des accidents festifs",
-     "summary": "Des chirurgiens d'Édimbourg ont analysé une série d'études publiées entre 1946 et 2025 sur les problèmes de santé directement liés à Noël. Ces accidents et troubles médicaux, parfois graves, souvent insolites, font désormais l'objet d'une classification baptisée FESTIVUS. De quoi rappeler, avec une pointe d'humour, que les fêtes ne sont pas sans risques et qu'un peu de prudence s'impose.",
-     "perspective": "",
-     "sources": [
+       "url": "https://www.sciencesetavenir.fr/archeo-paleo/la-chambre-funeraire-du-pharaon-sahoure-a-enfin-ete-retrouvee_197060?xtor=RSS-4"
+      },
       {
        "name": "Le Monde",
-       "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/21/noel-aux-urgences-des-medecins-passent-au-crible-quatre-vingts-ans-de-mesaventures-festives_6824070_6579630.html"
+       "url": "https://www.lemonde.fr/international/video/2026/12/22/egypte-a-la-decouverte-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824520_3210.html"
+      }
+     ]
+    },
+    {
+     "title": "Ciel de janvier : les Quadrantides à observer à l'aube",
+     "summary": "Le mois de janvier 2027 réserve son lot de spectacles astronomiques, avec en vedette la pluie d'étoiles filantes des Quadrantides, à observer plutôt à l'aube. Sciences et Avenir publie sa carte du ciel pour repérer les constellations et planètes visibles. Pour en profiter, il suffit de s'éloigner des lumières de la ville, de laisser ses yeux s'habituer à l'obscurité et de bien se couvrir.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/decouvrir/agenda/carte-du-ciel-de-janvier-2027-les-quadrantides-rendez-vous-a-l-aube_197073?xtor=RSS-27"
+      }
+     ]
+    },
+    {
+     "title": "Une exposition sur l'intelligence artificielle au musée du Bourget",
+     "summary": "Le musée de l'Air et de l'Espace, au Bourget, présente l'exposition « Cap sur l'IA », consacrée à l'intelligence artificielle. Elle est visible jusqu'au 27 juin 2027. De quoi découvrir, en famille pendant les vacances ou plus tard dans l'année, comment cette technologie s'invite dans l'aéronautique, l'espace et notre quotidien, dans un lieu emblématique de l'histoire de l'aviation.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/decouvrir/expositions/l-intelligence-artificielle-s-expose-au-bourget_197075?xtor=RSS-27"
       }
      ]
     }
@@ -165,43 +189,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "OpenAI affirme avoir résolu un des grands problèmes mathématiques du millénaire",
-     "summary": "OpenAI a proposé samedi une démonstration de la conjecture de Birch et Swinnerton-Dyer, l'un des sept « problèmes du millénaire » en mathématiques, grâce à un modèle d'intelligence artificielle non public. L'entreprise y voit une possible percée pour la recherche. En parallèle, elle lance un programme donnant à quelques partenaires un accès anticipé à ses IA les plus avancées, dont un modèle baptisé GPT-Ada.",
-     "perspective": "La démonstration n'a pas encore été vérifiée par la communauté mathématique, étape indispensable avant de la considérer comme acquise.",
+     "title": "OpenAI dévoile GPT-6.2 Cyber, une IA dédiée à la cybersécurité",
+     "summary": "OpenAI présente GPT-6.2 Cyber, un nouveau modèle d'intelligence artificielle spécialisé dans la cybersécurité. Selon l'entreprise, il a déjà repéré des failles critiques dans un routeur Wi-Fi, des pare-feu et des points d'accès d'entreprise. Une illustration du double usage de l'IA : elle aide les défenseurs à trouver des vulnérabilités, alors que les cyberattaques dopées à l'IA se multiplient.",
+     "perspective": "Ces résultats sont annoncés par OpenAI elle-même ; ils n'ont pas encore été évalués de façon indépendante.",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/secteur/high-tech/openai-affirme-avoir-resolu-l-un-des-sept-grands-problemes-mathematiques-du-millenaire-grace-a-un-modele-secret-20261221"
-      },
-      {
-       "name": "Numerama",
-       "url": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html"
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/la-nouvelle-ia-dopenai-vient-de-debusquer-une-montagne-de-failles-critiques.html"
       }
      ]
     },
     {
-     "title": "Proton lance un traducteur gratuit axé sur la confidentialité",
-     "summary": "L'entreprise suisse Proton a lancé Proton Translate, un outil de traduction gratuit capable de traduire des textes, des images et des documents dans 75 langues. Fidèle à son positionnement, elle met en avant la confidentialité, avec un système qui promet de chiffrer les données et de ne collecter aucune information pendant l'utilisation. Une alternative aux traducteurs des grandes plateformes américaines.",
+     "title": "Fuites de données : les conseils de la Cnil pour les victimes",
+     "summary": "Fnac, E.Leclerc, Cdiscount… Les fuites de données se multiplient à l'approche de Noël, au point que la Cnil a ressorti son mode d'emploi pour les victimes. Tout le monde n'a pas les mêmes précautions à prendre selon les données exposées. Les réflexes de base : se méfier des messages et appels frauduleux, changer ses mots de passe concernés et surveiller ses comptes bancaires.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/google-traduction-a-du-souci-a-se-faire-proton-lance-son-propre-traducteur-ultra-confidentiel.html"
+       "url": "https://www.01net.com/actualites/fnac-e-leclerc-cdiscount-vos-donnees-ont-fuite-le-reglage-que-la-cnil-vous-conseille-de-verifier.html"
       }
      ]
     },
     {
-     "title": "Meta veut utiliser son agent IA Muse pour cibler ses publicités",
-     "summary": "Meta a annoncé un connecteur baptisé « Interests », qui permettra à son agent d'intelligence artificielle Muse de transmettre un résumé de vos centres d'intérêt à Facebook et Instagram. Objectif : personnaliser davantage les publicités affichées l'an prochain. Muse promet de gérer courses, e-mails ou voyages, mais à condition de lui confier de nombreuses données personnelles.",
+     "title": "Google Home gagne de nouvelles fonctions grâce à Gemini",
+     "summary": "Google déploie une importante mise à jour de Google Home. Au programme : intégration de l'assistant Gemini à l'agenda et aux listes de l'utilisateur, gestion de plusieurs demandes à la fois, création et paramétrage des automatisations de la maison en langage naturel, ainsi qu'une amélioration de la lecture musicale. De quoi rendre la maison connectée plus simple à piloter au quotidien.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/meta-veut-utiliser-les-donnees-de-muse-lagent-ia-qui-cartonne-pour-faire-de-la-pub.html"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/secteur/high-tech/courses-mails-voyages-le-figaro-a-teste-muse-l-assistant-ia-de-meta-qui-promet-de-tout-faire-a-notre-place-20261221"
+       "url": "https://www.01net.com/actualites/google-home-une-mise-a-jour-ajoute-de-nouvelles-fonctions-tres-pratiques-grace-a-gemini.html"
       }
      ]
     }
@@ -213,24 +229,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Infarctus et AVC : des signes visibles jusqu'à 30 ans avant",
-     "summary": "Une vaste étude internationale portant sur plus de 100 000 personnes révèle que plusieurs anomalies peuvent être présentes 10 à 30 ans avant un infarctus ou un AVC. Le corps enverrait donc des signaux d'alerte des décennies à l'avance. De quoi encourager un dépistage précoce et un suivi médical régulier, pour agir à temps sur les facteurs de risque.",
+     "title": "Cancer du sein : un essai pour se passer de la chimiothérapie",
+     "summary": "Un essai clinique franco-espagnol évalue une stratégie de « désescalade thérapeutique » pour certaines patientes atteintes d'un cancer du sein hormonodépendant à haut risque. L'objectif : éviter la chimiothérapie et ses effets secondaires lorsque c'est possible, sans compromettre les chances de guérison. Une piste qui s'inscrit dans la tendance à adapter les traitements au profil précis de chaque tumeur.",
      "perspective": "",
      "sources": [
       {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sante/actualites/maladies-cardiovasculaires-ils-font-infarctus-avc-chez-eux-signes-caches-etaient-pourtant-presents-jusqua-30-ans-avant-140018/#xtor%3DRSS-8"
+       "name": "Le Figaro",
+       "url": "https://sante.lefigaro.fr/medecine/cancer-du-sein-pourra-t-on-bientot-se-passer-de-chimiotherapie-20261222"
       }
      ]
     },
     {
-     "title": "Épidémies : les médecins débordés avant les fêtes",
-     "summary": "Grippe, Covid-19 et bronchiolite circulent activement en France à l'approche de Noël et du jour de l'an. Les cabinets médicaux et les services d'urgence sont sous pression : en Île-de-France, le Samu a enregistré 34 % d'appels supplémentaires le week-end des 19 et 20 décembre. Avant d'appeler, pensez au médecin de garde ou au pharmacien pour les symptômes bénins, afin de ne pas engorger les urgences.",
+     "title": "Rougeole : plus de 70 malades en quarantaine en Suisse",
+     "summary": "Plus de 70 personnes atteintes de la rougeole ont été placées en quarantaine à Bâle, en Suisse. Les autorités ont identifié des centaines de cas contacts, dont 17 signalés à la France et 12 à l'Allemagne. La rougeole est très contagieuse, mais la vaccination protège efficacement : avant les rassemblements des fêtes, c'est l'occasion de vérifier son carnet de vaccination et celui de ses enfants.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/maladie/grippe-covid-bronchiolite-les-medecins-debordes-face-a-la-multiplication-des-epidemies-avant-les-fetes-de-fin-d-annee_8338676.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/sante/plus-de-70-personnes-atteintes-de-la-rougeole-placees-en-quarantaine-en-suisse-des-cas-contacts-en-france-et-allemagne_8340365.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
@@ -242,39 +258,43 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Ski alpin : Clément Noël deuxième du slalom d'Alta Badia",
-     "summary": "Le Français Clément Noël a pris la deuxième place du slalom nocturne d'Alta Badia, en Italie, lundi soir, dans des conditions difficiles sous la neige. Il n'a été devancé que par le Suisse Loïc Meillard, champion olympique, déjà en tête après la première manche. Il s'agit du 35e podium de la carrière de Clément Noël. Paco Rassat figurait aussi dans le top 6 après la première manche.",
+     "title": "Bernard Bosquier, légende de Saint-Étienne et de l'OM, est mort",
+     "summary": "L'ancien défenseur international français Bernard Bosquier est mort à l'âge de 84 ans, a annoncé l'Olympique de Marseille. Joueur emblématique de l'AS Saint-Étienne et de l'OM dans les années 1960 et 1970, il avait participé avec les Bleus à la Coupe du monde 1966 en Angleterre. Une figure du football tricolore de cette époque, saluée par ses anciens clubs.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/le-francais-clement-noel-s-empare-de-la-2e-place-sur-le-slalom-d-alta-badia-simplement-battu-par-le-suisse-loic-meillard_8339153.html#xtor=RSS-3-%5Bsports%5D"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/disparitions/article/2026/12/22/bernard-bosquier-ancien-joueur-de-saint-etienne-de-l-om-et-de-l-equipe-de-france-est-mort_6824551_3382.html"
       },
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/sports-d-hiver/ski-alpin-meillard-en-tete-du-slalom-d-alta-badia-apres-la-premiere-manche-les-francais-bien-places-20261221"
+       "url": "https://video.lefigaro.fr/figaro/sports/football-bernard-bosquier-legende-de-saint-etienne-et-marseille-s-est-eteint-a-l-age-de-84-ans-20261222"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-1/foot-legende-de-saint-etienne-et-marseille-bernard-bosquier-est-decede-20261222"
       }
      ]
     },
     {
-     "title": "Tony Parker bientôt au Hall of Fame de la Fiba",
-     "summary": "L'ancien meneur de l'équipe de France de basket Tony Parker va être intronisé au temple de la renommée de la Fédération internationale de basket, en compagnie de son ancien coéquipier argentin Manu Ginobili. Une nouvelle reconnaissance pour l'un des plus grands joueurs de l'histoire du basket français, qui rejoint ainsi les légendes du jeu au niveau international.",
+     "title": "Pro D2 : Grenoble et Dax sanctionnés pour leurs comptes",
+     "summary": "Le Conseil de discipline du rugby français a infligé mardi des retraits de 6 points à Grenoble et de 5 points à Dax, assortis d'amendes, pour des infractions dans leurs comptes. Des sanctions lourdes qui pèsent sur le classement des deux clubs de Pro D2 en pleine saison et rappellent l'exigence de rigueur financière imposée par les instances du rugby professionnel.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/basket/basket-tony-parker-bientot-intronise-au-hall-of-fame-de-la-fiba-20261221"
+       "url": "https://www.lefigaro.fr/sports/rugby/pro-d2-grenoble-et-dax-lourdement-sanctionnes-pour-des-infractions-dans-leurs-comptes-20261222"
       }
      ]
     },
     {
-     "title": "Au Bénin, un essaim d'abeilles interrompt un match de football",
-     "summary": "Scène insolite au Bénin : un essaim d'abeilles a envahi le terrain lors d'un match de première division, dimanche 20 décembre à Savalou. Les joueurs ont été contraints de se coucher sur la pelouse, puis de ramper jusqu'aux vestiaires pour se mettre à l'abri. Une interruption pour le moins inhabituelle dans un championnat de football.",
+     "title": "Barcelone : 4 000 Pères Noël à la course",
+     "summary": "Près de 4 000 participants, dont de nombreux enfants, ont pris part à la « Course du Père Noël » de Barcelone, une course urbaine de cinq kilomètres dont le départ et l'arrivée se trouvaient au Parc del Forum. Déguisés pour l'occasion, les coureurs ont offert un spectacle rouge et blanc dans les rues de la ville catalane, dans une ambiance festive avant les fêtes de fin d'année.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/foot/un-nuage-d-abeilles-interrompt-un-match-de-foot-au-benin_8338847.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.franceinfo.fr/sports/athletisme/des-milliers-de-peres-noel-sortent-en-avance-pour-une-course-urbaine_8339963.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     }
@@ -286,28 +306,24 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "L'actrice Geneviève Bujold est morte à 84 ans",
-     "summary": "La comédienne franco-canadienne Geneviève Bujold est morte à l'âge de 84 ans. Magnétique et indépendante, elle a tourné près de 80 films entre la France, le Canada et Hollywood, sous la direction de grands cinéastes comme Alain Resnais, Brian De Palma ou David Cronenberg. Une carrière riche et internationale, menée des deux côtés de l'Atlantique.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/culture/cinema/la-comedienne-genevieve-bujold-est-morte-a-lage-de-84-ans-20261221_4YIAEO2V2VCPZDD3HKJR2PF3BY/"
-      }
-     ]
-    },
-    {
-     "title": "« Avengers: Doomsday » frôle le milliard de dollars en une semaine",
-     "summary": "Malgré des critiques loin d'être élogieuses, « Avengers: Doomsday » signe un démarrage record, avec près d'un milliard de dollars de recettes mondiales en moins d'une semaine, dont 365 millions au box-office nord-américain dès le premier week-end. Le film réunit les Avengers, les Quatre Fantastiques, les X-Men et les guerriers du Wakanda. En France, il est en concurrence directe avec « Dune. Troisième partie ».",
+     "title": "Beyoncé rejoindra Jay-Z pour le concert du Super Bowl",
+     "summary": "Jay-Z sera rejoint par Beyoncé lors du concert de la mi-temps du Super Bowl, la finale du championnat de football américain, le 14 février prochain, jour de la Saint-Valentin. Le couple le plus célèbre de l'industrie musicale se produira sur la pelouse du SoFi Stadium de Los Angeles, devant l'un des plus grands publics télévisés de l'année.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/cinema/avec-365-millions-de-dollars-pour-son-premier-week-end-avengers-doomsday-signe-un-demarrage-record-20261221"
-      },
+       "url": "https://www.lefigaro.fr/musique/jay-z-sera-rejoint-par-beyonce-lors-de-son-concert-au-super-bowl-le-jour-de-la-saint-valentin-20261222"
+      }
+     ]
+    },
+    {
+     "title": "Nice : le Mamac rouvre partiellement avant ses travaux",
+     "summary": "Fermé depuis 2023, le Musée d'art moderne et d'art contemporain de Nice rouvre partiellement ses portes. Le bâtiment, construit en 1990, prend l'eau et doit faire l'objet d'un immense chantier de rénovation. Le budget des travaux ayant presque doublé, ceux-ci ne commenceront pas avant 2029. En attendant, le public peut de nouveau découvrir une partie des collections.",
+     "perspective": "",
+     "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/noel-comment-ces-volailles-elevees-dans-les-landes-arrivent-jusqu-a-hong-kong-en-48-heures_8339156.html#xtor=RSS-3-%5Bculture%5D"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/culture/ferme-depuis-2023-le-mamac-a-nice-rouvre-partiellement-avant-le-debut-de-son-immense-chantier-20261222"
       }
      ]
     }
@@ -319,13 +335,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "En Nouvelle-Calédonie, une mangrove disparue reprend vie",
-     "summary": "À Nouméa, l'association SOS Mangroves NC achève un chantier de replantation qui a permis de recréer une mangrove disparue, l'un des poumons verts de la ville. Un bel exemple d'action collective en faveur du climat et de la biodiversité, mis en avant par Le Monde dans sa série consacrée à celles et ceux qui agissent concrètement.",
+     "title": "Votez pour le plus bel arbre de France",
+     "summary": "Platane, chêne, marronnier, séquoia… Treize arbres représentant les différentes régions de France sont en lice pour le concours de l'Arbre de l'année. Organisé depuis 2011 par le magazine « Terre sauvage » et l'Office national des forêts, ce concours met en valeur des arbres remarquables et les histoires qui les entourent. Une jolie façon de célébrer le patrimoine naturel de nos territoires.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html"
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/diaporama/diaporama-4270897-images-platane-chene-marronnier-sequoia-lequel-arbres-elu-plus-beau-france?at_medium=display&at_campaign=149"
       }
      ]
     }
