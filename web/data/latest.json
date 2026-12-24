@@ -1,96 +1,72 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-23T06:49+01:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T06:48+01:00",
  "reading_minutes": 8,
  "top": [
   {
-   "title": "Clint Eastwood, légende du cinéma américain, est mort à 96 ans",
-   "summary": "L'acteur et réalisateur américain Clint Eastwood est mort mardi 22 décembre à l'âge de 96 ans, a annoncé son agente. Révélé chez Sergio Leone puis dans « L'Inspecteur Harry », il était devenu un cinéaste prolifique, récompensé par les Oscars du meilleur réalisateur pour « Impitoyable » et « Million Dollar Baby ». Également compositeur et passionné de jazz, il reçoit les hommages de Steven Spielberg et Arnold Schwarzenegger, entre autres.",
+   "title": "Ski alpin : victoire historique de Paco Rassat à Madonna di Campiglio",
+   "summary": "Le Français Paco Rassat a remporté mercredi le slalom de Madonna di Campiglio, en Italie, cinquième épreuve de Coupe du monde de la discipline. Impérial dès la première manche, le Savoyard de 28 ans devance le Brésilien Lucas Pinheiro Braathen et le Suisse Tanguy Nef. Une victoire saluée comme historique par la presse sportive. Son compatriote Clément Noël, deuxième à Alta Badia lundi, termine cette fois au pied du podium.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://video.lefigaro.fr/figaro/sports/sports-d-hiver/ski-alpin-victoire-historique-de-paco-r-6b2c3791af16b563afe494c3-dec-23-2026-21-10-08-20261223"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/le-francais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio-clement-noel-au-pied-du-podium_8341931.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/sports/sports-d-hiver/ski-alpin-fantastique-paco-rassat-vainqueur-du-slalom-de-madonna-di-campiglio-20261223"
+    }
+   ]
+  },
+  {
+   "title": "Réveillon : 400 000 voyageurs attendus dans les TGV ce 24 décembre",
+   "summary": "SNCF Voyageurs attend 400 000 voyageurs dans ses TGV en ce jour de réveillon, avec des réservations en hausse de 5 % pour cette fin d'année. Lyon, Bordeaux, Strasbourg, Nantes et Marseille figurent parmi les destinations les plus prisées. En Île-de-France, le RER B reste partiellement interrompu jusqu'à la fin de la semaine entre Antony et Le Guichet, après un incendie à Massy-Palaiseau : mieux vaut vérifier son trajet avant de partir.",
    "perspective": "",
    "sources": [
     {
      "name": "BFMTV",
-     "url": "https://www.bfmtv.com/culture/video-l-acteur-clint-eastwood-legende-d-hollywood-est-mort-a-l-age-de-96-ans_VN-202612230072.html"
+     "url": "https://www.bfmtv.com/societe/video-il-y-a-beaucoup-plus-de-monde-400-000-voyageurs-attendus-dans-les-tgv-ce-24-decembre-jour-du-reveillon-de-noel_VN-202612240053.html"
     },
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-pianiste-compositeur-et-meme-chanteur-a-quelques-occasions-7100-s-revise-avril-2025_6824738_3382.html"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/il-a-signe-certains-des-meilleurs-films-de-ces-55-dernieres-annees-salue-steven-spielberg-apres-la-mort-de-clint-eastwood_8340944.html#xtor=RSS-3-%5Bculture%5D"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-%5Bculture%5D"
+     "url": "https://www.lemonde.fr/economie/article/2026/12/24/rer-b-le-trafic-restera-partiellement-interrompu-jusqu-a-la-fin-de-la-semaine-apres-l-incendie-a-massy-palaiseau_6824932_3234.html"
     }
    ]
   },
   {
-   "title": "Starship : SpaceX récupère les deux étages de sa fusée, une première",
-   "summary": "Au lendemain de la capture du propulseur Super Heavy, SpaceX a rattrapé mardi le vaisseau Starship, l'étage supérieur, avec les bras de sa tour, environ 22 heures et demie après le décollage de ce 16e vol d'essai. C'est la première fois que les deux étages de la fusée géante sont récupérés lors d'un même vol. Une étape majeure vers une fusée entièrement réutilisable, qui pourrait réduire les coûts et augmenter la fréquence des lancements.",
-   "perspective": "Le Monde rappelle que l'intérêt économique dépendra de la capacité à remettre en état et réutiliser rapidement les deux étages.",
-   "sources": [
-    {
-     "name": "Numerama",
-     "url": "https://www.numerama.com/sciences/2406797-starship-vol-16-spacex-reussit-la-recuperation-du-vaisseau-au-lendemain-de-celle-du-super-heavy-le-premier-double-orbital-de-lhistoire.html"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/internet/spacex/spacex-a-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double-historique_8340656.html#xtor=RSS-3-%5Bsciences%5D"
-    },
-    {
-     "name": "RFI",
-     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-seizi%C3%A8me-vol-d-essai-du-starship-nouveau-pari-r%C3%A9ussi-pour-l-entreprise-spacex"
-    }
-   ]
-  },
-  {
-   "title": "El Niño restera « très fort » jusqu'en mars, 2027 pourrait battre des records",
-   "summary": "Selon l'Organisation météorologique mondiale, l'épisode El Niño 2026-2027 atteindra son pic en janvier, avec une eau de surface du Pacifique 3,7 °C au-dessus de la normale, avant de redescendre à 2,8 °C en mars. Même en baissant, il restera « très fort » et devrait faire de 2027 une année record. Ce phénomène est déjà associé à des pluies torrentielles meurtrières au Pérou, où une coulée de boue a fait au moins 23 morts.",
+   "title": "Panne sur la Station spatiale : la NASA prépare des sorties en urgence",
+   "summary": "Une panne survenue à bord de la Station spatiale internationale contraint la NASA à organiser plusieurs interventions dans l'espace avant la fin de l'année. Les astronautes devront remplacer une pompe défectueuse du système de refroidissement. Des interventions programmées en pleine période des fêtes pour garantir le bon fonctionnement du laboratoire orbital.",
    "perspective": "",
    "sources": [
     {
-     "name": "Numerama",
-     "url": "https://www.numerama.com/sciences/2406517-el-nino-2026-2027-meme-en-baissant-il-restera-tres-fort-jusquen-mars-selon-lonu-et-fera-de-2027-un-record.html"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html"
+     "name": "01net",
+     "url": "https://www.01net.com/actualites/panne-a-bord-de-la-station-spatiale-internationale-la-nasa-contrainte-dintervenir-en-urgence-avant-le-nouvel-an.html"
     }
    ]
   },
   {
-   "title": "Départs en vacances : journée rouge sur les routes ce mercredi",
-   "summary": "À l'approche de Noël, la journée est classée de mercredi rouge dans le sens des départs en Auvergne-Rhône-Alpes et en Île-de-France, avec des difficultés prévues tout le week-end partout en France. Côté météo, le ciel sera chargé le matin puis plutôt ensoleillé l'après-midi, avec des températures douces pour la saison. Mieux vaut anticiper son trajet et éviter si possible les heures de pointe.",
+   "title": "Wikipédia face à l'IA : la fréquentation chute de plus d'un quart",
+   "summary": "En 2026, la fréquentation de Wikipédia a chuté de plus d'un quart en France. L'intelligence artificielle affecte à la fois les ressources de l'encyclopédie collaborative et ses contenus. De quoi poser la question de la survie de ce modèle d'encyclopédie en ligne gratuite et collaborative en 2027.",
    "perspective": "",
    "sources": [
     {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/decouverte/vacances/la-journee-de-mercredi-classee-rouge-dans-le-sens-des-departs-en-auvergne-rhone-alpes-et-en-ile-de-france_8340557.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-un-ciel-charge-en-matinee-et-un-temps-globalement-ensoleille-dans-l-apres-midi-la-meteo-du-mercredi-23-decembre_VN-202612230067.html"
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/medias/menaces-par-l-ia-wikipedia-et-son-modele-d-encyclopedie-en-ligne-peuvent-ils-survivre-en-2027-20261223"
     }
    ]
   }
  ],
  "figure": {
-  "value": "9 milliards $",
-  "explanation": "Le montant record des vols de cryptomonnaies en 2026 selon TRM Labs, en hausse de 210 % sur un an.",
+  "value": "110 000",
+  "explanation": "Le nombre de voyageurs attendus à la gare Montparnasse, à Paris, en ce 24 décembre, jour du réveillon.",
   "sources": [
    {
-    "name": "Le Figaro",
-    "url": "https://www.lefigaro.fr/secteur/high-tech/ombre-de-la-coree-du-nord-ia-les-vols-de-cryptomonnaies-ont-atteint-des-records-en-2026-20261222"
+    "name": "BFMTV",
+    "url": "https://www.bfmtv.com/societe/video-il-y-a-beaucoup-plus-de-monde-400-000-voyageurs-attendus-dans-les-tgv-ce-24-decembre-jour-du-reveillon-de-noel_VN-202612240053.html"
    }
   ]
  },
@@ -101,39 +77,35 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Vols de cryptomonnaies : un record de 9 milliards de dollars en 2026",
-     "summary": "Selon la société spécialisée TRM Labs, le montant total des pertes liées aux vols de cryptomonnaies a atteint 9 milliards de dollars en 2026, un record en hausse de 210 % par rapport à l'année précédente. L'intelligence artificielle est citée parmi les facteurs de cette envolée. Une raison de plus de sécuriser ses portefeuilles et de se méfier des sollicitations suspectes.",
+     "title": "Nissan et Toyota envisagent de coopérer sur l'hybride",
+     "summary": "Rivaux historiques, les deux géants japonais de l'automobile Nissan et Toyota discuteraient d'un partenariat qui permettrait à Nissan d'utiliser la technologie hybride de Toyota. Ce rapprochement, encore au stade des discussions, intervient face à la montée en puissance des constructeurs chinois. Un rapprochement notable entre deux concurrents de longue date.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/economie/entreprises/deux-geants-japonais-de-l-automobile-rivaux-historiques-envisagent-une-cooperation-nissan-et-toyota-discuteraient-d-un-partenariat-autour-des-moteurs-hybrides_AD-202612240052.html"
+      }
+     ]
+    },
+    {
+     "title": "Ouigo Train classique, le train à petit prix qui séduit",
+     "summary": "Lancée en 2022, l'offre Ouigo Train classique de la SNCF utilise de vieux trains Corail pour proposer des billets entre 10 et 59 euros l'aller simple. Cette offre ultra-low cost vise à attirer des voyageurs qui prendraient sinon la voiture ou le bus. Elle permet à la SNCF d'attirer de nouveaux voyageurs.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html"
+      }
+     ]
+    },
+    {
+     "title": "Vinci achète des autoroutes en Inde pour 1,5 milliard",
+     "summary": "Le groupe français Vinci a finalisé l'acquisition de l'indien Safeway pour 1,5 milliard d'euros. Cette société détient un portefeuille de neuf concessions autoroutières en Inde. Le Figaro s'interroge sur les raisons qui poussent le géant des concessions à investir dans les autoroutes à l'étranger plutôt qu'en France.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/secteur/high-tech/ombre-de-la-coree-du-nord-ia-les-vols-de-cryptomonnaies-ont-atteint-des-records-en-2026-20261222"
-      }
-     ]
-    },
-    {
-     "title": "Fêtes : anticipez vos virements bancaires",
-     "summary": "Les virements bancaires classiques vont être suspendus pendant plusieurs jours à l'occasion de Noël et du Nouvel An. Pour éviter les mauvaises surprises, mieux vaut anticiper ses transferts d'argent. D'autres solutions existent toutefois pour transférer de l'argent pendant cette période, à vérifier auprès de sa banque avant les jours fériés.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/argent/article/2026/12/23/noel-et-nouvel-an-anticiper-ses-virements-pour-eviter-les-mauvaises-surprises_6824833_1657007.html"
-      }
-     ]
-    },
-    {
-     "title": "Métro : la ligne 18 du Grand Paris Express espérée début 2027",
-     "summary": "Après plusieurs reports, la mise en service de la ligne 18 du Grand Paris Express est désormais espérée au premier trimestre 2027. Cette nouvelle ligne doit relier à terme Versailles à l'aéroport d'Orly, au sud-ouest de Paris. L'autorité des transports poursuit les essais avant de fixer une date définitive d'ouverture aux voyageurs.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/22/grand-paris-express-la-mise-en-service-de-la-ligne-18-desormais-esperee-au-premier-trimestre-de-l-annee-2027_6824566_3234.html"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/transports/grand-paris-express-la-ligne-18-devrait-entrer-en-service-au-1er-trimestre-2027_8340683.html#xtor=RSS-3-%5Beconomie%5D"
+       "url": "https://www.lefigaro.fr/societes/pourquoi-vinci-investit-dans-des-autoroutes-en-inde-et-non-en-france-20261223"
       }
      ]
     }
@@ -145,39 +117,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Égypte : le mystère de la pyramide de Sahourê résolu",
-     "summary": "Explorée depuis 2019, la pyramide du pharaon Sahourê, deuxième roi de la Ve dynastie, a livré son secret, selon Sciences et Avenir. Les archéologues cherchaient depuis des années à retrouver la chambre funéraire et la momie royale. Cette avancée s'ajoute à une fin d'année riche pour l'égyptologie, marquée aussi par la découverte à Saqqara d'une tombe liée à la famille de Ramsès II.",
+     "title": "Ces seiches fabriquent leurs neurones hors du cerveau",
+     "summary": "Chez la sépiole colibri, une petite seiche, les neurones sont produits à l'extérieur du cerveau, dans un organe dédié, avant d'être acheminés vers les aires cérébrales. Ce fonctionnement, très différent de celui des vertébrés, permet un développement extraordinairement rapide du cerveau de ces animaux. Une découverte qui éclaire la singularité du cerveau des céphalopodes.",
      "perspective": "",
      "sources": [
       {
        "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/archeo-paleo/la-chambre-funeraire-du-pharaon-sahoure-a-enfin-ete-retrouvee_197060?xtor=RSS-4"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/international/video/2026/12/22/egypte-a-la-decouverte-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824520_3210.html"
+       "url": "https://www.sciencesetavenir.fr/animaux/animaux-marins/decouverte-la-sepiole-colibri-produit-ses-neurones-en-dehors-du-cerveau_197105?xtor=RSS-26"
       }
      ]
     },
     {
-     "title": "Ciel de janvier : les Quadrantides à observer à l'aube",
-     "summary": "Le mois de janvier 2027 réserve son lot de spectacles astronomiques, avec en vedette la pluie d'étoiles filantes des Quadrantides, à observer plutôt à l'aube. Sciences et Avenir publie sa carte du ciel pour repérer les constellations et planètes visibles. Pour en profiter, mieux vaut s'éloigner des lumières de la ville et bien se couvrir.",
+     "title": "Un champignon allié pour sauver l'épicéa, le sapin de Noël",
+     "summary": "L'épicéa, le sapin qui sent bon et dont l'écorce parfume le fromage Mont d'Or, est attaqué par un minuscule insecte, le scolyte. Des chercheurs viennent de découvrir un allié inattendu dans la forêt : un champignon capable de désarmer ce redoutable ravageur. Une piste prometteuse pour protéger l'épicéa et, avec lui, le traditionnel vrai sapin de Noël.",
      "perspective": "",
      "sources": [
       {
-       "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/decouvrir/agenda/carte-du-ciel-de-janvier-2027-les-quadrantides-rendez-vous-a-l-aube_197073?xtor=RSS-27"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/le-vrai-sapin-de-noel-est-il-en-train-de-disparaitre_8341556.html#xtor=RSS-3-%5Bsciences%5D"
       }
      ]
     },
     {
-     "title": "Une exposition sur l'intelligence artificielle au musée du Bourget",
-     "summary": "Le musée de l'Air et de l'Espace, au Bourget, présente l'exposition « Cap sur l'IA », consacrée à l'intelligence artificielle. Elle est visible jusqu'au 27 juin 2027. Une sortie possible en famille pendant les vacances ou plus tard dans l'année, dans un lieu emblématique de l'histoire de l'aviation et de l'espace.",
+     "title": "Des arbres millénaires accrochés aux falaises françaises",
+     "summary": "En France, des arbres millénaires poussent à flanc de falaise, accrochés à des parois rocheuses dans des conditions extrêmes. Peu perturbés par les activités humaines, ils continuent de croître alors que les forêts primaires ont quasiment disparu d'Europe. Le secret de leur longévité intrigue les chercheurs, qui cherchent à comprendre comment ces arbres résistent à de telles conditions.",
      "perspective": "",
      "sources": [
       {
-       "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/decouvrir/expositions/l-intelligence-artificielle-s-expose-au-bourget_197075?xtor=RSS-27"
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/arbre-france-arbres-millenaires-poussent-flanc-falaise-secret-leur-longevite-intrigue-chercheurs-139723/#xtor%3DRSS-8"
       }
      ]
     }
@@ -189,35 +157,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "OpenAI dévoile GPT-6.2 Cyber, une IA dédiée à la cybersécurité",
-     "summary": "OpenAI présente GPT-6.2 Cyber, un nouveau modèle d'intelligence artificielle spécialisé dans la cybersécurité. Selon l'entreprise, il a déjà repéré des failles critiques dans un routeur Wi-Fi, des pare-feu et des points d'accès d'entreprise. Une illustration du double usage de l'IA : elle aide les défenseurs à trouver des vulnérabilités, alors que les cyberattaques dopées à l'IA se multiplient.",
-     "perspective": "Ces résultats sont annoncés par OpenAI elle-même ; ils n'ont pas encore été évalués de façon indépendante.",
-     "sources": [
-      {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/la-nouvelle-ia-dopenai-vient-de-debusquer-une-montagne-de-failles-critiques.html"
-      }
-     ]
-    },
-    {
-     "title": "Fuites de données : les conseils de la Cnil pour les victimes",
-     "summary": "Fnac, E.Leclerc, Cdiscount… Les fuites de données se multiplient à l'approche de Noël, au point que la Cnil a ressorti son mode d'emploi pour les victimes. Tout le monde n'a pas les mêmes précautions à prendre selon les données exposées. Les réflexes de base : se méfier des messages et appels frauduleux, changer ses mots de passe concernés et surveiller ses comptes bancaires.",
+     "title": "Tesla installe son premier Megachargeur en Europe",
+     "summary": "Tesla vient de déployer son premier Megachargeur européen, en Allemagne. Avec une puissance pouvant atteindre 1,2 mégawatt, cette borne de recharge ultra-rapide est destinée aux poids lourds électriques. Elle accompagne l'arrivée du camion Tesla Semi sur le Vieux Continent.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/fnac-e-leclerc-cdiscount-vos-donnees-ont-fuite-le-reglage-que-la-cnil-vous-conseille-de-verifier.html"
+       "url": "https://www.01net.com/actualites/tesla-deploie-premier-megachargeur-europe-quoi-servir-borne-charge-surpuissante.html"
       }
      ]
     },
     {
-     "title": "Google Home gagne de nouvelles fonctions grâce à Gemini",
-     "summary": "Google déploie une importante mise à jour de Google Home. Au programme : intégration de l'assistant Gemini à l'agenda et aux listes de l'utilisateur, gestion de plusieurs demandes à la fois, création et paramétrage des automatisations de la maison en langage naturel, ainsi qu'une amélioration de la lecture musicale. De quoi rendre la maison connectée plus simple à piloter au quotidien.",
+     "title": "Un smartphone à 99 dollars pour créer ses applis avec l'IA",
+     "summary": "Le Violet Phone, de l'entreprise Immortal Protocols, ne fonctionne ni sous Android ni sous iOS, mais sous son propre système, VioletOS. Vendu 99 dollars, il propose de créer soi-même ses applications en « vibe coding », c'est-à-dire en les décrivant à une intelligence artificielle. Un concept original, à mi-chemin entre gadget et expérimentation.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/google-home-une-mise-a-jour-ajoute-de-nouvelles-fonctions-tres-pratiques-grace-a-gemini.html"
+       "url": "https://www.01net.com/actualites/ni-android-ni-ios-smartphone-a-99-dollars-vous-laisse-creer-vos-applis-avec-ia.html"
+      }
+     ]
+    },
+    {
+     "title": "L'iPhone Duo désormais disponible partout en France",
+     "summary": "En rupture de stock quelques minutes après l'ouverture des précommandes, l'iPhone Duo est désormais disponible dans les 20 Apple Store français, avec une livraison en quelques jours sur Internet. Reste à savoir si Apple a réglé ses problèmes de production ou si la demande a faibli. Une bonne nouvelle, en tout cas, pour ceux qui espéraient encore l'offrir à Noël.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/tech/2407429-disponible-aujourdhui-liphone-duo-est-en-stock-partout-en-france-la-demande-a-t-elle-faibli.html"
       }
      ]
     }
@@ -229,24 +197,28 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Cancer du sein : un essai pour se passer de la chimiothérapie",
-     "summary": "Un essai clinique franco-espagnol évalue une stratégie de « désescalade thérapeutique » pour certaines patientes atteintes d'un cancer du sein hormonodépendant à haut risque. L'objectif : éviter la chimiothérapie et ses effets secondaires lorsque c'est possible, sans compromettre les chances de guérison. Une piste porteuse d'espoir pour alléger la prise en charge de nombreuses patientes.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Figaro",
-       "url": "https://sante.lefigaro.fr/medecine/cancer-du-sein-pourra-t-on-bientot-se-passer-de-chimiotherapie-20261222"
-      }
-     ]
-    },
-    {
-     "title": "Rougeole : plus de 70 malades en quarantaine en Suisse",
-     "summary": "Plus de 70 personnes atteintes de la rougeole ont été placées en quarantaine à Bâle, en Suisse. Les autorités ont identifié des centaines de cas contacts, dont 17 signalés à la France et 12 à l'Allemagne. La rougeole est très contagieuse, mais la vaccination protège efficacement : avant les rassemblements des fêtes, c'est l'occasion de vérifier son carnet de vaccination et celui de ses enfants.",
+     "title": "La solitude augmente le risque cardiovasculaire",
+     "summary": "Selon une étude publiée dans le Canadian Journal of Cardiology, l'isolement social augmente de 32 % le risque d'accident vasculaire cérébral et de 50 % celui de décès toutes causes confondues. Un rappel que le lien social compte aussi pour la santé. En cette période de fêtes, c'est l'occasion de prendre des nouvelles d'un proche ou d'un voisin isolé.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/plus-de-70-personnes-atteintes-de-la-rougeole-placees-en-quarantaine-en-suisse-des-cas-contacts-en-france-et-allemagne_8340365.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/sante/la-solitude-augmente-le-risque-de-maladies-cardiovasculaires-alerte-une-etude-canadienne_8342087.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    },
+    {
+     "title": "Grippe : le Tamiflu remis en question dans les formes graves",
+     "summary": "Devenu célèbre lors de l'épidémie de grippe de 2009, l'antiviral Tamiflu est notamment recommandé pour les formes graves de la maladie. Une nouvelle étude conclut pourtant qu'il serait inefficace dans ces cas, voire délétère. Ces résultats arrivent alors que la grippe, le Covid-19 et la bronchiolite circulent fortement avant les fêtes, à des niveaux comparables à ceux de 2025.",
+     "perspective": "Il s'agit d'une seule étude : les recommandations officielles n'ont pas changé, et il ne faut pas interrompre un traitement prescrit sans avis médical.",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://sante.lefigaro.fr/medecine/grippe-le-tamiflu-inefficace-voire-dangereux-dans-les-formes-graves-20261217"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/maladie/grippe/la-grippe-le-covid-19-et-la-bronchiolite-continuent-de-monter-avant-les-fetes-a-des-niveaux-similaires-qu-en-2025_8340983.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
@@ -258,43 +230,35 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Bernard Bosquier, légende de Saint-Étienne et de l'OM, est mort",
-     "summary": "L'ancien défenseur international français Bernard Bosquier est mort à l'âge de 84 ans, a annoncé l'Olympique de Marseille. Joueur emblématique de l'AS Saint-Étienne et de l'OM dans les années 1960 et 1970, il avait participé avec les Bleus à la Coupe du monde 1966 en Angleterre. Il reste une figure emblématique du football tricolore de cette époque.",
+     "title": "Wembanyama, joueur NBA le plus regardé sur les réseaux",
+     "summary": "Le basketteur français Victor Wembanyama est le joueur de NBA dont les actions ont été les plus regardées sur les réseaux sociaux cette saison, avec 1,7 milliard de vues. Il devance notamment la star Stephen Curry. Une preuve de plus de l'engouement mondial suscité par le joueur français, devenu l'un des visages les plus populaires de la ligue.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/disparitions/article/2026/12/22/bernard-bosquier-ancien-joueur-de-saint-etienne-de-l-om-et-de-l-equipe-de-france-est-mort_6824551_3382.html"
-      },
-      {
        "name": "Le Figaro",
-       "url": "https://video.lefigaro.fr/figaro/sports/football-bernard-bosquier-legende-de-saint-etienne-et-marseille-s-est-eteint-a-l-age-de-84-ans-20261222"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/ligue-1/foot-legende-de-saint-etienne-et-marseille-bernard-bosquier-est-decede-20261222"
+       "url": "https://www.lefigaro.fr/sports/basket/nba/nba-1-7-milliard-de-vues-wembanyama-joueur-le-plus-regarde-sur-les-reseaux-sociaux-20261223"
       }
      ]
     },
     {
-     "title": "Pro D2 : Grenoble et Dax sanctionnés pour leurs comptes",
-     "summary": "Le Conseil de discipline du rugby français a infligé mardi des retraits de 6 points à Grenoble et de 5 points à Dax, assortis d'amendes, pour des infractions dans leurs comptes. Des sanctions lourdes qui pèsent sur le classement des deux clubs de Pro D2 en pleine saison et rappellent l'exigence de rigueur financière imposée par les instances du rugby professionnel.",
+     "title": "Hugo Ekitike ne rejouera pas avant février",
+     "summary": "L'attaquant français de Liverpool Hugo Ekitike, victime d'une rupture du tendon d'Achille en avril dernier, ne devrait pas retrouver les terrains avant février 2027. « Ça va plus lentement que prévu », a-t-il reconnu. Une longue convalescence pour le joueur, qui devra encore patienter avant de retrouver la Premier League.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/pro-d2-grenoble-et-dax-lourdement-sanctionnes-pour-des-infractions-dans-leurs-comptes-20261222"
+       "url": "https://www.lefigaro.fr/sports/football/angleterre/premier-league-ca-va-plus-lentement-que-prevu-ekitike-encore-loin-de-retrouver-les-terrains-20261223"
       }
      ]
     },
     {
-     "title": "Barcelone : 4 000 Pères Noël à la course",
-     "summary": "Près de 4 000 participants, dont de nombreux enfants, ont pris part à la « Course du Père Noël » de Barcelone, une course urbaine de cinq kilomètres dont le départ et l'arrivée se trouvaient au Parc del Forum. Une façon joyeuse et sportive de lancer les fêtes de fin d'année dans la ville catalane.",
+     "title": "Para-sport : les ambitions de Marie-Amélie Le Fur pour 2027",
+     "summary": "Marie-Amélie Le Fur, présidente du Comité paralympique et sportif français, détaille ses projets : viser le top 5 aux Jeux paralympiques d'été comme d'hiver et atteindre 5 000 clubs inclusifs d'ici à 2030. Elle prépare notamment les athlètes aux Jeux paralympiques de Los Angeles. Des objectifs ambitieux pour développer le sport pour les personnes en situation de handicap.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/athletisme/des-milliers-de-peres-noel-sortent-en-avance-pour-une-course-urbaine_8339963.html#xtor=RSS-3-%5Bsports%5D"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/jeux-olympiques/le-top-5-aux-jeux-paralympiques-dete-et-dhiver-5-000-clubs-inclusifs-dici-a-2030-marie-amelie-le-fur-detaille-ses-ambitions-54836eb6-fe11-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -306,24 +270,32 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Beyoncé rejoindra Jay-Z pour le concert du Super Bowl",
-     "summary": "Jay-Z sera rejoint par Beyoncé lors du concert de la mi-temps du Super Bowl, la finale du championnat de football américain, le 14 février prochain, jour de la Saint-Valentin. Le couple le plus célèbre de l'industrie musicale se produira sur la pelouse du SoFi Stadium de Los Angeles pour l'un des spectacles les plus attendus de l'année.",
+     "title": "Le Palais de Tokyo fermera deux ans pour travaux dès l'été 2027",
+     "summary": "Confronté aux dernières canicules à Paris, le Palais de Tokyo, haut lieu de l'art contemporain, va fermer pendant deux ans à partir de l'été 2027 pour une rénovation. Sa toiture, ses menuiseries et ses fenêtres datent en grande partie de 1937, année de sa construction. Les travaux doivent notamment adapter le bâtiment au changement climatique. Sa réouverture est prévue après ces deux années de chantier.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/musique/jay-z-sera-rejoint-par-beyonce-lors-de-son-concert-au-super-bowl-le-jour-de-la-saint-valentin-20261222"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2026/12/23/le-palais-de-tokyo-va-fermer-pour-travaux-pendant-deux-ans-a-partir-de-l-ete-2027_6824903_3246.html"
+      },
+      {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/culture/il-a-subi-les-consequences-de-la-canicule-le-palais-de-tokyo-va-fermer-deux-ans-pour-travaux-a-partir-de-lete-2027-20261223_JR3P2TTKRFAHPIU7NXCNBN3P5Q/"
       }
      ]
     },
     {
-     "title": "Nice : le Mamac rouvre partiellement avant ses travaux",
-     "summary": "Fermé depuis 2023, le Musée d'art moderne et d'art contemporain de Nice rouvre partiellement ses portes. Le bâtiment, construit en 1990, prend l'eau et doit faire l'objet d'un immense chantier de rénovation. Le budget des travaux ayant presque doublé, ceux-ci ne commenceront pas avant 2029. En attendant, le public peut de nouveau franchir ses portes.",
+     "title": "« Emily in Paris » : l'ultime saison arrive sur Netflix",
+     "summary": "Netflix dévoile ce 24 décembre l'ultime saison d'« Emily in Paris ». Son créateur, le réalisateur et scénariste américain Darren Star, raconte avoir été saisi par la beauté de Paris à 19 ans, avant de créer quarante ans plus tard une série entière en son honneur. Les fans se demandent avec qui l'héroïne américaine terminera son aventure parisienne.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/culture/ferme-depuis-2023-le-mamac-a-nice-rouvre-partiellement-avant-le-debut-de-son-immense-chantier-20261222"
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/arts-stars/serie/4269363-20261223-emily-in-paris-doit-terminer-serie-imagine-plusieurs-scenarios?at_medium=display&at_campaign=149"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/23/darren-star-realisateur-et-scenariste-avec-emily-in-paris-je-voulais-imaginer-une-vie-ici-pour-un-personnage-mais-aussi-pour-moi-meme_6824905_4500055.html"
       }
      ]
     }
@@ -335,13 +307,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Votez pour le plus bel arbre de France",
-     "summary": "Platane, chêne, marronnier, séquoia… Treize arbres représentant les différentes régions de France sont en lice pour le concours de l'Arbre de l'année. Organisé depuis 2011 par le magazine « Terre sauvage » et l'Office national des forêts, ce concours met en valeur des arbres remarquables et les histoires qui les entourent. Une jolie façon de célébrer le patrimoine naturel de nos territoires.",
+     "title": "Ebola : le Kenya annonce la fin de sa première épidémie",
+     "summary": "Le Kenya a déclaré la fin de la première épidémie d'Ebola sur son sol. Au total, neuf cas ont été confirmés dans le pays, après le retour d'un Kényan qui vivait en République démocratique du Congo, et deux personnes sont mortes. Les autorités maintiennent une surveillance renforcée, de nouveaux cas pouvant encore être importés, mais la fin officielle de l'épidémie est une bonne nouvelle.",
      "perspective": "",
      "sources": [
       {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/diaporama/diaporama-4270897-images-platane-chene-marronnier-sequoia-lequel-arbres-elu-plus-beau-france?at_medium=display&at_campaign=149"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/23/ebola-le-kenya-declare-la-fin-de-la-premiere-epidemie-du-virus-sur-son-sol_6824870_3210.html"
       }
      ]
     }
