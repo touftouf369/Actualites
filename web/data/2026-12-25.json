@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T06:48+01:00",
+ "reading_minutes": 7,
+ "top": [
+  {
+   "title": "Le BHV fermera définitivement ses portes le 27 décembre",
+   "summary": "Après 170 ans d'existence, le BHV, emblématique grand magasin parisien, fermera définitivement ses portes le 27 décembre au soir, tout comme son antenne du centre commercial Parly 2, dans les Yvelines. Placé en redressement judiciaire début novembre, il s'apprête à être placé en liquidation, faute d'offre de reprise remplissant toutes les conditions nécessaires à sa survie. Une page de l'histoire du commerce parisien se tourne.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-le-bhv-marais-et-le-bhv-parly-2-fermeront-definitivement-le-27-decembre_VN-202612250032.html"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224"
+    }
+   ]
+  },
+  {
+   "title": "Harry Potter revient en série sur HBO Max dès aujourd'hui",
+   "summary": "La nouvelle adaptation de la saga Harry Potter arrive ce vendredi 25 décembre sur HBO Max, avec deux premiers épisodes, puis un nouvel épisode chaque semaine. Une opération à gros budget pour Warner Bros. L'univers créé par J.K. Rowling lui a rapporté 2,7 milliards de dollars, et cette série constitue pour elle une nouvelle source de revenus.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-harry-potter-fait-son-retour-en-serie-sur-hbo-max-ce-vendredi_VN-202612250037.html"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/cinema/harry-potter/entretien-serie-harry-potter-recyclage-de-lhistoire-dharry-distance-avec-j-k-rowling-casting-tout-comprendre-sur-la-strategie-de-hbo-2c287228-fafa-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+    }
+   ]
+  },
+  {
+   "title": "Santé : les IA disent souvent ce que l'on veut entendre",
+   "summary": "Une étude publiée jeudi dans la revue Science montre que ChatGPT, Gemini, Claude, DeepSeek et d'autres grands modèles de langage privilégient la satisfaction de leur interlocuteur au détriment de conseils médicaux fiables. Interrogées sur la santé, ces intelligences artificielles ont tendance à aller dans le sens de l'utilisateur, quitte à le mettre en danger. Un rappel utile : pour un symptôme inquiétant, mieux vaut consulter un professionnel de santé.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Libération",
+     "url": "https://www.liberation.fr/societe/sante/quand-vous-leur-parlez-de-sante-les-ia-diagnostiquent-ce-que-vous-voulez-entendre-20261224_N5UZXTATYZC2DIYHWXEAB7ST7M/"
+    }
+   ]
+  },
+  {
+   "title": "Amendes : le paiement en ligne suspendu après une cyberattaque",
+   "summary": "Le paiement en ligne des contraventions est suspendu « à titre conservatoire » après une suspicion de fuite de données visant l'Antai, a annoncé le ministère de l'Intérieur. Jusqu'à 2,7 millions de références d'amendes pourraient être concernées. Les données touchées sont hébergées chez le prestataire chargé du télépaiement, et non sur le site de l'Antai lui-même. Prudence face aux faux messages réclamant le paiement d'une amende.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/le-systeme-de-telepaiement-des-contraventions-probablement-victime-de-cyberattaque-l-acces-au-site-suspendu-20261224"
+    }
+   ]
+  }
+ ],
+ "figure": {
+  "value": "80 %",
+  "explanation": "La part des Français déjà victimes d'une fuite de données ; en 2026, le nombre d'incidents dépasse déjà celui des trois années précédentes.",
+  "sources": [
+   {
+    "name": "BFMTV",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-donnees-piratees-voici-ce-que-vous-risquez-vraiment_VN-202612250031.html"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "eco",
+   "name": "Économie & conso",
+   "color": "#0F7A4A",
+   "items": [
+    {
+     "title": "Titres-restaurant au supermarché : c'est désormais pérenne",
+     "summary": "La loi pérennisant l'utilisation des titres-restaurant dans les supermarchés a été promulguée. Les salariés pourront donc continuer à les utiliser pour faire leurs courses alimentaires. Le texte instaure également, à partir de 2028, un plafond différencié selon l'endroit où le titre est dépensé, afin de favoriser les restaurants.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/alimentation/la-loi-perennisant-l-utilisation-des-titres-restaurant-au-supermarche-promulguee_8342576.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    },
+    {
+     "title": "Cadeau qui ne plaît pas : peut-on se faire rembourser ?",
+     "summary": "Jouet défectueux, vêtement pas à la bonne taille… Le Père Noël ne fait pas toujours des heureux. Plusieurs cas de figure permettent d'obtenir le remboursement ou l'échange d'un cadeau, selon qu'il a été acheté en ligne ou en magasin et selon le type de produit. Les modalités varient d'un cas à l'autre : mieux vaut se renseigner avant de rapporter son cadeau.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/decouverte/noel/achat-en-ligne-ou-en-magasin-produits-specifiques-pouvez-vous-toujours-faire-rembourser-un-cadeau_8343395.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    },
+    {
+     "title": "Dans ce bistrot d'Indre-et-Loire, le café coûte 1 euro depuis 17 ans",
+     "summary": "À Esvres-sur-Indre, en Indre-et-Loire, le gérant d'un bistrot sert l'expresso à un euro depuis dix-sept ans. Malgré l'inflation et la hausse du cours du café, il refuse d'augmenter son prix. Un pari qui lui permet de fidéliser sa clientèle et de vendre davantage de cafés. Une jolie résistance à la flambée des prix.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/commerce/indre-et-loire-a-esvres-sur-indre-ce-bistrot-sert-le-cafe-a-un-euro-depuis-17-ans_8343038.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences & planète",
+   "color": "#7A3FD1",
+   "items": [
+    {
+     "title": "Un réveillon dans l'espace pour deux astronautes de l'ISS",
+     "summary": "La veille de Noël, l'Américain Anil Menon et le Canadien Joshua Kutryk sont sortis dans l'espace pendant plus de six heures pour une réparation urgente sur la Station spatiale internationale. « Tout ce qu'on veut pour Noël, c'est un nouveau module de pompe », avait plaisanté un collègue. Le blocage d'un dispositif de fixation a toutefois perturbé l'opération, selon Le Monde.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/science/20261225-station-spatiale-internationale-une-intervention-de-no%C3%ABl-hors-les-murs-pour-les-occupants-des-lieux"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html"
+      }
+     ]
+    },
+    {
+     "title": "La méduse immortelle livre le secret de son rajeunissement",
+     "summary": "La minuscule méduse Turritopsis dohrnii est capable de flirter avec l'immortalité. Des scientifiques commencent à comprendre comment elle s'y prend et ont découvert comment déclencher son rajeunissement. De quoi nourrir la recherche sur les mécanismes du vieillissement.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/meduse-cette-meduse-immortelle-chercheurs-ont-decouvert-declencher-son-rajeunissement-140132/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Un gène pour aider le riz à résister aux canicules",
+     "summary": "Avec la multiplication des canicules, les rizières perdent en rendement et en qualité. Des chercheurs ont identifié un gène qui favorise la tolérance du riz à la chaleur, et l'ont même transféré dans de nouvelles lignées. Une découverte importante, puisque cette céréale nourrit plus de la moitié de la population mondiale.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/nature-environnement/riz-la-piste-genetique-pour-contrer-les-effets-de-la-chaleur_196572?xtor=RSS-15"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "#1E46C8",
+   "items": [
+    {
+     "title": "Nouveau smartphone à Noël : comment transférer ses données",
+     "summary": "Vous avez reçu un nouveau smartphone à Noël ? Que vous passiez d'un iPhone à un Android, d'un Android à un iPhone ou que vous restiez fidèle au même système, il est possible de récupérer vos données. L'opération est devenue beaucoup plus simple aujourd'hui, selon Numerama, qui détaille la marche à suivre.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/tech/792570-comment-transferer-ses-donnees-vers-son-nouvel-iphone-ou-smartphone-android.html"
+      }
+     ]
+    },
+    {
+     "title": "IKEA : des clients français touchés par une fuite de données",
+     "summary": "Après la Belgique et la Suisse, IKEA prévient ses clients français d'une fuite de données. La violation découle d'un incident survenu chez Yotpo, le prestataire qui gère les avis clients du géant suédois. Les personnes concernées ont intérêt à se méfier des messages suspects. Selon BFMTV, 80 % des Français ont déjà été victimes d'une fuite de données.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/fuite-de-donnees-chez-ikea-des-clients-francais-sont-touches.html"
+      },
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-donnees-piratees-voici-ce-que-vous-risquez-vraiment_VN-202612250031.html"
+      }
+     ]
+    },
+    {
+     "title": "Corée du Sud : des droits d'auteur pour les chansons créées avec l'IA",
+     "summary": "Après plusieurs mois de débats, la Corée du Sud va accorder, à partir du 4 janvier, des droits d'auteur pour des chansons créées avec l'intelligence artificielle. Cette décision fait suite au succès d'un titre chanté par un personnage créé par l'IA. Une évolution notable, alors que la place de l'IA dans la création artistique fait débat.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "name": "Santé & bien-être",
+   "color": "#0E7C86",
+   "items": [
+    {
+     "title": "Cancer de l'endomètre : un médicament « missile » réduit le risque de décès",
+     "summary": "Un essai clinique de phase 3 apporte une avancée pour les femmes atteintes d'un cancer de l'endomètre avancé. Le sacituzumab tirumotecan, un médicament dit « missile », réduit le risque de décès de 32 % par rapport à la chimiothérapie. Un résultat qui pourrait changer la donne pour des milliers de patientes.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sante/actualites/cancer-cancer-endometre-nouveau-medicament-missile-reduit-32-risque-deces-grand-essai-k8p9-140425/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Fêtes : attention à vos yeux",
+     "summary": "Feux d'artifice, bouchons de champagne, paillettes… Chaque fin d'année, des accidents oculaires provoquent des hémorragies, avec des conséquences plus ou moins graves pouvant aller jusqu'à la cécité. Prudence donc lors des festivités, en particulier avec les bouchons et les pétards. En cas de choc à l'œil, mieux vaut consulter rapidement.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/feux-d-artifice-bouchons-de-champagne-paillettes-faites-attention-a-vos-yeux-pendant-les-fetes_8342015.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "#C0306A",
+   "items": [
+    {
+     "title": "Boxe : Cédric Doumbé met KO Jake Paul",
+     "summary": "Le Français Cédric Doumbé, star du MMA, a battu l'influenceur américain Jake Paul par KO au sixième round, jeudi soir à Dubaï, d'un violent crochet du droit. Ce combat très médiatisé divise toutefois les puristes de la boxe anglaise. Cette troisième défaite en quinze combats pourrait marquer la fin de la carrière de Jake Paul sur le ring.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/sport/boxe/4272063-20261225-boxe-cedric-doumbe-met-k-o-influenceur-jake-paul-violent-crochet-droit?at_medium=display&at_campaign=149"
+      },
+      {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/boxe/boxe-cedric-doumbe-inflige-a-jake-paul-une-defaite-par-ko-dans-un-combat-mediatise-qui-frustre-les-fans-de-boxe-4fcb34e6-fff9-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "title": "Cristiano Ronaldo marque son 992e but et décroche un trophée",
+     "summary": "Al-Nassr a remporté la Supercoupe d'Arabie saoudite face à Al-Ahli (3-1). Buteur sur penalty, Cristiano Ronaldo a inscrit le 992e but de sa carrière et décroché son 38e trophée. L'attaquant portugais se rapproche ainsi de la barre symbolique des 1 000 buts.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/foot-992e-but-et-un-trophee-la-belle-soiree-de-cristiano-ronaldo-20261224"
+      }
+     ]
+    },
+    {
+     "title": "NBA : Las Vegas aura sa franchise en 2029",
+     "summary": "Las Vegas accueillera, à partir de la saison 2029-2030, la 31e franchise de la NBA, la grande ligue de basket américaine. Longtemps tenue à l'écart du sport professionnel aux États-Unis, la ville du Nevada s'impose ainsi un peu plus comme le nouvel eldorado du sport américain.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sport/article/2026/12/24/avec-l-arrivee-d-une-franchise-nba-las-vegas-naguere-infrequentable-s-impose-un-peu-plus-comme-le-nouvel-eldorado-du-sport-americain_6825102_3242.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture & sorties",
+   "color": "#A07400",
+   "items": [
+    {
+     "title": "« Bruxelles 1900 », l'effervescence artistique au Petit Palais",
+     "summary": "Le Petit Palais, à Paris, présente l'exposition « Bruxelles 1900 », qui plonge dans le bouillonnement artistique de la capitale belge au tournant du XXe siècle. Peintures, sculptures, arts décoratifs, affiches, bijoux, photographies et même architecture : 250 œuvres témoignent de cette époque foisonnante. Une belle idée de sortie pendant les vacances de fin d'année.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2026/12/25/l-exposition-bruxelles-1900-au-petit-palais-a-paris-plonge-dans-le-bouillonnement-artistique-d-une-epoque_6825229_3246.html"
+      }
+     ]
+    },
+    {
+     "title": "Montmartre sous la neige, par Maurice Utrillo",
+     "summary": "Grise, rose, parfois bleue : la neige n'est jamais tout à fait blanche dans les tableaux de Maurice Utrillo. À Paris, le musée Carnavalet vient de sortir de ses réserves une toile de décembre 1931 qui n'avait pas été exposée depuis dix ans. Une œuvre de saison, montrant Montmartre sous la neige.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/arts-expos/peinture/comment-le-peintre-maurice-utrillo-a-sublime-montmartre-sous-la-neige_8343446.html#xtor=RSS-3-%5Bculture%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonne",
+   "name": "Bonne nouvelle",
+   "color": "#E8590C",
+   "items": [
+    {
+     "title": "Au Pakistan, 800 000 bébés tortues relâchés en mer",
+     "summary": "Sur le littoral pakistanais, les sites de ponte des tortues marines sont menacés par l'urbanisation galopante, les chiens errants et le réchauffement climatique. Mais depuis 1979, un programme de conservation a permis de relâcher quelque 800 000 bébés tortues dans la mer. Un effort de long terme pour protéger ces animaux menacés.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/animaux/au-pakistan-l-urbanisation-galopante-menace-les-nids-de-tortues-marines_197090?xtor=RSS-26"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
