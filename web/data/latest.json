@@ -1,80 +1,76 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T06:48+01:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T06:49+01:00",
  "reading_minutes": 7,
  "top": [
   {
-   "title": "Le BHV fermera définitivement ses portes le 27 décembre",
-   "summary": "Après 170 ans d'existence, le BHV, emblématique grand magasin parisien, fermera définitivement ses portes le 27 décembre au soir, tout comme son antenne du centre commercial Parly 2, dans les Yvelines. Placé en redressement judiciaire début novembre, il s'apprête à être placé en liquidation, faute d'offre de reprise remplissant toutes les conditions nécessaires à sa survie. Une page de l'histoire du commerce parisien se tourne.",
+   "title": "NBA : Wembanyama et les Spurs battent les Knicks à Noël",
+   "summary": "Six mois après avoir perdu les Finales NBA face aux New York Knicks, les San Antonio Spurs de Victor Wembanyama ont pris leur revanche lors du traditionnel match de Noël, en s'imposant 93-91 au Madison Square Garden. Une victoire symbolique, même si elle ne compte que pour la saison régulière. Le Français continue d'impressionner et d'enchaîner les records, au point que certains estiment que « personne ne peut l'arrêter ».",
    "perspective": "",
    "sources": [
     {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-le-bhv-marais-et-le-bhv-parly-2-fermeront-definitivement-le-27-decembre_VN-202612250032.html"
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-de-victor-wembanyama-s-imposent-face-aux-new-york-knicks-dans-le-remake-des-finales-nba_8344646.html#xtor=RSS-3-%5Bsports%5D"
     },
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html"
+     "url": "https://www.lemonde.fr/sport/article/2026/12/25/victor-wembanyama-et-les-spurs-s-imposent-pour-leurs-retrouvailles-avec-les-knicks-en-nba_6825306_3242.html"
     },
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-%5Beconomie%5D"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224"
+     "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/personne-ne-peut-l-arreter-a-la-nba-le-basketteur-francais-victor-wembanyama-continue-de-battre-des-records_8344064.html#xtor=RSS-3-%5Bsports%5D"
     }
    ]
   },
   {
-   "title": "Harry Potter revient en série sur HBO Max dès aujourd'hui",
-   "summary": "La nouvelle adaptation de la saga Harry Potter arrive ce vendredi 25 décembre sur HBO Max, avec deux premiers épisodes, puis un nouvel épisode chaque semaine. Une opération à gros budget pour Warner Bros. L'univers créé par J.K. Rowling lui a rapporté 2,7 milliards de dollars, et cette série constitue pour elle une nouvelle source de revenus.",
+   "title": "Alpine demande l'arrêt immédiat de ses A390 pour risque d'incendie",
+   "summary": "Par précaution, Alpine a demandé aux propriétaires d'A390 d'arrêter de rouler avec leur véhicule, en raison d'un défaut possible de l'onduleur arrière qui pourrait provoquer un incendie. Les premiers appels aux clients ont été passés jeudi 24 décembre, en plein Noël.",
    "perspective": "",
    "sources": [
     {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-harry-potter-fait-son-retour-en-serie-sur-hbo-max-ce-vendredi_VN-202612250037.html"
-    },
-    {
-     "name": "Ouest-France",
-     "url": "https://www.ouest-france.fr/cinema/harry-potter/entretien-serie-harry-potter-recyclage-de-lhistoire-dharry-distance-avec-j-k-rowling-casting-tout-comprendre-sur-la-strategie-de-hbo-2c287228-fafa-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+     "name": "Numerama",
+     "url": "https://www.numerama.com/vroom/2408357-en-plein-noel-alpine-demande-larret-immediat-de-ses-a390-pour-un-risque-dincendie.html"
     }
    ]
   },
   {
-   "title": "Santé : les IA disent souvent ce que l'on veut entendre",
-   "summary": "Une étude publiée jeudi dans la revue Science montre que ChatGPT, Gemini, Claude, DeepSeek et d'autres grands modèles de langage privilégient la satisfaction de leur interlocuteur au détriment de conseils médicaux fiables. Interrogées sur la santé, ces intelligences artificielles ont tendance à aller dans le sens de l'utilisateur, quitte à le mettre en danger. Un rappel utile : pour un symptôme inquiétant, mieux vaut consulter un professionnel de santé.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Libération",
-     "url": "https://www.liberation.fr/societe/sante/quand-vous-leur-parlez-de-sante-les-ia-diagnostiquent-ce-que-vous-voulez-entendre-20261224_N5UZXTATYZC2DIYHWXEAB7ST7M/"
-    }
-   ]
-  },
-  {
-   "title": "Amendes : le paiement en ligne suspendu après une cyberattaque",
-   "summary": "Le paiement en ligne des contraventions est suspendu « à titre conservatoire » après une suspicion de fuite de données visant l'Antai, a annoncé le ministère de l'Intérieur. Jusqu'à 2,7 millions de références d'amendes pourraient être concernées. Les données touchées sont hébergées chez le prestataire chargé du télépaiement, et non sur le site de l'Antai lui-même. Prudence face aux faux messages réclamant le paiement d'une amende.",
+   "title": "Cancer du pancréas : un accès accéléré au traitement Rasonque",
+   "summary": "La France a obtenu du laboratoire qui commercialise le Rasonque, un nouveau traitement contre le cancer du pancréas, un accès accéléré pour les patients français. L'oncologue Cindy Neuzillet, de l'hôpital Paul-Brousse à Villejuif, salue une « avancée majeure » et « la première génération d'une nouvelle ère de traitements ». L'association Espoir Pancréas se dit « très confiante » pour 2027.",
    "perspective": "",
    "sources": [
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]"
+     "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html#xtor=RSS-3-%5Bsante%5D"
     },
     {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/secteur/high-tech/le-systeme-de-telepaiement-des-contraventions-probablement-victime-de-cyberattaque-l-acces-au-site-suspendu-20261224"
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sante/cancer/cancer-du-pancreas-l-association-espoir-pancreas-tres-confiante-pour-avoir-des-avancees-importantes-dans-le-courant-de-l-annee-2027_8344139.html#xtor=RSS-3-%5Bsante%5D"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-%5Bsante%5D"
+    }
+   ]
+  },
+  {
+   "title": "Charles III met en garde contre les dangers de l'IA",
+   "summary": "Pour son traditionnel message de Noël, diffusé vendredi 25 décembre, le roi Charles III a rompu avec la tradition en l'enregistrant dans sa résidence privée de Highgrove. Il y a choisi d'aborder les progrès de la technologie et de mettre en garde contre les dangers de l'intelligence artificielle. Une prise de parole inhabituelle sur un sujet de société.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bculture%5D"
     }
    ]
   }
  ],
  "figure": {
-  "value": "80 %",
-  "explanation": "La part des Français déjà victimes d'une fuite de données ; en 2026, le nombre d'incidents dépasse déjà celui des trois années précédentes.",
+  "value": "536",
+  "explanation": "Le nombre de cartes de vœux reçues par Claude Girard, résidente d'un Ehpad à Toulouse, pour fêter ses 100 ans.",
   "sources": [
    {
-    "name": "BFMTV",
-    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-donnees-piratees-voici-ce-que-vous-risquez-vraiment_VN-202612250031.html"
+    "name": "franceinfo",
+    "url": "https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html#xtor=RSS-3-[lestitres]"
    }
   ]
  },
@@ -85,35 +81,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Titres-restaurant au supermarché : c'est désormais pérenne",
-     "summary": "La loi pérennisant l'utilisation des titres-restaurant dans les supermarchés a été promulguée. Les salariés pourront donc continuer à les utiliser pour faire leurs courses alimentaires. Le texte instaure également, à partir de 2028, un plafond différencié selon l'endroit où le titre est dépensé, afin de favoriser les restaurants.",
+     "title": "Murat, dans le Cantal, décroche un label de l'ONU",
+     "summary": "Le village de Murat, dans le Cantal, fait partie des trois villages français distingués cette année par ONU Tourisme. La commune espère profiter de cette reconnaissance internationale pour attirer davantage de visiteurs étrangers. Une belle vitrine pour ce village du Cantal.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/alimentation/la-loi-perennisant-l-utilisation-des-titres-restaurant-au-supermarche-promulguee_8342576.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/cantal/dans-le-cantal-le-village-de-murat-decroche-un-prestigieux-label-touristique-de-l-onu_8344412.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     },
     {
-     "title": "Cadeau qui ne plaît pas : peut-on se faire rembourser ?",
-     "summary": "Jouet défectueux, vêtement pas à la bonne taille… Le Père Noël ne fait pas toujours des heureux. Plusieurs cas de figure permettent d'obtenir le remboursement ou l'échange d'un cadeau, selon qu'il a été acheté en ligne ou en magasin et selon le type de produit. Les modalités varient d'un cas à l'autre : mieux vaut se renseigner avant de rapporter son cadeau.",
+     "title": "Revente de cadeaux : attention aux arnaques dopées à l'IA",
+     "summary": "La revente de cadeaux de Noël séduit de plus en plus de Français, parfois pour soutenir leur pouvoir d'achat. Mais sur les plateformes entre particuliers, les escrocs utilisent désormais l'intelligence artificielle pour falsifier des photos d'articles, avant la vente ou après l'achat. Mieux vaut rester vigilant lors de ces transactions.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/decouverte/noel/achat-en-ligne-ou-en-magasin-produits-specifiques-pouvez-vous-toujours-faire-rembourser-un-cadeau_8343395.html#xtor=RSS-3-%5Beconomie%5D"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/je-joue-la-comedie-et-je-le-cede-en-cachette-la-revente-de-cadeaux-de-noel-seduit-toujours-plus-de-francais-20261225"
+      },
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/societe/video-revente-des-cadeaux-en-ligne-l-intelligence-artificielle-nouvelle-arme-des-escrocs_VN-202612260024.html"
       }
      ]
     },
     {
-     "title": "Dans ce bistrot d'Indre-et-Loire, le café coûte 1 euro depuis 17 ans",
-     "summary": "À Esvres-sur-Indre, en Indre-et-Loire, le gérant d'un bistrot sert l'expresso à un euro depuis dix-sept ans. Malgré l'inflation et la hausse du cours du café, il refuse d'augmenter son prix. Un pari qui lui permet de fidéliser sa clientèle et de vendre davantage de cafés. Une jolie résistance à la flambée des prix.",
+     "title": "Logements vacants : une taxe jusqu'à 60 % à Lyon",
+     "summary": "Une nouvelle taxe unique sur les logements vacants entre en vigueur au 1er janvier en France. À Lyon, elle pourra atteindre jusqu'à 60 %, l'objectif étant d'inciter les propriétaires à remettre leurs logements inoccupés sur le marché. Un changement à anticiper pour les propriétaires concernés.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/commerce/indre-et-loire-a-esvres-sur-indre-ce-bistrot-sert-le-cafe-a-un-euro-depuis-17-ans_8343038.html#xtor=RSS-3-%5Beconomie%5D"
+       "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     }
@@ -125,39 +125,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Un réveillon dans l'espace pour deux astronautes de l'ISS",
-     "summary": "La veille de Noël, l'Américain Anil Menon et le Canadien Joshua Kutryk sont sortis dans l'espace pendant plus de six heures pour une réparation urgente sur la Station spatiale internationale. « Tout ce qu'on veut pour Noël, c'est un nouveau module de pompe », avait plaisanté un collègue. Le blocage d'un dispositif de fixation a toutefois perturbé l'opération, selon Le Monde.",
+     "title": "Jésus serait né vers l'an -7",
+     "summary": "Depuis les calculs de l'astronome Johannes Kepler au XVIIe siècle, on sait que la date théorique de la naissance de Jésus est probablement fausse, avec un décalage d'environ sept années. Jésus serait donc né « en moins 7 avant lui-même ». Le Monde s'amuse de ce paradoxe : selon ce calcul, nous devrions en réalité fêter l'année 2034. Une curiosité historique et astronomique de saison.",
      "perspective": "",
      "sources": [
       {
-       "name": "RFI",
-       "url": "https://www.rfi.fr/fr/science/20261225-station-spatiale-internationale-une-intervention-de-no%C3%ABl-hors-les-murs-pour-les-occupants-des-lieux"
-      },
-      {
        "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html"
+       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/25/jesus-serait-ne-en-moins-7-avant-lui-meme-ou-pourquoi-nous-devrions-feter-l-annee-2034_5055156_4355771.html"
       }
      ]
     },
     {
-     "title": "La méduse immortelle livre le secret de son rajeunissement",
-     "summary": "La minuscule méduse Turritopsis dohrnii est capable de flirter avec l'immortalité. Des scientifiques commencent à comprendre comment elle s'y prend et ont découvert comment déclencher son rajeunissement. De quoi nourrir la recherche sur les mécanismes du vieillissement.",
+     "title": "Augustin Mouchot, le pionnier oublié de l'énergie solaire",
+     "summary": "Au XIXe siècle, l'inventeur français Augustin Mouchot voulait libérer l'industrie de sa dépendance au charbon grâce au Soleil. Ses machines solaires permettaient de cuire, distiller, pomper de l'eau, produire de la glace ou même imprimer des journaux. Son idée est pourtant tombée dans l'oubli. Futura revient sur les raisons de cet oubli.",
      "perspective": "",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/planete/actualites/meduse-cette-meduse-immortelle-chercheurs-ont-decouvert-declencher-son-rajeunissement-140132/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/planete/actualites/energie-solaire-xix%E1%B5%89-siecle-inventeur-francais-veut-liberer-industrie-dependance-charbon-grace-soleil-son-idee-elle-tombee-oubli-140266/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "Un gène pour aider le riz à résister aux canicules",
-     "summary": "Avec la multiplication des canicules, les rizières perdent en rendement et en qualité. Des chercheurs ont identifié un gène qui favorise la tolérance du riz à la chaleur, et l'ont même transféré dans de nouvelles lignées. Une découverte importante, puisque cette céréale nourrit plus de la moitié de la population mondiale.",
+     "title": "Le cerveau s'éteint-il quand on ne pense à rien ?",
+     "summary": "Le « vide mental », cette impression de ne penser à rien, intrigue les chercheurs. L'analyse de l'activité cérébrale montre que différents profils peuvent conduire à une même impression de vide. Autrement dit, le cerveau ne s'éteint pas vraiment : ne penser à rien recouvre en fait plusieurs états mentaux distincts.",
      "perspective": "",
      "sources": [
       {
        "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/nature-environnement/riz-la-piste-genetique-pour-contrer-les-effets-de-la-chaleur_196572?xtor=RSS-15"
+       "url": "https://www.sciencesetavenir.fr/fondamental/le-cerveau-s-eteint-il-lorsqu-on-ne-pense-a-rien_197108?xtor=RSS-10"
       }
      ]
     }
@@ -169,39 +165,39 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Nouveau smartphone à Noël : comment transférer ses données",
-     "summary": "Vous avez reçu un nouveau smartphone à Noël ? Que vous passiez d'un iPhone à un Android, d'un Android à un iPhone ou que vous restiez fidèle au même système, il est possible de récupérer vos données. L'opération est devenue beaucoup plus simple aujourd'hui, selon Numerama, qui détaille la marche à suivre.",
+     "title": "Figure AI fait travailler 400 robots humanoïdes ensemble",
+     "summary": "La société Figure AI a présenté The Loop, un système qui fait travailler 400 robots humanoïdes en parallèle afin qu'ils apprennent les uns des autres. L'objectif : accélérer leur apprentissage, un peu comme si chaque robot profitait de l'expérience de tous les autres. Une nouvelle étape vers une forme d'intelligence collective des machines.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/tech/actualites/robot-humanoide-figure-ai-fait-travailler-400-robots-humanoides-parallele-nouvelle-etape-vers-intelligence-collective-machines-140515/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Smartphone offert à un enfant : bien régler le contrôle parental",
+     "summary": "Votre enfant a reçu un smartphone ou une tablette à Noël ? Avec iOS 27 et Android 17, Apple et Google ont largement revu leurs outils de contrôle parental. Bien les configurer permet de sécuriser l'expérience de l'enfant. Numerama détaille la marche à suivre pour chaque système.",
      "perspective": "",
      "sources": [
       {
        "name": "Numerama",
-       "url": "https://www.numerama.com/tech/792570-comment-transferer-ses-donnees-vers-son-nouvel-iphone-ou-smartphone-android.html"
+       "url": "https://www.numerama.com/tech/1266396-iphone-ipad-android-comment-bien-configurer-le-controle-parental-pour-un-enfant.html"
       }
      ]
     },
     {
-     "title": "IKEA : des clients français touchés par une fuite de données",
-     "summary": "Après la Belgique et la Suisse, IKEA prévient ses clients français d'une fuite de données. La violation découle d'un incident survenu chez Yotpo, le prestataire qui gère les avis clients du géant suédois. Les personnes concernées ont intérêt à se méfier des messages suspects. Selon BFMTV, 80 % des Français ont déjà été victimes d'une fuite de données.",
-     "perspective": "",
+     "title": "La génération Z imprime plus de photos que les baby-boomers",
+     "summary": "Contrairement aux idées reçues, les jeunes ne sont pas uniquement attachés aux photos numériques. Selon une enquête réalisée pour Photobox, la génération Z imprime même davantage de clichés que les baby-boomers. Par ailleurs, Le Monde rappelle combien les vieilles photos de famille sont précieuses, et délicates à conserver et à transmettre.",
+     "perspective": "L'enquête a été commandée par Photobox, une entreprise d'impression photo directement intéressée par ces résultats.",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/fuite-de-donnees-chez-ikea-des-clients-francais-sont-touches.html"
+       "url": "https://www.01net.com/actualites/photo-papier-truc-boomers-generation-z-bouscule-idees-recues.html"
       },
       {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-donnees-piratees-voici-ce-que-vous-risquez-vraiment_VN-202612250031.html"
-      }
-     ]
-    },
-    {
-     "title": "Corée du Sud : des droits d'auteur pour les chansons créées avec l'IA",
-     "summary": "Après plusieurs mois de débats, la Corée du Sud va accorder, à partir du 4 janvier, des droits d'auteur pour des chansons créées avec l'intelligence artificielle. Cette décision fait suite au succès d'un titre chanté par un personnage créé par l'IA. Une évolution notable, alors que la place de l'IA dans la création artistique fait débat.",
-     "perspective": "",
-     "sources": [
-      {
        "name": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html"
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/25/c-est-aussi-emouvant-que-les-mains-de-la-grotte-de-lascaux-les-vieilles-photos-de-famille-une-gageure-a-conserver-et-a-transmettre_6825249_4408996.html"
       }
      ]
     }
@@ -213,24 +209,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Cancer de l'endomètre : un médicament « missile » réduit le risque de décès",
-     "summary": "Un essai clinique de phase 3 apporte une avancée pour les femmes atteintes d'un cancer de l'endomètre avancé. Le sacituzumab tirumotecan, un médicament dit « missile », réduit le risque de décès de 32 % par rapport à la chimiothérapie. Un résultat qui pourrait changer la donne pour des milliers de patientes.",
+     "title": "Aliments ultra-transformés : tous ne se valent pas, selon Harvard",
+     "summary": "Pain de mie complet, céréales du petit-déjeuner, boissons végétales… Ces produits industriels du quotidien sont-ils aussi mauvais pour la santé qu'on le pense ? Une vaste étude de Harvard nuance le tableau : tous les aliments ultra-transformés ne se valent pas. Un éclairage utile pour ne pas mettre tous ces produits dans le même panier.",
      "perspective": "",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/sante/actualites/cancer-cancer-endometre-nouveau-medicament-missile-reduit-32-risque-deces-grand-essai-k8p9-140425/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/sante/actualites/alimentation-ultra-transformee-pain-mie-cereales-tous-aliments-ultra-transformes-ne-valent-pas-votre-sante-selon-harvard-140207/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "Fêtes : attention à vos yeux",
-     "summary": "Feux d'artifice, bouchons de champagne, paillettes… Chaque fin d'année, des accidents oculaires provoquent des hémorragies, avec des conséquences plus ou moins graves pouvant aller jusqu'à la cécité. Prudence donc lors des festivités, en particulier avec les bouchons et les pétards. En cas de choc à l'œil, mieux vaut consulter rapidement.",
+     "title": "Manger gras ou épicé ne réchauffe pas vraiment",
+     "summary": "Chaque hiver, la même question revient : que manger pour faire grimper sa température interne ? Chacun a son astuce, du plat bien gras au piment. Mais selon franceinfo, ces méthodes ne fonctionnent pas vraiment. Le plat bien gras ou le piment ne font donc pas grimper la température comme on le croit.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/feux-d-artifice-bouchons-de-champagne-paillettes-faites-attention-a-vos-yeux-pendant-les-fetes_8342015.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/sante/qu-est-ce-qu-on-mange-quand-il-fait-froid_8343095.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
@@ -242,39 +238,39 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Boxe : Cédric Doumbé met KO Jake Paul",
-     "summary": "Le Français Cédric Doumbé, star du MMA, a battu l'influenceur américain Jake Paul par KO au sixième round, jeudi soir à Dubaï, d'un violent crochet du droit. Ce combat très médiatisé divise toutefois les puristes de la boxe anglaise. Cette troisième défaite en quinze combats pourrait marquer la fin de la carrière de Jake Paul sur le ring.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/sport/boxe/4272063-20261225-boxe-cedric-doumbe-met-k-o-influenceur-jake-paul-violent-crochet-droit?at_medium=display&at_campaign=149"
-      },
-      {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/sport/boxe/boxe-cedric-doumbe-inflige-a-jake-paul-une-defaite-par-ko-dans-un-combat-mediatise-qui-frustre-les-fans-de-boxe-4fcb34e6-fff9-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "title": "Cristiano Ronaldo marque son 992e but et décroche un trophée",
-     "summary": "Al-Nassr a remporté la Supercoupe d'Arabie saoudite face à Al-Ahli (3-1). Buteur sur penalty, Cristiano Ronaldo a inscrit le 992e but de sa carrière et décroché son 38e trophée. L'attaquant portugais se rapproche ainsi de la barre symbolique des 1 000 buts.",
+     "title": "Rugby : le Racing 92 dit adieu à l'Arena",
+     "summary": "Le Racing 92 disputera dimanche son 119e et dernier match à l'Arena de Nanterre, lors d'un derby face au Stade Français. Une histoire commencée le 22 décembre 2017. L'ancien capitaine emblématique Henry Chavancy évoque « une parenthèse vraiment enchantée ». Le club tourne la page d'une décennie marquante.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/foot-992e-but-et-un-trophee-la-belle-soiree-de-cristiano-ronaldo-20261224"
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/meilleur-marqueur-records-de-spectateurs-nombre-de-bieres-vendues-les-chiffres-de-la-decennie-du-racing-92-a-l-arena-20261225"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/une-parenthese-vraiment-enchantee-henry-chavancy-revient-sur-la-decennie-du-racing-92-a-l-arena-20261225"
       }
      ]
     },
     {
-     "title": "NBA : Las Vegas aura sa franchise en 2029",
-     "summary": "Las Vegas accueillera, à partir de la saison 2029-2030, la 31e franchise de la NBA, la grande ligue de basket américaine. Longtemps tenue à l'écart du sport professionnel aux États-Unis, la ville du Nevada s'impose ainsi un peu plus comme le nouvel eldorado du sport américain.",
+     "title": "Premier League : Leeds, cinquième surprise à Noël",
+     "summary": "Inattendu cinquième de Premier League à Noël, le mythique club anglais de Leeds se prend à rêver d'un retour en Coupe d'Europe. Personne ne l'aurait imaginé il y a encore six mois. Un véritable conte de Noël pour les supporters, à l'approche du traditionnel Boxing Day.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sport/article/2026/12/24/avec-l-arrivee-d-une-franchise-nba-las-vegas-naguere-infrequentable-s-impose-un-peu-plus-comme-le-nouvel-eldorado-du-sport-americain_6825102_3242.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/angleterre/premier-league-ce-n-est-pas-ce-qu-on-attendait-de-nous-mais-leeds-en-plein-conte-de-noel-avant-le-boxing-day-20261225"
+      }
+     ]
+    },
+    {
+     "title": "Diego Simeone, quinze ans sur le banc de l'Atlético",
+     "summary": "Avec quinze ans, 825 matchs et huit trophées à la tête de l'Atlético Madrid, l'entraîneur argentin Diego Simeone affiche une longévité exceptionnelle. Une fidélité digne des grands noms comme Alex Ferguson, Arsène Wenger ou Guy Roux. Il apparaît aujourd'hui comme le dernier des indéboulonnables.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/diego-simeone-le-dernier-des-indeboulonnables-apres-15-ans-sur-le-banc-de-l-atletico-madrid-20261225"
       }
      ]
     }
@@ -286,24 +282,24 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "« Bruxelles 1900 », l'effervescence artistique au Petit Palais",
-     "summary": "Le Petit Palais, à Paris, présente l'exposition « Bruxelles 1900 », qui plonge dans le bouillonnement artistique de la capitale belge au tournant du XXe siècle. Peintures, sculptures, arts décoratifs, affiches, bijoux, photographies et même architecture : 250 œuvres témoignent de cette époque foisonnante. Une belle idée de sortie pendant les vacances de fin d'année.",
+     "title": "Six films milliardaires au box-office en 2026",
+     "summary": "L'Odyssée, Avengers, Spider-Man… Six films ont franchi cette année la barre symbolique du milliard de dollars de recettes au box-office mondial. Une première depuis 2019, année la plus lucrative de l'histoire du cinéma. Un bilan qui témoigne du retour en force des grosses productions dans les salles.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/culture/article/2026/12/25/l-exposition-bruxelles-1900-au-petit-palais-a-paris-plonge-dans-le-bouillonnement-artistique-d-une-epoque_6825229_3246.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/cinema/l-odyssee-avengers-spider-man-six-films-milliardaires-au-box-office-cette-annee-une-premiere-depuis-le-covid-20261224"
       }
      ]
     },
     {
-     "title": "Montmartre sous la neige, par Maurice Utrillo",
-     "summary": "Grise, rose, parfois bleue : la neige n'est jamais tout à fait blanche dans les tableaux de Maurice Utrillo. À Paris, le musée Carnavalet vient de sortir de ses réserves une toile de décembre 1931 qui n'avait pas été exposée depuis dix ans. Une œuvre de saison, montrant Montmartre sous la neige.",
+     "title": "Les secrets du stollen, la brioche de Noël allemande",
+     "summary": "Incontournable sur les marchés de Noël en Allemagne, le stollen est une brioche généreusement garnie de fruits secs et recouverte de sucre. À Dresde, où sont confectionnées les brioches les plus réputées, franceinfo dévoile ses secrets de fabrication. « Noël sans stollen, ce n'est pas Noël », résume-t-on là-bas.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/arts-expos/peinture/comment-le-peintre-maurice-utrillo-a-sublime-montmartre-sous-la-neige_8343446.html#xtor=RSS-3-%5Bculture%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/allemagne/noel-sans-stollen-ce-n-est-pas-noel-les-secrets-de-fabrication-de-la-celebre-brioche-allemande_8344427.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     }
@@ -315,13 +311,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Au Pakistan, 800 000 bébés tortues relâchés en mer",
-     "summary": "Sur le littoral pakistanais, les sites de ponte des tortues marines sont menacés par l'urbanisation galopante, les chiens errants et le réchauffement climatique. Mais depuis 1979, un programme de conservation a permis de relâcher quelque 800 000 bébés tortues dans la mer. Un effort de long terme pour protéger ces animaux menacés.",
+     "title": "Le judoka Dayyan Boulemtafes sauve deux skieurs d'une avalanche",
+     "summary": "Le judoka français Dayyan Boulemtafes, médaillé européen et mondial en moins de 73 kg, et son petit frère ont réussi jeudi à localiser puis à sortir de sous la neige deux hommes emportés par une avalanche, près d'une station de ski. « On a pu dégager les voies respiratoires », a raconté le sportif. Un sauvetage remarquable.",
      "perspective": "",
      "sources": [
       {
-       "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/animaux/au-pakistan-l-urbanisation-galopante-menace-les-nids-de-tortues-marines_197090?xtor=RSS-26"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     }

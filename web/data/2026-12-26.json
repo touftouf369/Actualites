@@ -1,0 +1,327 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T06:49+01:00",
+ "reading_minutes": 7,
+ "top": [
+  {
+   "title": "NBA : Wembanyama et les Spurs battent les Knicks à Noël",
+   "summary": "Six mois après avoir perdu les Finales NBA face aux New York Knicks, les San Antonio Spurs de Victor Wembanyama ont pris leur revanche lors du traditionnel match de Noël, en s'imposant 93-91 au Madison Square Garden. Une victoire symbolique, même si elle ne compte que pour la saison régulière. Le Français continue d'impressionner et d'enchaîner les records, au point que certains estiment que « personne ne peut l'arrêter ».",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-de-victor-wembanyama-s-imposent-face-aux-new-york-knicks-dans-le-remake-des-finales-nba_8344646.html#xtor=RSS-3-%5Bsports%5D"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sport/article/2026/12/25/victor-wembanyama-et-les-spurs-s-imposent-pour-leurs-retrouvailles-avec-les-knicks-en-nba_6825306_3242.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/personne-ne-peut-l-arreter-a-la-nba-le-basketteur-francais-victor-wembanyama-continue-de-battre-des-records_8344064.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "title": "Alpine demande l'arrêt immédiat de ses A390 pour risque d'incendie",
+   "summary": "Par précaution, Alpine a demandé aux propriétaires d'A390 d'arrêter de rouler avec leur véhicule, en raison d'un défaut possible de l'onduleur arrière qui pourrait provoquer un incendie. Les premiers appels aux clients ont été passés jeudi 24 décembre, en plein Noël.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Numerama",
+     "url": "https://www.numerama.com/vroom/2408357-en-plein-noel-alpine-demande-larret-immediat-de-ses-a390-pour-un-risque-dincendie.html"
+    }
+   ]
+  },
+  {
+   "title": "Cancer du pancréas : un accès accéléré au traitement Rasonque",
+   "summary": "La France a obtenu du laboratoire qui commercialise le Rasonque, un nouveau traitement contre le cancer du pancréas, un accès accéléré pour les patients français. L'oncologue Cindy Neuzillet, de l'hôpital Paul-Brousse à Villejuif, salue une « avancée majeure » et « la première génération d'une nouvelle ère de traitements ». L'association Espoir Pancréas se dit « très confiante » pour 2027.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html#xtor=RSS-3-%5Bsante%5D"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sante/cancer/cancer-du-pancreas-l-association-espoir-pancreas-tres-confiante-pour-avoir-des-avancees-importantes-dans-le-courant-de-l-annee-2027_8344139.html#xtor=RSS-3-%5Bsante%5D"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-%5Bsante%5D"
+    }
+   ]
+  },
+  {
+   "title": "Charles III met en garde contre les dangers de l'IA",
+   "summary": "Pour son traditionnel message de Noël, diffusé vendredi 25 décembre, le roi Charles III a rompu avec la tradition en l'enregistrant dans sa résidence privée de Highgrove. Il y a choisi d'aborder les progrès de la technologie et de mettre en garde contre les dangers de l'intelligence artificielle. Une prise de parole inhabituelle sur un sujet de société.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bculture%5D"
+    }
+   ]
+  }
+ ],
+ "figure": {
+  "value": "536",
+  "explanation": "Le nombre de cartes de vœux reçues par Claude Girard, résidente d'un Ehpad à Toulouse, pour fêter ses 100 ans.",
+  "sources": [
+   {
+    "name": "franceinfo",
+    "url": "https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html#xtor=RSS-3-[lestitres]"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "eco",
+   "name": "Économie & conso",
+   "color": "#0F7A4A",
+   "items": [
+    {
+     "title": "Murat, dans le Cantal, décroche un label de l'ONU",
+     "summary": "Le village de Murat, dans le Cantal, fait partie des trois villages français distingués cette année par ONU Tourisme. La commune espère profiter de cette reconnaissance internationale pour attirer davantage de visiteurs étrangers. Une belle vitrine pour ce village du Cantal.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/cantal/dans-le-cantal-le-village-de-murat-decroche-un-prestigieux-label-touristique-de-l-onu_8344412.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    },
+    {
+     "title": "Revente de cadeaux : attention aux arnaques dopées à l'IA",
+     "summary": "La revente de cadeaux de Noël séduit de plus en plus de Français, parfois pour soutenir leur pouvoir d'achat. Mais sur les plateformes entre particuliers, les escrocs utilisent désormais l'intelligence artificielle pour falsifier des photos d'articles, avant la vente ou après l'achat. Mieux vaut rester vigilant lors de ces transactions.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/je-joue-la-comedie-et-je-le-cede-en-cachette-la-revente-de-cadeaux-de-noel-seduit-toujours-plus-de-francais-20261225"
+      },
+      {
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/societe/video-revente-des-cadeaux-en-ligne-l-intelligence-artificielle-nouvelle-arme-des-escrocs_VN-202612260024.html"
+      }
+     ]
+    },
+    {
+     "title": "Logements vacants : une taxe jusqu'à 60 % à Lyon",
+     "summary": "Une nouvelle taxe unique sur les logements vacants entre en vigueur au 1er janvier en France. À Lyon, elle pourra atteindre jusqu'à 60 %, l'objectif étant d'inciter les propriétaires à remettre leurs logements inoccupés sur le marché. Un changement à anticiper pour les propriétaires concernés.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences & planète",
+   "color": "#7A3FD1",
+   "items": [
+    {
+     "title": "Jésus serait né vers l'an -7",
+     "summary": "Depuis les calculs de l'astronome Johannes Kepler au XVIIe siècle, on sait que la date théorique de la naissance de Jésus est probablement fausse, avec un décalage d'environ sept années. Jésus serait donc né « en moins 7 avant lui-même ». Le Monde s'amuse de ce paradoxe : selon ce calcul, nous devrions en réalité fêter l'année 2034. Une curiosité historique et astronomique de saison.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/25/jesus-serait-ne-en-moins-7-avant-lui-meme-ou-pourquoi-nous-devrions-feter-l-annee-2034_5055156_4355771.html"
+      }
+     ]
+    },
+    {
+     "title": "Augustin Mouchot, le pionnier oublié de l'énergie solaire",
+     "summary": "Au XIXe siècle, l'inventeur français Augustin Mouchot voulait libérer l'industrie de sa dépendance au charbon grâce au Soleil. Ses machines solaires permettaient de cuire, distiller, pomper de l'eau, produire de la glace ou même imprimer des journaux. Son idée est pourtant tombée dans l'oubli. Futura revient sur les raisons de cet oubli.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/energie-solaire-xix%E1%B5%89-siecle-inventeur-francais-veut-liberer-industrie-dependance-charbon-grace-soleil-son-idee-elle-tombee-oubli-140266/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Le cerveau s'éteint-il quand on ne pense à rien ?",
+     "summary": "Le « vide mental », cette impression de ne penser à rien, intrigue les chercheurs. L'analyse de l'activité cérébrale montre que différents profils peuvent conduire à une même impression de vide. Autrement dit, le cerveau ne s'éteint pas vraiment : ne penser à rien recouvre en fait plusieurs états mentaux distincts.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/fondamental/le-cerveau-s-eteint-il-lorsqu-on-ne-pense-a-rien_197108?xtor=RSS-10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "#1E46C8",
+   "items": [
+    {
+     "title": "Figure AI fait travailler 400 robots humanoïdes ensemble",
+     "summary": "La société Figure AI a présenté The Loop, un système qui fait travailler 400 robots humanoïdes en parallèle afin qu'ils apprennent les uns des autres. L'objectif : accélérer leur apprentissage, un peu comme si chaque robot profitait de l'expérience de tous les autres. Une nouvelle étape vers une forme d'intelligence collective des machines.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/tech/actualites/robot-humanoide-figure-ai-fait-travailler-400-robots-humanoides-parallele-nouvelle-etape-vers-intelligence-collective-machines-140515/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Smartphone offert à un enfant : bien régler le contrôle parental",
+     "summary": "Votre enfant a reçu un smartphone ou une tablette à Noël ? Avec iOS 27 et Android 17, Apple et Google ont largement revu leurs outils de contrôle parental. Bien les configurer permet de sécuriser l'expérience de l'enfant. Numerama détaille la marche à suivre pour chaque système.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/tech/1266396-iphone-ipad-android-comment-bien-configurer-le-controle-parental-pour-un-enfant.html"
+      }
+     ]
+    },
+    {
+     "title": "La génération Z imprime plus de photos que les baby-boomers",
+     "summary": "Contrairement aux idées reçues, les jeunes ne sont pas uniquement attachés aux photos numériques. Selon une enquête réalisée pour Photobox, la génération Z imprime même davantage de clichés que les baby-boomers. Par ailleurs, Le Monde rappelle combien les vieilles photos de famille sont précieuses, et délicates à conserver et à transmettre.",
+     "perspective": "L'enquête a été commandée par Photobox, une entreprise d'impression photo directement intéressée par ces résultats.",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/photo-papier-truc-boomers-generation-z-bouscule-idees-recues.html"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/25/c-est-aussi-emouvant-que-les-mains-de-la-grotte-de-lascaux-les-vieilles-photos-de-famille-une-gageure-a-conserver-et-a-transmettre_6825249_4408996.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "name": "Santé & bien-être",
+   "color": "#0E7C86",
+   "items": [
+    {
+     "title": "Aliments ultra-transformés : tous ne se valent pas, selon Harvard",
+     "summary": "Pain de mie complet, céréales du petit-déjeuner, boissons végétales… Ces produits industriels du quotidien sont-ils aussi mauvais pour la santé qu'on le pense ? Une vaste étude de Harvard nuance le tableau : tous les aliments ultra-transformés ne se valent pas. Un éclairage utile pour ne pas mettre tous ces produits dans le même panier.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sante/actualites/alimentation-ultra-transformee-pain-mie-cereales-tous-aliments-ultra-transformes-ne-valent-pas-votre-sante-selon-harvard-140207/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Manger gras ou épicé ne réchauffe pas vraiment",
+     "summary": "Chaque hiver, la même question revient : que manger pour faire grimper sa température interne ? Chacun a son astuce, du plat bien gras au piment. Mais selon franceinfo, ces méthodes ne fonctionnent pas vraiment. Le plat bien gras ou le piment ne font donc pas grimper la température comme on le croit.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/qu-est-ce-qu-on-mange-quand-il-fait-froid_8343095.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "#C0306A",
+   "items": [
+    {
+     "title": "Rugby : le Racing 92 dit adieu à l'Arena",
+     "summary": "Le Racing 92 disputera dimanche son 119e et dernier match à l'Arena de Nanterre, lors d'un derby face au Stade Français. Une histoire commencée le 22 décembre 2017. L'ancien capitaine emblématique Henry Chavancy évoque « une parenthèse vraiment enchantée ». Le club tourne la page d'une décennie marquante.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/meilleur-marqueur-records-de-spectateurs-nombre-de-bieres-vendues-les-chiffres-de-la-decennie-du-racing-92-a-l-arena-20261225"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/une-parenthese-vraiment-enchantee-henry-chavancy-revient-sur-la-decennie-du-racing-92-a-l-arena-20261225"
+      }
+     ]
+    },
+    {
+     "title": "Premier League : Leeds, cinquième surprise à Noël",
+     "summary": "Inattendu cinquième de Premier League à Noël, le mythique club anglais de Leeds se prend à rêver d'un retour en Coupe d'Europe. Personne ne l'aurait imaginé il y a encore six mois. Un véritable conte de Noël pour les supporters, à l'approche du traditionnel Boxing Day.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/angleterre/premier-league-ce-n-est-pas-ce-qu-on-attendait-de-nous-mais-leeds-en-plein-conte-de-noel-avant-le-boxing-day-20261225"
+      }
+     ]
+    },
+    {
+     "title": "Diego Simeone, quinze ans sur le banc de l'Atlético",
+     "summary": "Avec quinze ans, 825 matchs et huit trophées à la tête de l'Atlético Madrid, l'entraîneur argentin Diego Simeone affiche une longévité exceptionnelle. Une fidélité digne des grands noms comme Alex Ferguson, Arsène Wenger ou Guy Roux. Il apparaît aujourd'hui comme le dernier des indéboulonnables.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/diego-simeone-le-dernier-des-indeboulonnables-apres-15-ans-sur-le-banc-de-l-atletico-madrid-20261225"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture & sorties",
+   "color": "#A07400",
+   "items": [
+    {
+     "title": "Six films milliardaires au box-office en 2026",
+     "summary": "L'Odyssée, Avengers, Spider-Man… Six films ont franchi cette année la barre symbolique du milliard de dollars de recettes au box-office mondial. Une première depuis 2019, année la plus lucrative de l'histoire du cinéma. Un bilan qui témoigne du retour en force des grosses productions dans les salles.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/cinema/l-odyssee-avengers-spider-man-six-films-milliardaires-au-box-office-cette-annee-une-premiere-depuis-le-covid-20261224"
+      }
+     ]
+    },
+    {
+     "title": "Les secrets du stollen, la brioche de Noël allemande",
+     "summary": "Incontournable sur les marchés de Noël en Allemagne, le stollen est une brioche généreusement garnie de fruits secs et recouverte de sucre. À Dresde, où sont confectionnées les brioches les plus réputées, franceinfo dévoile ses secrets de fabrication. « Noël sans stollen, ce n'est pas Noël », résume-t-on là-bas.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/allemagne/noel-sans-stollen-ce-n-est-pas-noel-les-secrets-de-fabrication-de-la-celebre-brioche-allemande_8344427.html#xtor=RSS-3-%5Bculture%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonne",
+   "name": "Bonne nouvelle",
+   "color": "#E8590C",
+   "items": [
+    {
+     "title": "Le judoka Dayyan Boulemtafes sauve deux skieurs d'une avalanche",
+     "summary": "Le judoka français Dayyan Boulemtafes, médaillé européen et mondial en moins de 73 kg, et son petit frère ont réussi jeudi à localiser puis à sortir de sous la neige deux hommes emportés par une avalanche, près d'une station de ski. « On a pu dégager les voies respiratoires », a raconté le sportif. Un sauvetage remarquable.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
