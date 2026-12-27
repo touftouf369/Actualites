@@ -1,76 +1,72 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26T06:49+01:00",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T09:31+01:00",
  "reading_minutes": 7,
  "top": [
   {
-   "title": "NBA : Wembanyama et les Spurs battent les Knicks à Noël",
-   "summary": "Six mois après avoir perdu les Finales NBA face aux New York Knicks, les San Antonio Spurs de Victor Wembanyama ont pris leur revanche lors du traditionnel match de Noël, en s'imposant 93-91 au Madison Square Garden. Une victoire symbolique, même si elle ne compte que pour la saison régulière. Le Français continue d'impressionner et d'enchaîner les records, au point que certains estiment que « personne ne peut l'arrêter ».",
+   "title": "2026, année la plus chaude jamais mesurée en France",
+   "summary": "Avec une température moyenne estimée à 15 °C, l'année qui s'achève est la plus chaude jamais mesurée en France. Au-delà des seules températures, ces douze mois donnent une bonne idée du climat qui nous attend, explique un spécialiste interrogé par BFMTV : 2026 pourrait même être l'année la plus froide du reste de notre vie.",
    "perspective": "",
    "sources": [
     {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-de-victor-wembanyama-s-imposent-face-aux-new-york-knicks-dans-le-remake-des-finales-nba_8344646.html#xtor=RSS-3-%5Bsports%5D"
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/environnement/climat/elle-prefigure-de-ce-qu-on-va-avoir-dans-le-futur-l-annee-2026-est-elle-la-plus-froide-du-reste-de-notre-vie_AV-202612270012.html"
+    }
+   ]
+  },
+  {
+   "title": "Changer de sel réduit de 14 % le risque d'AVC",
+   "summary": "Ni régime ni médicament : un vaste essai clinique mené auprès de près de 21 000 personnes suivies pendant cinq ans montre qu'un simple changement de sel a réduit de 14 % le risque d'accident vasculaire cérébral. Un geste très simple au quotidien, qui pourrait contribuer à protéger le cerveau et le cœur. Avant de changer ses habitudes, mieux vaut toutefois en parler à son médecin.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Futura",
+     "url": "https://www.futura-sciences.com/sante/actualites/hypertension-ni-regime-ni-medicament-changer-simplement-sel-reduit-14-risque-avc-chez-21-000-personnes-suivies-cinq-ans-prf21-140066/#xtor%3DRSS-8"
+    }
+   ]
+  },
+  {
+   "title": "RER B et routes : un dimanche de retour chargé",
+   "summary": "Bison Futé prévoit une circulation « importante » sur les routes ce dimanche, en particulier dans le quart sud-est de la France et en Auvergne-Rhône-Alpes. En Île-de-France, la reprise du RER B entre Antony et Le Guichet, interrompu après un incendie en gare de Massy-Palaiseau le 19 décembre, est repoussée à une date encore incertaine. Sept gares restent non desservies en train : pensez à vérifier votre trajet.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/flash-eco/vacances-de-noel-bison-fute-prevoit-une-circulation-importante-sur-les-routes-dimanche-20261226"
     },
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sport/article/2026/12/25/victor-wembanyama-et-les-spurs-s-imposent-pour-leurs-retrouvailles-avec-les-knicks-en-nba_6825306_3242.html"
+     "url": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html"
     },
     {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/personne-ne-peut-l-arreter-a-la-nba-le-basketteur-francais-victor-wembanyama-continue-de-battre-des-records_8344064.html#xtor=RSS-3-%5Bsports%5D"
+     "name": "Libération",
+     "url": "https://www.liberation.fr/economie/transports/pas-de-retour-a-la-normale-sur-le-rer-b-au-sud-de-paris-en-debut-de-semaine-prochaine-20261226_IRZME3IFRJHMNGAVEITFMKKF3M/"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4272159-20261226-date-reprise-trafic-rer-b-sud-paris-encore-incertaine?at_medium=display&at_campaign=149"
     }
    ]
   },
   {
-   "title": "Alpine demande l'arrêt immédiat de ses A390 pour risque d'incendie",
-   "summary": "Par précaution, Alpine a demandé aux propriétaires d'A390 d'arrêter de rouler avec leur véhicule, en raison d'un défaut possible de l'onduleur arrière qui pourrait provoquer un incendie. Les premiers appels aux clients ont été passés jeudi 24 décembre, en plein Noël.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Numerama",
-     "url": "https://www.numerama.com/vroom/2408357-en-plein-noel-alpine-demande-larret-immediat-de-ses-a390-pour-un-risque-dincendie.html"
-    }
-   ]
-  },
-  {
-   "title": "Cancer du pancréas : un accès accéléré au traitement Rasonque",
-   "summary": "La France a obtenu du laboratoire qui commercialise le Rasonque, un nouveau traitement contre le cancer du pancréas, un accès accéléré pour les patients français. L'oncologue Cindy Neuzillet, de l'hôpital Paul-Brousse à Villejuif, salue une « avancée majeure » et « la première génération d'une nouvelle ère de traitements ». L'association Espoir Pancréas se dit « très confiante » pour 2027.",
+   "title": "NBA : LeBron James affronte son fils, une première",
+   "summary": "À 41 ans, LeBron James est devenu le premier père à jouer contre son fils en NBA. Lors de la victoire des Sixers face aux Lakers vendredi, il a passé plusieurs minutes sur le parquet face à son fils aîné, Bronny. Un moment historique pour la ligue nord-américaine de basket, et une nouvelle page dans la longue carrière de la star.",
    "perspective": "",
    "sources": [
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html#xtor=RSS-3-%5Bsante%5D"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/cancer/cancer-du-pancreas-l-association-espoir-pancreas-tres-confiante-pour-avoir-des-avancees-importantes-dans-le-courant-de-l-annee-2027_8344139.html#xtor=RSS-3-%5Bsante%5D"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-%5Bsante%5D"
-    }
-   ]
-  },
-  {
-   "title": "Charles III met en garde contre les dangers de l'IA",
-   "summary": "Pour son traditionnel message de Noël, diffusé vendredi 25 décembre, le roi Charles III a rompu avec la tradition en l'enregistrant dans sa résidence privée de Highgrove. Il y a choisi d'aborder les progrès de la technologie et de mettre en garde contre les dangers de l'intelligence artificielle. Une prise de parole inhabituelle sur un sujet de société.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bculture%5D"
+     "url": "https://www.franceinfo.fr/sports/basket/nba/lebron-james-devient-le-premier-pere-a-jouer-contre-son-fils-en-nba-lors-de-la-victoire-des-sixers-contre-les-lakers_8345048.html#xtor=RSS-3-%5Bsports%5D"
     }
    ]
   }
  ],
  "figure": {
-  "value": "536",
-  "explanation": "Le nombre de cartes de vœux reçues par Claude Girard, résidente d'un Ehpad à Toulouse, pour fêter ses 100 ans.",
+  "value": "125 hectares",
+  "explanation": "La surface couverte par les bâtiments de glace du festival de sculptures sur glace et de neige de Harbin, en Chine, qui vient d'ouvrir ses portes.",
   "sources": [
    {
     "name": "franceinfo",
-    "url": "https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html#xtor=RSS-3-[lestitres]"
+    "url": "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html#xtor=RSS-3-%5Beconomie%5D"
    }
   ]
  },
@@ -81,39 +77,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Murat, dans le Cantal, décroche un label de l'ONU",
-     "summary": "Le village de Murat, dans le Cantal, fait partie des trois villages français distingués cette année par ONU Tourisme. La commune espère profiter de cette reconnaissance internationale pour attirer davantage de visiteurs étrangers. Une belle vitrine pour ce village du Cantal.",
+     "title": "Assurances : toutes les primes vont augmenter en 2027",
+     "summary": "Auto, habitation, santé… Toutes les primes d'assurance vont augmenter en 2027, y compris pour des assurés qui n'ont déclaré aucun sinistre depuis des années. Pour beaucoup, la meilleure solution peut être de changer d'assureur, à condition de bien étudier les offres avant de se décider.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/cantal/dans-le-cantal-le-village-de-murat-decroche-un-prestigieux-label-touristique-de-l-onu_8344412.html#xtor=RSS-3-%5Beconomie%5D"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/economie/assurance/mon-dernier-sinistre-remonte-a-2008-mais-je-subis-denormes-augmentations-faire-face-a-la-hausse-des-primes-dassurance-en-2027-4b7c4802-fec9-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
-     "title": "Revente de cadeaux : attention aux arnaques dopées à l'IA",
-     "summary": "La revente de cadeaux de Noël séduit de plus en plus de Français, parfois pour soutenir leur pouvoir d'achat. Mais sur les plateformes entre particuliers, les escrocs utilisent désormais l'intelligence artificielle pour falsifier des photos d'articles, avant la vente ou après l'achat. Mieux vaut rester vigilant lors de ces transactions.",
+     "title": "Argent reçu à Noël : faut-il le déclarer aux impôts ?",
+     "summary": "Vous avez reçu un chèque, des espèces ou un virement en guise d'étrennes ou de cadeau de Noël ? Cela ne veut pas forcément dire qu'il faut le déclarer. L'argent reçu à cette occasion obéit à des règles fiscales particulières, qui s'appliquent à certaines conditions. Le Figaro fait le point sur ces règles.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conso/je-joue-la-comedie-et-je-le-cede-en-cachette-la-revente-de-cadeaux-de-noel-seduit-toujours-plus-de-francais-20261225"
+       "url": "https://video.lefigaro.fr/figaro/economie/l-argent-recu-a-noel-doit-il-faire-l-objet-d-une-declaration-fiscale-20261226"
       },
       {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/societe/video-revente-des-cadeaux-en-ligne-l-intelligence-artificielle-nouvelle-arme-des-escrocs_VN-202612260024.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/cheque-liquide-ou-virement-faut-il-declarer-l-argent-recu-a-noel-20261226"
       }
      ]
     },
     {
-     "title": "Logements vacants : une taxe jusqu'à 60 % à Lyon",
-     "summary": "Une nouvelle taxe unique sur les logements vacants entre en vigueur au 1er janvier en France. À Lyon, elle pourra atteindre jusqu'à 60 %, l'objectif étant d'inciter les propriétaires à remettre leurs logements inoccupés sur le marché. Un changement à anticiper pour les propriétaires concernés.",
+     "title": "La Bourse bulgare, championne du monde en 2026",
+     "summary": "Avec une progression fulgurante de 95 % sur l'année, la Bourse de Sofia a été la plus dynamique au monde en 2026. Un succès dû en grande partie à l'entrée de la Bulgarie dans la zone euro. Il faut toutefois relativiser cette performance : la Bourse bulgare reste un nain en termes de volume de transactions.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D"
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/economie/video-la-bulgarie-championne-de-la-bourse-en-2026_VN-202612270073.html"
       }
      ]
     }
@@ -125,35 +121,39 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Jésus serait né vers l'an -7",
-     "summary": "Depuis les calculs de l'astronome Johannes Kepler au XVIIe siècle, on sait que la date théorique de la naissance de Jésus est probablement fausse, avec un décalage d'environ sept années. Jésus serait donc né « en moins 7 avant lui-même ». Le Monde s'amuse de ce paradoxe : selon ce calcul, nous devrions en réalité fêter l'année 2034. Une curiosité historique et astronomique de saison.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/25/jesus-serait-ne-en-moins-7-avant-lui-meme-ou-pourquoi-nous-devrions-feter-l-annee-2034_5055156_4355771.html"
-      }
-     ]
-    },
-    {
-     "title": "Augustin Mouchot, le pionnier oublié de l'énergie solaire",
-     "summary": "Au XIXe siècle, l'inventeur français Augustin Mouchot voulait libérer l'industrie de sa dépendance au charbon grâce au Soleil. Ses machines solaires permettaient de cuire, distiller, pomper de l'eau, produire de la glace ou même imprimer des journaux. Son idée est pourtant tombée dans l'oubli. Futura revient sur les raisons de cet oubli.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/planete/actualites/energie-solaire-xix%E1%B5%89-siecle-inventeur-francais-veut-liberer-industrie-dependance-charbon-grace-soleil-son-idee-elle-tombee-oubli-140266/#xtor%3DRSS-8"
-      }
-     ]
-    },
-    {
-     "title": "Le cerveau s'éteint-il quand on ne pense à rien ?",
-     "summary": "Le « vide mental », cette impression de ne penser à rien, intrigue les chercheurs. L'analyse de l'activité cérébrale montre que différents profils peuvent conduire à une même impression de vide. Autrement dit, le cerveau ne s'éteint pas vraiment : ne penser à rien recouvre en fait plusieurs états mentaux distincts.",
-     "perspective": "",
+     "title": "« La Nuit étoilée » de Van Gogh, une aube de juillet 1889 ?",
+     "summary": "Et si « La Nuit étoilée » de Van Gogh représentait une aube de juillet 1889 ? C'est l'hypothèse avancée par des astronomes sud-coréens, qui ont reconstitué la voûte céleste visible depuis Saint-Rémy-de-Provence, avant de la confronter au célèbre tableau. Une enquête astronomique qui éclaire d'un jour nouveau ce chef-d'œuvre.",
+     "perspective": "Il s'agit d'une hypothèse : le tableau reste une œuvre d'art, pas un relevé astronomique fidèle.",
      "sources": [
       {
        "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/fondamental/le-cerveau-s-eteint-il-lorsqu-on-ne-pense-a-rien_197108?xtor=RSS-10"
+       "url": "https://www.sciencesetavenir.fr/espace/et-si-van-gogh-avait-peint-une-aube-etoilee_196968?xtor=RSS-9"
+      }
+     ]
+    },
+    {
+     "title": "Pourquoi la glace est-elle si glissante ?",
+     "summary": "Des chercheurs de Suède, d'Allemagne et de Chine ont collaboré pour élucider un des grands mystères de l'hiver : pourquoi la glace est-elle si glissante ? La réponse est plus complexe qu'il n'y paraît et tient à des molécules « préfondues » à la surface de la glace. Une découverte de saison, à méditer lors des prochaines gelées.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/glisser-sur-une-etendue-gelee-s-explique-par-des-molecules-prefondues_8305227.html#xtor=RSS-3-%5Bsciences%5D"
+      }
+     ]
+    },
+    {
+     "title": "Des carpes de plus de 140 ans en pleine forme",
+     "summary": "Des chercheurs du Minnesota ont découvert que certaines carpes qui nagent dans les rivières américaines, notamment dans le Missouri, sont nées au XIXe siècle. Âgés de plus de 140 ans, ces poissons semblent même être en meilleure forme en vieillissant. Une découverte étonnante sur la longévité de ces poissons.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/ces-carpes-ont-plus-de-140-ans-et-sont-en-pleine-forme_8344394.html#xtor=RSS-3-%5Bsciences%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/les-carpes-centenaires-du-missouri_8314308.html#xtor=RSS-3-%5Bsciences%5D"
       }
      ]
     }
@@ -165,39 +165,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Figure AI fait travailler 400 robots humanoïdes ensemble",
-     "summary": "La société Figure AI a présenté The Loop, un système qui fait travailler 400 robots humanoïdes en parallèle afin qu'ils apprennent les uns des autres. L'objectif : accélérer leur apprentissage, un peu comme si chaque robot profitait de l'expérience de tous les autres. Une nouvelle étape vers une forme d'intelligence collective des machines.",
+     "title": "Fiat Grande Panda électrique : près de 400 km d'autonomie",
+     "summary": "Fiat fait évoluer sa Grande Panda électrique avec une nouvelle batterie de 54 kWh. Son autonomie grimpe à 397 km en cycle WLTP, tandis que son prix reste sous la barre des 25 000 euros. Une offre qui rend la voiture électrique plus accessible.",
      "perspective": "",
-     "sources": [
-      {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/tech/actualites/robot-humanoide-figure-ai-fait-travailler-400-robots-humanoides-parallele-nouvelle-etape-vers-intelligence-collective-machines-140515/#xtor%3DRSS-8"
-      }
-     ]
-    },
-    {
-     "title": "Smartphone offert à un enfant : bien régler le contrôle parental",
-     "summary": "Votre enfant a reçu un smartphone ou une tablette à Noël ? Avec iOS 27 et Android 17, Apple et Google ont largement revu leurs outils de contrôle parental. Bien les configurer permet de sécuriser l'expérience de l'enfant. Numerama détaille la marche à suivre pour chaque système.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Numerama",
-       "url": "https://www.numerama.com/tech/1266396-iphone-ipad-android-comment-bien-configurer-le-controle-parental-pour-un-enfant.html"
-      }
-     ]
-    },
-    {
-     "title": "La génération Z imprime plus de photos que les baby-boomers",
-     "summary": "Contrairement aux idées reçues, les jeunes ne sont pas uniquement attachés aux photos numériques. Selon une enquête réalisée pour Photobox, la génération Z imprime même davantage de clichés que les baby-boomers. Par ailleurs, Le Monde rappelle combien les vieilles photos de famille sont précieuses, et délicates à conserver et à transmettre.",
-     "perspective": "L'enquête a été commandée par Photobox, une entreprise d'impression photo directement intéressée par ces résultats.",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/photo-papier-truc-boomers-generation-z-bouscule-idees-recues.html"
-      },
+       "url": "https://www.01net.com/actualites/fiat-grande-panda-electrique-une-autonomie-de-400-km-grace-a-une-nouvelle-batterie.html"
+      }
+     ]
+    },
+    {
+     "title": "LG présente webOS Home, la nouvelle interface de ses téléviseurs",
+     "summary": "LG dévoile webOS Home, la nouvelle interface qui équipera ses téléviseurs de 2027. Elle mise sur la centralisation des contenus, la personnalisation et la découverte de programmes. Selon 01net, ces nouveautés devraient toutefois s'accompagner de davantage de publicité sur l'écran d'accueil.",
+     "perspective": "",
+     "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/pixels/article/2026/12/25/c-est-aussi-emouvant-que-les-mains-de-la-grotte-de-lascaux-les-vieilles-photos-de-famille-une-gageure-a-conserver-et-a-transmettre_6825249_4408996.html"
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/lg-devoile-webos-home-la-toute-nouvelle-interface-de-ses-televisions.html"
+      }
+     ]
+    },
+    {
+     "title": "« 123456 », encore le mot de passe le plus courant en France",
+     "summary": "« 123456 » redevient le mot de passe le plus utilisé en France. Un choix évidemment très facile à deviner pour les pirates, alors que les fuites de données se multiplient. Pour mieux se protéger, mieux vaut choisir des mots de passe longs et différents pour chaque service, par exemple avec un gestionnaire de mots de passe.",
+     "perspective": "Cette information provient d'un article promotionnel pour un gestionnaire de mots de passe payant.",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2407217-123456-redevient-le-mot-de-passe-le-plus-courant-en-france-on-vous-a-negocie-une-remise-pour-essayer-autre-chose.html"
       }
      ]
     }
@@ -209,24 +205,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Aliments ultra-transformés : tous ne se valent pas, selon Harvard",
-     "summary": "Pain de mie complet, céréales du petit-déjeuner, boissons végétales… Ces produits industriels du quotidien sont-ils aussi mauvais pour la santé qu'on le pense ? Une vaste étude de Harvard nuance le tableau : tous les aliments ultra-transformés ne se valent pas. Un éclairage utile pour ne pas mettre tous ces produits dans le même panier.",
-     "perspective": "",
+     "title": "Vitamine D : une prise quotidienne réduirait le risque de mourir d'un cancer",
+     "summary": "Selon Futura, dans dix essais cliniques où la vitamine D3 était prise chaque jour, le risque de décès par cancer était inférieur de 12 % à celui du groupe placebo. En revanche, les essais utilisant de fortes doses espacées, en dose mensuelle, ne montrent pas cet effet. Un résultat encourageant, qui ne doit pas pousser à se supplémenter sans avis médical.",
+     "perspective": "L'effet observé porte sur la mortalité par cancer et non sur la survenue des cancers ; la vitamine D n'est pas un traitement.",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/sante/actualites/alimentation-ultra-transformee-pain-mie-cereales-tous-aliments-ultra-transformes-ne-valent-pas-votre-sante-selon-harvard-140207/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/sante/actualites/vitamines-cancer-prise-chaque-jour-vitamine-d-reduirait-12-risque-mourir-mais-pas-dose-mensuelle-g6r7-140481/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "Manger gras ou épicé ne réchauffe pas vraiment",
-     "summary": "Chaque hiver, la même question revient : que manger pour faire grimper sa température interne ? Chacun a son astuce, du plat bien gras au piment. Mais selon franceinfo, ces méthodes ne fonctionnent pas vraiment. Le plat bien gras ou le piment ne font donc pas grimper la température comme on le croit.",
+     "title": "Préparer son Dry January",
+     "summary": "À l'approche de janvier, beaucoup envisagent de faire un « Dry January », c'est-à-dire de ne pas boire d'alcool pendant un mois complet. L'objectif : offrir un répit à son organisme après une fin d'année parfois marquée par les excès. Pour réussir ce défi, franceinfo conseille de s'y préparer dès maintenant.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/qu-est-ce-qu-on-mange-quand-il-fait-froid_8343095.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/replay-radio/c-est-ma-sante/preparer-son-dry-january_8305242.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
@@ -238,39 +234,51 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Rugby : le Racing 92 dit adieu à l'Arena",
-     "summary": "Le Racing 92 disputera dimanche son 119e et dernier match à l'Arena de Nanterre, lors d'un derby face au Stade Français. Une histoire commencée le 22 décembre 2017. L'ancien capitaine emblématique Henry Chavancy évoque « une parenthèse vraiment enchantée ». Le club tourne la page d'une décennie marquante.",
+     "title": "Wembanyama souffre d'une entorse de la cheville",
+     "summary": "Victor Wembanyama souffre d'une entorse de la cheville après le match de Noël remporté par les Spurs face aux Knicks, au cours duquel il a été victime de plusieurs fautes. Le Français est incertain pour le match contre Atlanta ce dimanche. L'ancienne star Charles Barkley a reproché à Karl-Anthony Towns des actions « déloyales » qui « auraient pu blesser » le pivot français.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/top-14/meilleur-marqueur-records-de-spectateurs-nombre-de-bieres-vendues-les-chiffres-de-la-decennie-du-racing-92-a-l-arena-20261225"
+       "url": "https://www.lefigaro.fr/sports/basket/nba/nba-victime-de-plusieurs-fautes-face-a-new-york-victor-wembanyama-souffre-d-une-entorse-d-une-cheville-20261227"
+      },
+      {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/basket/victor-wembanyama/nba-victor-wembanyama-souffre-dune-entorse-de-la-cheville-le-francais-est-incertain-contre-atlanta-dimanche-e1fe7994-01c6-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       },
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/top-14/une-parenthese-vraiment-enchantee-henry-chavancy-revient-sur-la-decennie-du-racing-92-a-l-arena-20261225"
+       "url": "https://www.lefigaro.fr/sports/basket/nba/nba-il-aurait-pu-blesser-wembanyama-pourquoi-un-joueur-de-new-york-est-tres-critique-apres-avoir-affronte-le-francais-20261226"
       }
      ]
     },
     {
-     "title": "Premier League : Leeds, cinquième surprise à Noël",
-     "summary": "Inattendu cinquième de Premier League à Noël, le mythique club anglais de Leeds se prend à rêver d'un retour en Coupe d'Europe. Personne ne l'aurait imaginé il y a encore six mois. Un véritable conte de Noël pour les supporters, à l'approche du traditionnel Boxing Day.",
+     "title": "Top 14 : choc Toulouse-Toulon ce dimanche soir",
+     "summary": "Deuxième du Top 14 après douze journées, le Stade Toulousain reçoit Toulon ce dimanche à 21 h 05, au Stadium, avec l'ambition de mettre la pression sur Pau, leader. Antoine Dupont et Thomas Ramos seront associés à la charnière toulousaine. Le même jour, le Racing 92 dispute son dernier match à l'Arena de Nanterre, face au Stade Français.",
      "perspective": "",
      "sources": [
       {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/rugby/top-14/toulouse-toulon-a-quelle-heure-et-sur-quelle-chaine-suivre-le-choc-du-boxing-day-du-top-14-e349e190-012a-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      },
+      {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/angleterre/premier-league-ce-n-est-pas-ce-qu-on-attendait-de-nous-mais-leeds-en-plein-conte-de-noel-avant-le-boxing-day-20261225"
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14-dupont-et-ramos-associes-a-la-charniere-willis-et-fickou-capitaines-les-compositions-de-toulon-a-toulouse-20261226"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/rugby/racing-92/le-racing-92-va-dire-au-revoir-a-une-enceinte-fabuleuse-pour-son-dernier-match-de-top-14-a-la-plenitude-arena_8345438.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     },
     {
-     "title": "Diego Simeone, quinze ans sur le banc de l'Atlético",
-     "summary": "Avec quinze ans, 825 matchs et huit trophées à la tête de l'Atlético Madrid, l'entraîneur argentin Diego Simeone affiche une longévité exceptionnelle. Une fidélité digne des grands noms comme Alex Ferguson, Arsène Wenger ou Guy Roux. Il apparaît aujourd'hui comme le dernier des indéboulonnables.",
+     "title": "Mattéo Lutun nage 1 000 mètres dans une eau à -0,7 °C",
+     "summary": "Défi hors norme pour le nageur français Mattéo Lutun, 22 ans. Le 16 décembre, il a parcouru 1 000 mètres dans les eaux glacées du glacier de Hintertux, en Autriche, à 3 250 mètres d'altitude, dans une eau à -0,7 °C. Une performance extrême, évidemment à ne pas reproduire sans préparation.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/football/diego-simeone-le-dernier-des-indeboulonnables-apres-15-ans-sur-le-banc-de-l-atletico-madrid-20261225"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/il-nage-dans-une-eau-a-0-7-degre-a-3250m-d-altitude_8344370.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     }
@@ -282,24 +290,24 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Six films milliardaires au box-office en 2026",
-     "summary": "L'Odyssée, Avengers, Spider-Man… Six films ont franchi cette année la barre symbolique du milliard de dollars de recettes au box-office mondial. Une première depuis 2019, année la plus lucrative de l'histoire du cinéma. Un bilan qui témoigne du retour en force des grosses productions dans les salles.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/cinema/l-odyssee-avengers-spider-man-six-films-milliardaires-au-box-office-cette-annee-une-premiere-depuis-le-covid-20261224"
-      }
-     ]
-    },
-    {
-     "title": "Les secrets du stollen, la brioche de Noël allemande",
-     "summary": "Incontournable sur les marchés de Noël en Allemagne, le stollen est une brioche généreusement garnie de fruits secs et recouverte de sucre. À Dresde, où sont confectionnées les brioches les plus réputées, franceinfo dévoile ses secrets de fabrication. « Noël sans stollen, ce n'est pas Noël », résume-t-on là-bas.",
+     "title": "Mossoul : le musée détruit par Daech s'apprête à rouvrir",
+     "summary": "En 2015, des djihadistes de Daech saccageaient le musée de Mossoul, en Irak, pulvérisant à coups de masse des trésors du patrimoine mésopotamien. Près de douze ans plus tard, grâce à l'entraide entre experts français et irakiens, le musée s'apprête à rouvrir ses portes. Un beau symbole de renaissance pour ce patrimoine millénaire.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/allemagne/noel-sans-stollen-ce-n-est-pas-noel-les-secrets-de-fabrication-de-la-celebre-brioche-allemande_8344427.html#xtor=RSS-3-%5Bculture%5D"
+       "url": "https://www.franceinfo.fr/monde/proche-orient/irak/a-mossoul-francais-et-irakiens-s-entraident-pour-faire-revivre-le-patrimoine-detruit-par-daesh_8345510.html#xtor=RSS-3-%5Bculture%5D"
+      }
+     ]
+    },
+    {
+     "title": "« Aqua Splash », couleur Pantone de l'année 2027",
+     "summary": "Pantone a choisi l'« Aqua Splash », un mélange de bleu et de vert, comme couleur de l'année 2027. Une teinte décrite comme « vive, joyeuse et apaisante », que l'on devrait voir partout tout au long de l'année. Chaque année, ce choix très attendu influence les tendances dans la mode et le design.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/societe/4271664-20261227-vive-joyeuse-apaisante-pourquoi-aqua-splash-couleur-verrez-toute-annee-2027?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -311,13 +319,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Le judoka Dayyan Boulemtafes sauve deux skieurs d'une avalanche",
-     "summary": "Le judoka français Dayyan Boulemtafes, médaillé européen et mondial en moins de 73 kg, et son petit frère ont réussi jeudi à localiser puis à sortir de sous la neige deux hommes emportés par une avalanche, près d'une station de ski. « On a pu dégager les voies respiratoires », a raconté le sportif. Un sauvetage remarquable.",
+     "title": "Le renouveau d'une langue sifflée dans les Pyrénées",
+     "summary": "Dans la vallée d'Ossau, en Béarn, on a longtemps parlé occitan en sifflant. « Ce que l'on veut dire en parlant, on le siffle », résume-t-on. Aujourd'hui, cette langue sifflée ne tient plus qu'à quelques voix, mais elle connaît un incroyable renouveau.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-%5Bsports%5D"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/langue-francaise/actu-des-mots/ce-que-l-on-veut-dire-en-parlant-on-le-siffle-l-incroyable-renouveau-d-un-langage-siffle-pyreneen-20261227"
       }
      ]
     }
