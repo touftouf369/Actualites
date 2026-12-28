@@ -1,72 +1,76 @@
 {
- "date": "2026-12-27",
- "generated_at": "2026-12-27T09:31+01:00",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T06:49+01:00",
  "reading_minutes": 7,
  "top": [
   {
-   "title": "2026, année la plus chaude jamais mesurée en France",
-   "summary": "Avec une température moyenne estimée à 15 °C, l'année qui s'achève est la plus chaude jamais mesurée en France. Au-delà des seules températures, ces douze mois donnent une bonne idée du climat qui nous attend, explique un spécialiste interrogé par BFMTV : 2026 pourrait même être l'année la plus froide du reste de notre vie.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/environnement/climat/elle-prefigure-de-ce-qu-on-va-avoir-dans-le-futur-l-annee-2026-est-elle-la-plus-froide-du-reste-de-notre-vie_AV-202612270012.html"
-    }
-   ]
-  },
-  {
-   "title": "Changer de sel réduit de 14 % le risque d'AVC",
-   "summary": "Ni régime ni médicament : un vaste essai clinique mené auprès de près de 21 000 personnes suivies pendant cinq ans montre qu'un simple changement de sel a réduit de 14 % le risque d'accident vasculaire cérébral. Un geste très simple au quotidien, qui pourrait contribuer à protéger le cerveau et le cœur. Avant de changer ses habitudes, mieux vaut toutefois en parler à son médecin.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Futura",
-     "url": "https://www.futura-sciences.com/sante/actualites/hypertension-ni-regime-ni-medicament-changer-simplement-sel-reduit-14-risque-avc-chez-21-000-personnes-suivies-cinq-ans-prf21-140066/#xtor%3DRSS-8"
-    }
-   ]
-  },
-  {
-   "title": "RER B et routes : un dimanche de retour chargé",
-   "summary": "Bison Futé prévoit une circulation « importante » sur les routes ce dimanche, en particulier dans le quart sud-est de la France et en Auvergne-Rhône-Alpes. En Île-de-France, la reprise du RER B entre Antony et Le Guichet, interrompu après un incendie en gare de Massy-Palaiseau le 19 décembre, est repoussée à une date encore incertaine. Sept gares restent non desservies en train : pensez à vérifier votre trajet.",
+   "title": "Après la douceur de Noël, le froid et la neige pour le Nouvel An",
+   "summary": "Le contraste est saisissant : le thermomètre a frôlé les 25 °C dans les Pyrénées-Orientales le 25 décembre, alors qu'il n'a pas dépassé 5 °C à Chambéry. Cette douceur va progressivement céder la place à un temps froid et agité. Une vague de températures froides s'imposera en cette fin d'année, avec de la neige « possible » à l'aube du jour de l'An, notamment sur les hauteurs.",
    "perspective": "",
    "sources": [
     {
      "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/flash-eco/vacances-de-noel-bison-fute-prevoit-une-circulation-importante-sur-les-routes-dimanche-20261226"
+     "url": "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226"
     },
     {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html"
-    },
-    {
-     "name": "Libération",
-     "url": "https://www.liberation.fr/economie/transports/pas-de-retour-a-la-normale-sur-le-rer-b-au-sud-de-paris-en-debut-de-semaine-prochaine-20261226_IRZME3IFRJHMNGAVEITFMKKF3M/"
-    },
-    {
-     "name": "20 Minutes",
-     "url": "https://www.20minutes.fr/societe/4272159-20261226-date-reprise-trafic-rer-b-sud-paris-encore-incertaine?at_medium=display&at_campaign=149"
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html#xtor=RSS-3-[lestitres]"
     }
    ]
   },
   {
-   "title": "NBA : LeBron James affronte son fils, une première",
-   "summary": "À 41 ans, LeBron James est devenu le premier père à jouer contre son fils en NBA. Lors de la victoire des Sixers face aux Lakers vendredi, il a passé plusieurs minutes sur le parquet face à son fils aîné, Bronny. Un moment historique pour la ligue nord-américaine de basket, et une nouvelle page dans la longue carrière de la star.",
+   "title": "Mistral AI confirme une cyberattaque",
+   "summary": "Le champion français de l'intelligence artificielle Mistral AI a reconnu avoir été victime d'une cyberattaque en novembre. Un intrus a pu accéder à des espaces de travail de certains utilisateurs de son outil Vibe, notamment à leurs fichiers, leur code et leurs conversations. L'entreprise, qui évoque une « part très mineure de son infrastructure », dit ignorer ce qui a été copié. Les clients concernés ont été prévenus par e-mail.",
    "perspective": "",
    "sources": [
     {
+     "name": "Frandroid",
+     "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3378151_mistral-ai-confirme-une-intrusion-et-reconnait-ignorer-ce-qui-a-ete-copie"
+    },
+    {
+     "name": "Libération",
+     "url": "https://www.liberation.fr/economie/economie-numerique/le-champion-francais-de-lintelligence-artificielle-mistral-ai-victime-dune-cyberattaque-20261227_RJ4GHAD7QZELFAG5DJ5K47J3FM/"
+    },
+    {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sports/basket/nba/lebron-james-devient-le-premier-pere-a-jouer-contre-son-fils-en-nba-lors-de-la-victoire-des-sixers-contre-les-lakers_8345048.html#xtor=RSS-3-%5Bsports%5D"
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]"
+    }
+   ]
+  },
+  {
+   "title": "Amendes.gouv.fr toujours fermé, mais les délais courent",
+   "summary": "Le site de paiement des contraventions Amendes.gouv.fr est fermé depuis le 24 décembre à cause d'un piratage, sans date de réouverture annoncée. Aucun report des échéances n'a pourtant été décidé : les délais de paiement continuent de courir, et une amende oubliée pendant la panne peut être majorée. Mieux vaut donc surveiller ses dates limites.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Frandroid",
+     "url": "https://www.frandroid.com/culture-tech/securite-applications/3378143_amendes-gouv-fr-toujours-ferme-trois-jours-apres-mais-les-delais-de-paiement-courent-encore"
+    }
+   ]
+  },
+  {
+   "title": "PER : les parents d'un enfant handicapé peuvent débloquer leur épargne",
+   "summary": "À partir de ce lundi, les parents d'un enfant en situation de handicap pourront débloquer de manière anticipée leur plan d'épargne-retraite. Ce produit est normalement destiné à être utilisé au moment de la retraite, avec seulement quelques motifs de déblocage anticipé. Ce nouveau motif a été introduit par une loi votée en juin. Une mesure qui donne plus de souplesse aux familles concernées.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-d-epargne-retraite_8345867.html#xtor=RSS-3-%5Beconomie%5D"
     }
    ]
   }
  ],
  "figure": {
-  "value": "125 hectares",
-  "explanation": "La surface couverte par les bâtiments de glace du festival de sculptures sur glace et de neige de Harbin, en Chine, qui vient d'ouvrir ses portes.",
+  "value": "30 milliards",
+  "explanation": "Le nombre de poulets vivant actuellement sur la planète, soit quatre fois plus que d'êtres humains : c'est le vertébré terrestre le plus abondant du monde.",
   "sources": [
    {
     "name": "franceinfo",
-    "url": "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html#xtor=RSS-3-%5Beconomie%5D"
+    "url": "https://www.franceinfo.fr/sciences/l-epopee-du-poulet_8343029.html#xtor=RSS-3-%5Bsciences%5D"
    }
   ]
  },
@@ -77,39 +81,35 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Assurances : toutes les primes vont augmenter en 2027",
-     "summary": "Auto, habitation, santé… Toutes les primes d'assurance vont augmenter en 2027, y compris pour des assurés qui n'ont déclaré aucun sinistre depuis des années. Pour beaucoup, la meilleure solution peut être de changer d'assureur, à condition de bien étudier les offres avant de se décider.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/economie/assurance/mon-dernier-sinistre-remonte-a-2008-mais-je-subis-denormes-augmentations-faire-face-a-la-hausse-des-primes-dassurance-en-2027-4b7c4802-fec9-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "title": "Argent reçu à Noël : faut-il le déclarer aux impôts ?",
-     "summary": "Vous avez reçu un chèque, des espèces ou un virement en guise d'étrennes ou de cadeau de Noël ? Cela ne veut pas forcément dire qu'il faut le déclarer. L'argent reçu à cette occasion obéit à des règles fiscales particulières, qui s'appliquent à certaines conditions. Le Figaro fait le point sur ces règles.",
+     "title": "Le diamant de synthèse prend sa revanche",
+     "summary": "La production de diamants de synthèse a décollé au cours de la dernière décennie, au point de concurrencer celle des diamants naturels. Monté sur une bague ou utilisé comme semi-conducteur, notamment pour l'intelligence artificielle, ce diamant fabriqué en laboratoire trouve de nouveaux débouchés. Un marché en plein essor, qui prend sa revanche.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://video.lefigaro.fr/figaro/economie/l-argent-recu-a-noel-doit-il-faire-l-objet-d-une-declaration-fiscale-20261226"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conso/cheque-liquide-ou-virement-faut-il-declarer-l-argent-recu-a-noel-20261226"
+       "url": "https://www.lefigaro.fr/conso/du-bijou-a-l-intelligence-artificielle-le-marche-du-diamant-de-synthese-prend-sa-revanche-20261227"
       }
      ]
     },
     {
-     "title": "La Bourse bulgare, championne du monde en 2026",
-     "summary": "Avec une progression fulgurante de 95 % sur l'année, la Bourse de Sofia a été la plus dynamique au monde en 2026. Un succès dû en grande partie à l'entrée de la Bulgarie dans la zone euro. Il faut toutefois relativiser cette performance : la Bourse bulgare reste un nain en termes de volume de transactions.",
+     "title": "Korean Air entre dans le top 20 mondial",
+     "summary": "Depuis le 17 décembre, Korean Air a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies aériennes, hors low cost, en nombre de sièges. La compagnie nationale sud-coréenne peut compter sur son hub de Séoul. Une croissance qui illustre la puissance méconnue du transport aérien sud-coréen.",
      "perspective": "",
      "sources": [
       {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/economie/video-la-bulgarie-championne-de-la-bourse-en-2026_VN-202612270073.html"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html"
+      }
+     ]
+    },
+    {
+     "title": "Frais bancaires à l'étranger : les banques traditionnelles réagissent",
+     "summary": "Options internationales, offres groupées : les banques de réseau multiplient les possibilités pour réduire les frais sur les paiements et retraits en devises. Un terrain jusqu'ici largement dominé par les banques en ligne. Avant un voyage, il peut donc être utile de comparer les offres de sa banque.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/argent/article/2026/12/28/frais-bancaires-a-l-etranger-les-banques-de-reseau-affutent-leurs-offres_6826027_1657007.html"
       }
      ]
     }
@@ -121,39 +121,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "« La Nuit étoilée » de Van Gogh, une aube de juillet 1889 ?",
-     "summary": "Et si « La Nuit étoilée » de Van Gogh représentait une aube de juillet 1889 ? C'est l'hypothèse avancée par des astronomes sud-coréens, qui ont reconstitué la voûte céleste visible depuis Saint-Rémy-de-Provence, avant de la confronter au célèbre tableau. Une enquête astronomique qui éclaire d'un jour nouveau ce chef-d'œuvre.",
-     "perspective": "Il s'agit d'une hypothèse : le tableau reste une œuvre d'art, pas un relevé astronomique fidèle.",
+     "title": "Artemis II a creusé un « trou » de 5 000 km dans l'ionosphère",
+     "summary": "Le 1er avril 2026, le décollage de la fusée SLS de la NASA pour la mission Artemis II a déchiré l'ionosphère, la haute atmosphère, comme jamais auparavant. Des trous de 5 000 kilomètres ont traversé le continent américain, et les signaux GPS ont été perturbés. Un effet spectaculaire des lancements de fusées géantes sur la haute atmosphère.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/artemis-iii-decollage-artemis-ii-creuse-trou-5-000-km-haute-atmosphere-perturber-gps-k8p9-140453/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Une épave grecque et ses milliers d'amphores figées depuis 2 400 ans",
+     "summary": "À une trentaine de mètres sous la mer Égée repose l'une des épaves les plus remarquables de l'Antiquité grecque. Ce navire, coulé à la fin du Ve siècle avant J.-C., transportait des milliers d'amphores, restées figées sous la mer depuis 2 400 ans. Un véritable trésor archéologique de l'Antiquité grecque.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-ces-cites-on-croyait-perdues-incroyable-epave-grecque-milliers-amphores-figees-sous-mer-depuis-2-400-ans-137652/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "L'Unesco recense la vie marine grâce à l'ADN",
+     "summary": "L'Unesco a lancé un programme inédit de suivi de la biodiversité marine. Il repose sur de simples relevés d'ADN présents dans l'eau de mer, coordonnés à l'échelle mondiale. Une méthode simple, déployée à grande échelle, pour mieux connaître la vie des océans.",
+     "perspective": "",
      "sources": [
       {
        "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/espace/et-si-van-gogh-avait-peint-une-aube-etoilee_196968?xtor=RSS-9"
-      }
-     ]
-    },
-    {
-     "title": "Pourquoi la glace est-elle si glissante ?",
-     "summary": "Des chercheurs de Suède, d'Allemagne et de Chine ont collaboré pour élucider un des grands mystères de l'hiver : pourquoi la glace est-elle si glissante ? La réponse est plus complexe qu'il n'y paraît et tient à des molécules « préfondues » à la surface de la glace. Une découverte de saison, à méditer lors des prochaines gelées.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/glisser-sur-une-etendue-gelee-s-explique-par-des-molecules-prefondues_8305227.html#xtor=RSS-3-%5Bsciences%5D"
-      }
-     ]
-    },
-    {
-     "title": "Des carpes de plus de 140 ans en pleine forme",
-     "summary": "Des chercheurs du Minnesota ont découvert que certaines carpes qui nagent dans les rivières américaines, notamment dans le Missouri, sont nées au XIXe siècle. Âgés de plus de 140 ans, ces poissons semblent même être en meilleure forme en vieillissant. Une découverte étonnante sur la longévité de ces poissons.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/ces-carpes-ont-plus-de-140-ans-et-sont-en-pleine-forme_8344394.html#xtor=RSS-3-%5Bsciences%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/les-carpes-centenaires-du-missouri_8314308.html#xtor=RSS-3-%5Bsciences%5D"
+       "url": "https://www.sciencesetavenir.fr/nature-environnement/l-unesco-lance-un-inventaire-inedit-de-la-biodiversite-marine-grace-a-l-adn-environnemental_196953?xtor=RSS-15"
       }
      ]
     }
@@ -165,35 +161,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Fiat Grande Panda électrique : près de 400 km d'autonomie",
-     "summary": "Fiat fait évoluer sa Grande Panda électrique avec une nouvelle batterie de 54 kWh. Son autonomie grimpe à 397 km en cycle WLTP, tandis que son prix reste sous la barre des 25 000 euros. Une offre qui rend la voiture électrique plus accessible.",
+     "title": "Un pouce robotisé adopté par le cerveau en sept jours",
+     "summary": "Plus de cent volontaires ont porté un pouce robotisé supplémentaire, piloté par leurs orteils. Au bout de sept jours, leur cerveau le traitait presque comme un doigt de chair. Une expérience qui révèle l'incroyable capacité d'adaptation du cerveau humain.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/fiat-grande-panda-electrique-une-autonomie-de-400-km-grace-a-une-nouvelle-batterie.html"
+       "url": "https://www.01net.com/actualites/et-si-nous-avions-six-doigts-ce-pouce-robot-revele-lincroyable-capacite-dadaptation-du-cerveau-humain.html"
       }
      ]
     },
     {
-     "title": "LG présente webOS Home, la nouvelle interface de ses téléviseurs",
-     "summary": "LG dévoile webOS Home, la nouvelle interface qui équipera ses téléviseurs de 2027. Elle mise sur la centralisation des contenus, la personnalisation et la découverte de programmes. Selon 01net, ces nouveautés devraient toutefois s'accompagner de davantage de publicité sur l'écran d'accueil.",
+     "title": "L'inférence, l'enjeu discret des géants de l'IA",
+     "summary": "À chaque réponse de ChatGPT, de Claude ou du Chat de Mistral, des puces se mettent au travail dans un centre de données. Cette étape discrète, appelée inférence, est devenue l'un des grands enjeux de l'intelligence artificielle. Son coût est désormais l'un des indicateurs les plus scrutés par les entreprises du secteur.",
      "perspective": "",
-     "sources": [
-      {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/lg-devoile-webos-home-la-toute-nouvelle-interface-de-ses-televisions.html"
-      }
-     ]
-    },
-    {
-     "title": "« 123456 », encore le mot de passe le plus courant en France",
-     "summary": "« 123456 » redevient le mot de passe le plus utilisé en France. Un choix évidemment très facile à deviner pour les pirates, alors que les fuites de données se multiplient. Pour mieux se protéger, mieux vaut choisir des mots de passe longs et différents pour chaque service, par exemple avec un gestionnaire de mots de passe.",
-     "perspective": "Cette information provient d'un article promotionnel pour un gestionnaire de mots de passe payant.",
      "sources": [
       {
        "name": "Numerama",
-       "url": "https://www.numerama.com/cyberguerre/2407217-123456-redevient-le-mot-de-passe-le-plus-courant-en-france-on-vous-a-negocie-une-remise-pour-essayer-autre-chose.html"
+       "url": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html"
+      }
+     ]
+    },
+    {
+     "title": "Les lunettes Ray Neo GT veulent remplacer les casques VR",
+     "summary": "Jeux vidéo, films, séries… Les lunettes Ray Neo GT promettent un usage très simple et simulent un écran de cinéma d'une diagonale proche de six mètres. Leur ambition : offrir une alternative plus légère et plus pratique aux casques de réalité virtuelle.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/high-tech/4271732-20261227-jeux-video-films-series-lunettes-ray-neo-gt-veulent-enterrer-casques-vr?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -205,24 +201,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Vitamine D : une prise quotidienne réduirait le risque de mourir d'un cancer",
-     "summary": "Selon Futura, dans dix essais cliniques où la vitamine D3 était prise chaque jour, le risque de décès par cancer était inférieur de 12 % à celui du groupe placebo. En revanche, les essais utilisant de fortes doses espacées, en dose mensuelle, ne montrent pas cet effet. Un résultat encourageant, qui ne doit pas pousser à se supplémenter sans avis médical.",
-     "perspective": "L'effet observé porte sur la mortalité par cancer et non sur la survenue des cancers ; la vitamine D n'est pas un traitement.",
-     "sources": [
-      {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sante/actualites/vitamines-cancer-prise-chaque-jour-vitamine-d-reduirait-12-risque-mourir-mais-pas-dose-mensuelle-g6r7-140481/#xtor%3DRSS-8"
-      }
-     ]
-    },
-    {
-     "title": "Préparer son Dry January",
-     "summary": "À l'approche de janvier, beaucoup envisagent de faire un « Dry January », c'est-à-dire de ne pas boire d'alcool pendant un mois complet. L'objectif : offrir un répit à son organisme après une fin d'année parfois marquée par les excès. Pour réussir ce défi, franceinfo conseille de s'y préparer dès maintenant.",
+     "title": "Grippe aviaire : un nouveau foyer dans les Deux-Sèvres",
+     "summary": "Un nouveau foyer de grippe aviaire a été détecté dans un élevage des Deux-Sèvres, alors qu'aucun cas n'avait été signalé en France depuis le 20 novembre. Cette découverte a conduit à l'abattage préventif de 20 000 volailles. Un rappel que la vigilance reste de mise dans les élevages.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/c-est-ma-sante/preparer-son-dry-january_8305242.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-un-elevage-des-deux-sevres_8345996.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    },
+    {
+     "title": "La lumière rouge contre le déclin cognitif ?",
+     "summary": "La photobiomodulation, une stimulation lumineuse à travers le cuir chevelu, est utilisée dans un nombre croissant de centres hospitaliers. Elle sert à stimuler la régénération cellulaire et à apaiser les effets secondaires de certains traitements. Selon Le Figaro, la lumière rouge apparaît aussi comme une piste prometteuse pour lutter contre le déclin cognitif lié au vieillissement.",
+     "perspective": "Il s'agit d'une piste de recherche : son efficacité contre le déclin cognitif reste à confirmer par des études solides.",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://sante.lefigaro.fr/medecine/la-lumiere-rouge-peut-elle-venir-au-secours-de-notre-cerveau-vieillissant-20261224"
       }
      ]
     }
@@ -234,51 +230,47 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Wembanyama souffre d'une entorse de la cheville",
-     "summary": "Victor Wembanyama souffre d'une entorse de la cheville après le match de Noël remporté par les Spurs face aux Knicks, au cours duquel il a été victime de plusieurs fautes. Le Français est incertain pour le match contre Atlanta ce dimanche. L'ancienne star Charles Barkley a reproché à Karl-Anthony Towns des actions « déloyales » qui « auraient pu blesser » le pivot français.",
+     "title": "Top 14 : Toulouse écrase Toulon et met la pression sur Pau",
+     "summary": "Le Stade Toulousain a largement dominé le RC Toulon (31-6) dimanche soir au Stadium, en clôture de la 13e journée de Top 14. Ange Capuozzo s'est montré particulièrement en jambes, tandis que l'indiscipline a plombé les Varois. Deuxième du championnat, Toulouse met ainsi la pression sur Pau, leader. Le même jour, le Racing 92 a perdu face au Stade Français pour son dernier match à l'Arena.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/basket/nba/nba-victime-de-plusieurs-fautes-face-a-new-york-victor-wembanyama-souffre-d-une-entorse-d-une-cheville-20261227"
-      },
-      {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/sport/basket/victor-wembanyama/nba-victor-wembanyama-souffre-dune-entorse-de-la-cheville-le-francais-est-incertain-contre-atlanta-dimanche-e1fe7994-01c6-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-en-maitrise-totale-toulouse-etrille-toulon-et-met-la-pression-sur-pau-20261227"
       },
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/basket/nba/nba-il-aurait-pu-blesser-wembanyama-pourquoi-un-joueur-de-new-york-est-tres-critique-apres-avoir-affronte-le-francais-20261226"
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/toulouse-toulon-capuozzo-avait-du-feu-dans-les-jambes-l-indiscipline-a-plombe-le-rct-les-tops-et-les-flops-20261227"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-on-n-a-jamais-ete-en-danger-parce-qu-en-defense-on-etait-en-place-confie-mallia-apres-le-succes-de-toulouse-face-a-toulon-20261227"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-il-y-avait-beaucoup-de-symbolique-le-racing-92-a-tristement-dit-adieu-a-l-arena-de-nanterre-20261228"
       }
      ]
     },
     {
-     "title": "Top 14 : choc Toulouse-Toulon ce dimanche soir",
-     "summary": "Deuxième du Top 14 après douze journées, le Stade Toulousain reçoit Toulon ce dimanche à 21 h 05, au Stadium, avec l'ambition de mettre la pression sur Pau, leader. Antoine Dupont et Thomas Ramos seront associés à la charnière toulousaine. Le même jour, le Racing 92 dispute son dernier match à l'Arena de Nanterre, face au Stade Français.",
+     "title": "Sone Aluko, premier entraîneur africain en Premier League",
+     "summary": "Le Nigérian Sone Aluko est devenu le premier entraîneur africain à diriger une équipe de Premier League, sur le banc d'Ipswich Town face à Brentford. Le match s'est soldé par un nul 0-0, précieux pour son équipe. Un moment historique pour le championnat anglais et pour le football africain.",
      "perspective": "",
      "sources": [
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/sport/rugby/top-14/toulouse-toulon-a-quelle-heure-et-sur-quelle-chaine-suivre-le-choc-du-boxing-day-du-top-14-e349e190-012a-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/top-14-dupont-et-ramos-associes-a-la-charniere-willis-et-fickou-capitaines-les-compositions-de-toulon-a-toulouse-20261226"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/rugby/racing-92/le-racing-92-va-dire-au-revoir-a-une-enceinte-fabuleuse-pour-son-dernier-match-de-top-14-a-la-plenitude-arena_8345438.html#xtor=RSS-3-%5Bsports%5D"
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique-foot/20261227-sone-aluko-devient-le-premier-africain-%C3%A0-diriger-une-%C3%A9quipe-de-premier-league"
       }
      ]
     },
     {
-     "title": "Mattéo Lutun nage 1 000 mètres dans une eau à -0,7 °C",
-     "summary": "Défi hors norme pour le nageur français Mattéo Lutun, 22 ans. Le 16 décembre, il a parcouru 1 000 mètres dans les eaux glacées du glacier de Hintertux, en Autriche, à 3 250 mètres d'altitude, dans une eau à -0,7 °C. Une performance extrême, évidemment à ne pas reproduire sans préparation.",
+     "title": "NBA : Cooper Flagg, le prodige qui affole les records",
+     "summary": "Plus jeune joueur de l'histoire de la NBA à réaliser un match à plus de 35 points et 15 passes décisives, lors de la nuit du 24 décembre face à Sacramento, Cooper Flagg s'impose comme le nouveau visage du basket américain. Présenté comme le rival désigné de Victor Wembanyama, il fait déjà rêver ceux qui voient en lui un possible successeur de LeBron James.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/il-nage-dans-une-eau-a-0-7-degre-a-3250m-d-altitude_8344370.html#xtor=RSS-3-%5Bsports%5D"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/basket/nba/records-rival-designe-de-wembanyama-nouveau-visage-du-basket-americain-cooper-flagg-peut-il-etre-le-successeur-de-lebron-james-c76c0cbe-0067-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -290,24 +282,24 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Mossoul : le musée détruit par Daech s'apprête à rouvrir",
-     "summary": "En 2015, des djihadistes de Daech saccageaient le musée de Mossoul, en Irak, pulvérisant à coups de masse des trésors du patrimoine mésopotamien. Près de douze ans plus tard, grâce à l'entraide entre experts français et irakiens, le musée s'apprête à rouvrir ses portes. Un beau symbole de renaissance pour ce patrimoine millénaire.",
+     "title": "Marcello Mastroianni, un documentaire sur France.tv",
+     "summary": "Dans « Marcello Mastroianni, irrésistiblement libre », disponible sur France.tv, Jean-Frédéric Thibault consacre un documentaire à l'acteur italien aux 140 films. Le film donne toute sa place à la complexité de ce géant du septième art. Une belle occasion de redécouvrir les mille facettes d'une légende du cinéma.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/irak/a-mossoul-francais-et-irakiens-s-entraident-pour-faire-revivre-le-patrimoine-detruit-par-daesh_8345510.html#xtor=RSS-3-%5Bculture%5D"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/televisions-radio/article/2026/12/27/marcello-mastroianni-irresistiblement-libre-sur-france-tv-les-mille-facettes-d-un-geant-du-septieme-art_6825892_1655027.html"
       }
      ]
     },
     {
-     "title": "« Aqua Splash », couleur Pantone de l'année 2027",
-     "summary": "Pantone a choisi l'« Aqua Splash », un mélange de bleu et de vert, comme couleur de l'année 2027. Une teinte décrite comme « vive, joyeuse et apaisante », que l'on devrait voir partout tout au long de l'année. Chaque année, ce choix très attendu influence les tendances dans la mode et le design.",
+     "title": "Valérie Lemercier prépare une série pour Netflix",
+     "summary": "Valérie Lemercier prépare une nouvelle série pour Netflix. Scénariste de ce projet, l'actrice et réalisatrice a annoncé dimanche qu'elle incarnerait également l'un des deux rôles principaux. Une nouvelle aventure pour l'artiste, que l'on retrouvera donc à la fois derrière et devant la caméra.",
      "perspective": "",
      "sources": [
       {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/societe/4271664-20261227-vive-joyeuse-apaisante-pourquoi-aqua-splash-couleur-verrez-toute-annee-2027?at_medium=display&at_campaign=149"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/series/valerie-lemercier-prepare-une-nouvelle-serie-pour-netflix_8346143.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     }
@@ -319,13 +311,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Le renouveau d'une langue sifflée dans les Pyrénées",
-     "summary": "Dans la vallée d'Ossau, en Béarn, on a longtemps parlé occitan en sifflant. « Ce que l'on veut dire en parlant, on le siffle », résume-t-on. Aujourd'hui, cette langue sifflée ne tient plus qu'à quelques voix, mais elle connaît un incroyable renouveau.",
+     "title": "Les dameuses électriques arrivent sur les pistes",
+     "summary": "Les stations de ski se convertissent progressivement aux dameuses électriques. La Compagnie des Alpes prévoit de remplacer l'ensemble de ses dameuses thermiques par des modèles électriques d'ici à 2030, dans le cadre de son objectif de neutralité carbone. Une évolution majeure pour réduire l'empreinte environnementale des domaines skiables.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/langue-francaise/actu-des-mots/ce-que-l-on-veut-dire-en-parlant-on-le-siffle-l-incroyable-renouveau-d-un-langage-siffle-pyreneen-20261227"
+       "name": "BFMTV",
+       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-les-dameuses-electriques-debarquent-dans-les-stations-de-ski_VN-202612280031.html"
       }
      ]
     }
