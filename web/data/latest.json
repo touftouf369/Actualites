@@ -1,76 +1,96 @@
 {
- "date": "2026-12-28",
- "generated_at": "2026-12-28T06:49+01:00",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T06:48+01:00",
  "reading_minutes": 7,
  "top": [
   {
-   "title": "Après la douceur de Noël, le froid et la neige pour le Nouvel An",
-   "summary": "Le contraste est saisissant : le thermomètre a frôlé les 25 °C dans les Pyrénées-Orientales le 25 décembre, alors qu'il n'a pas dépassé 5 °C à Chambéry. Cette douceur va progressivement céder la place à un temps froid et agité. Une vague de températures froides s'imposera en cette fin d'année, avec de la neige « possible » à l'aube du jour de l'An, notamment sur les hauteurs.",
+   "title": "Du paracétamol « made in France » en pharmacie dès l'été 2027",
+   "summary": "Le paracétamol, qui vient aujourd'hui essentiellement d'Asie, va de nouveau être fabriqué en France. Les premières boîtes contenant la molécule produite dans une usine de Roussillon, en Isère, arriveront en pharmacie à partir de l'été 2027. D'ici à 2028, quatre boîtes sur cinq vendues en France contiendront du paracétamol français. Un enjeu de souveraineté pour ce médicament très courant.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sante/du-paracetamol-100-francais-bientot-disponible_8347598.html#xtor=RSS-3-%5Bsante%5D"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sante/medicaments-du-paracetamol-francais-bientot-en-pharmacie_8347235.html#xtor=RSS-3-%5Bsante%5D"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/sante/4272402-20261228-paracetamol-francais-pourra-demander-plus-cher-meilleure-qualite-fait-point?at_medium=display&at_campaign=149"
+    }
+   ]
+  },
+  {
+   "title": "Amendes : un délai de tolérance pour payer en ligne",
+   "summary": "Après la suspicion de cyberattaque qui a entraîné la fermeture du site de paiement des contraventions, un « délai de tolérance » sera mis en place pour le paiement des amendes en ligne. Par ailleurs, le site du cadastre est fermé depuis le 24 décembre après un vol de données, et l'espace personnel de l'Agirc-Arrco est inaccessible, mais les retraites seront bien versées le 4 janvier.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/avec-la-suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-un-delai-de-tolerance-sera-mis-en-place-pour-le-paiement-des-amendes-en-ligne_8347574.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/conjoncture/retraites-le-site-de-l-agirc-arrco-inaccessible-depuis-une-semaine-a-quelques-jours-des-versements-20261228"
+    }
+   ]
+  },
+  {
+   "title": "DPE : 300 000 logements ne seront plus des passoires thermiques",
+   "summary": "Au 1er janvier, le mode de calcul du diagnostic de performance énergétique change pour les logements chauffés à l'électricité. Leur classe énergétique pourrait automatiquement s'améliorer : 300 000 logements sortiront ainsi du statut de passoire thermique, et près d'un tiers des logements seront classés C. Ce changement fait partie des nombreuses évolutions du 1er janvier, du thermostat au prix des timbres.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/immobilier/renovation-travaux/pres-d-un-tiers-des-logements-aura-un-dpe-c-au-1er-janvier-300-000-logements-sortiront-du-statut-de-passoire-thermique-en-raison-d-un-changement-du-mode-de-calcul_AV-202612290025.html"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/calcul-du-dpe-thermostat-retraites-cadmium-prix-des-timbres-ce-qui-change-au-1er-janvier-2027-abe994b0-02cf-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+    }
+   ]
+  },
+  {
+   "title": "Globe Soccer Awards : razzia du PSG, Mbappé meilleur joueur",
+   "summary": "Lors de la 17e cérémonie des Globe Soccer Awards, lundi à Dubaï, le PSG a raflé de nombreuses récompenses et Kylian Mbappé a été élu meilleur joueur de la saison. Sur scène, Cristiano Ronaldo s'est montré dithyrambique envers le capitaine des Bleus et attaquant du Real Madrid, estimant qu'il « méritait le Ballon d'Or ». Une belle soirée pour le football français.",
    "perspective": "",
    "sources": [
     {
      "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226"
+     "url": "https://video.lefigaro.fr/figaro/sports/globe-soccer-awards-2026-le-psg-et-kylian-mbappe-triomphent-a-dubai-20261228"
     },
     {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html#xtor=RSS-3-[lestitres]"
-    }
-   ]
-  },
-  {
-   "title": "Mistral AI confirme une cyberattaque",
-   "summary": "Le champion français de l'intelligence artificielle Mistral AI a reconnu avoir été victime d'une cyberattaque en novembre. Un intrus a pu accéder à des espaces de travail de certains utilisateurs de son outil Vibe, notamment à leurs fichiers, leur code et leurs conversations. L'entreprise, qui évoque une « part très mineure de son infrastructure », dit ignorer ce qui a été copié. Les clients concernés ont été prévenus par e-mail.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Frandroid",
-     "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3378151_mistral-ai-confirme-une-intrusion-et-reconnait-ignorer-ce-qui-a-ete-copie"
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/sports/football/foot-le-psg-fait-une-razzia-mbappe-elu-meilleur-joueur-de-la-saison-les-resultats-des-globe-soccer-awards-20261228"
     },
     {
-     "name": "Libération",
-     "url": "https://www.liberation.fr/economie/economie-numerique/le-champion-francais-de-lintelligence-artificielle-mistral-ai-victime-dune-cyberattaque-20261227_RJ4GHAD7QZELFAG5DJ5K47J3FM/"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]"
-    }
-   ]
-  },
-  {
-   "title": "Amendes.gouv.fr toujours fermé, mais les délais courent",
-   "summary": "Le site de paiement des contraventions Amendes.gouv.fr est fermé depuis le 24 décembre à cause d'un piratage, sans date de réouverture annoncée. Aucun report des échéances n'a pourtant été décidé : les délais de paiement continuent de courir, et une amende oubliée pendant la panne peut être majorée. Mieux vaut donc surveiller ses dates limites.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Frandroid",
-     "url": "https://www.frandroid.com/culture-tech/securite-applications/3378143_amendes-gouv-fr-toujours-ferme-trois-jours-apres-mais-les-delais-de-paiement-courent-encore"
-    }
-   ]
-  },
-  {
-   "title": "PER : les parents d'un enfant handicapé peuvent débloquer leur épargne",
-   "summary": "À partir de ce lundi, les parents d'un enfant en situation de handicap pourront débloquer de manière anticipée leur plan d'épargne-retraite. Ce produit est normalement destiné à être utilisé au moment de la retraite, avec seulement quelques motifs de déblocage anticipé. Ce nouveau motif a été introduit par une loi votée en juin. Une mesure qui donne plus de souplesse aux familles concernées.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/economie/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-d-epargne-retraite_8345867.html#xtor=RSS-3-%5Beconomie%5D"
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/sports/football/si-j-avais-sa-vitesse-j-inscrirais-2-000-buts-en-video-la-complicite-de-ronaldo-et-mbappe-cote-a-cote-aux-globe-soccer-awards-20261228"
     }
    ]
   }
  ],
  "figure": {
-  "value": "30 milliards",
-  "explanation": "Le nombre de poulets vivant actuellement sur la planète, soit quatre fois plus que d'êtres humains : c'est le vertébré terrestre le plus abondant du monde.",
+  "value": "114 ans",
+  "explanation": "L'âge de Madeleine Dellamonica, égyptologue et doyenne des Français depuis février, morte au Vésinet, dans les Yvelines. Née en 1912, elle témoigne du nombre croissant de centenaires en France.",
   "sources": [
    {
-    "name": "franceinfo",
-    "url": "https://www.franceinfo.fr/sciences/l-epopee-du-poulet_8343029.html#xtor=RSS-3-%5Bsciences%5D"
+    "name": "Libération",
+    "url": "https://www.liberation.fr/societe/mort-a-114-ans-de-madeleine-dellamonica-doyenne-des-francais-20261228_UIHTZVT2PNC7LK6QCP3J5DEAII/"
+   },
+   {
+    "name": "20 Minutes",
+    "url": "https://www.20minutes.fr/societe/4272481-20261228-yvelines-doyenne-francais-morte-age-114-ans?at_medium=display&at_campaign=149"
    }
   ]
  },
@@ -81,35 +101,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Le diamant de synthèse prend sa revanche",
-     "summary": "La production de diamants de synthèse a décollé au cours de la dernière décennie, au point de concurrencer celle des diamants naturels. Monté sur une bague ou utilisé comme semi-conducteur, notamment pour l'intelligence artificielle, ce diamant fabriqué en laboratoire trouve de nouveaux débouchés. Un marché en plein essor, qui prend sa revanche.",
+     "title": "CAC 40 : le retour en force de l'industrie en 2026",
+     "summary": "L'indice phare de la Bourse de Paris s'est profondément transformé cette année. Si les géants du luxe ont souffert, les fleurons de l'industrie, comme TotalEnergies ou Airbus, ont gagné du terrain. Par ailleurs, les groupes français figurent parmi les plus généreux au monde en dividendes, selon le gestionnaire d'actifs Janus Henderson.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conso/du-bijou-a-l-intelligence-artificielle-le-marche-du-diamant-de-synthese-prend-sa-revanche-20261227"
+       "url": "https://www.lefigaro.fr/conjoncture/cac-40-totalenergies-airbus-le-retour-en-force-des-champions-industriels-en-2026-20261228"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/societes/totalenergies-carrefour-bnp-paribas-en-bourse-les-fleurons-francais-toujours-plus-genereux-en-dividendes-20261228"
       }
      ]
     },
     {
-     "title": "Korean Air entre dans le top 20 mondial",
-     "summary": "Depuis le 17 décembre, Korean Air a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies aériennes, hors low cost, en nombre de sièges. La compagnie nationale sud-coréenne peut compter sur son hub de Séoul. Une croissance qui illustre la puissance méconnue du transport aérien sud-coréen.",
+     "title": "Nouvel An : Airbnb relance son dispositif anti-fêtes",
+     "summary": "À l'approche du réveillon, Airbnb renforce sa technologie destinée à empêcher les fêtes non autorisées dans les logements loués en France. Au programme : analyse des réservations suspectes, blocage automatique de certaines demandes et recommandations aux propriétaires. Un dispositif relancé chaque année pour le soir du 31 décembre.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/a-l-approche-du-reveillon-2027-airbnb-relance-son-dispositif-anti-fetes-pour-ses-locations-en-france_8347478.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     },
     {
-     "title": "Frais bancaires à l'étranger : les banques traditionnelles réagissent",
-     "summary": "Options internationales, offres groupées : les banques de réseau multiplient les possibilités pour réduire les frais sur les paiements et retraits en devises. Un terrain jusqu'ici largement dominé par les banques en ligne. Avant un voyage, il peut donc être utile de comparer les offres de sa banque.",
+     "title": "Batteries : les prix pourraient grimper en Europe",
+     "summary": "En 2026, le prix des batteries a augmenté presque partout dans le monde, sauf en Europe. Mais cette exception pourrait ne pas durer : la Chine supprime au 1er janvier un coup de pouce fiscal. De quoi faire craindre une hausse des prix en Europe.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/argent/article/2026/12/28/frais-bancaires-a-l-etranger-les-banques-de-reseau-affutent-leurs-offres_6826027_1657007.html"
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/batteries-pekin-coupe-une-aide-fiscale-le-1er-janvier-les-prix-pourraient-grimper-en-europe.html"
       }
      ]
     }
@@ -121,35 +145,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Artemis II a creusé un « trou » de 5 000 km dans l'ionosphère",
-     "summary": "Le 1er avril 2026, le décollage de la fusée SLS de la NASA pour la mission Artemis II a déchiré l'ionosphère, la haute atmosphère, comme jamais auparavant. Des trous de 5 000 kilomètres ont traversé le continent américain, et les signaux GPS ont été perturbés. Un effet spectaculaire des lancements de fusées géantes sur la haute atmosphère.",
+     "title": "Hauméa, la planète naine en forme d'œuf, a peut-être eu un océan",
+     "summary": "Et si un océan d'eau liquide avait jadis existé au cœur de Hauméa ? Après vingt ans d'observations du télescope spatial Hubble, les astronomes dévoilent les secrets de cette étrange planète naine en forme d'œuf, située aux confins du Système solaire.",
      "perspective": "",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/sciences/actualites/artemis-iii-decollage-artemis-ii-creuse-trou-5-000-km-haute-atmosphere-perturber-gps-k8p9-140453/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-apres-20-ans-observations-hubble-astronomes-decouvrent-ce-cache-cette-etrange-planete-naine-forme-oeuf-confins-systeme-solaire-140553/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "Une épave grecque et ses milliers d'amphores figées depuis 2 400 ans",
-     "summary": "À une trentaine de mètres sous la mer Égée repose l'une des épaves les plus remarquables de l'Antiquité grecque. Ce navire, coulé à la fin du Ve siècle avant J.-C., transportait des milliers d'amphores, restées figées sous la mer depuis 2 400 ans. Un véritable trésor archéologique de l'Antiquité grecque.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Futura",
-       "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-ces-cites-on-croyait-perdues-incroyable-epave-grecque-milliers-amphores-figees-sous-mer-depuis-2-400-ans-137652/#xtor%3DRSS-8"
-      }
-     ]
-    },
-    {
-     "title": "L'Unesco recense la vie marine grâce à l'ADN",
-     "summary": "L'Unesco a lancé un programme inédit de suivi de la biodiversité marine. Il repose sur de simples relevés d'ADN présents dans l'eau de mer, coordonnés à l'échelle mondiale. Une méthode simple, déployée à grande échelle, pour mieux connaître la vie des océans.",
+     "title": "En Norvège, une usine de dessalement à 500 mètres sous la mer",
+     "summary": "Pour produire de l'eau douce en consommant moins d'énergie, une entreprise norvégienne a plongé une usine de dessalement à 500 mètres sous le niveau de la mer. L'idée : profiter de la pression naturelle des grands fonds. Une innovation originale pour produire de l'eau douce plus sobrement.",
      "perspective": "",
      "sources": [
       {
        "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/nature-environnement/l-unesco-lance-un-inventaire-inedit-de-la-biodiversite-marine-grace-a-l-adn-environnemental_196953?xtor=RSS-15"
+       "url": "https://www.sciencesetavenir.fr/nature-environnement/dessalement-une-usine-a-500-metres-sous-la-mer_196577?xtor=RSS-15"
+      }
+     ]
+    },
+    {
+     "title": "Certaines races de chiens existent depuis le Moyen Âge",
+     "summary": "Des analyses ADN réalisées sur des chiens anciens révèlent que l'apparition de races génétiquement distinctes est plus précoce qu'on ne le croyait : certaines remontent dès le Moyen Âge. Une découverte qui éclaire la longue histoire commune entre l'homme et son meilleur ami.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Sciences et Avenir",
+       "url": "https://www.sciencesetavenir.fr/archeo-paleo/levrier-teckel-pointer-comment-l-adn-permet-de-reecrire-l-histoire-des-races-canines_197230?xtor=RSS-4"
       }
      ]
     }
@@ -161,35 +185,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Un pouce robotisé adopté par le cerveau en sept jours",
-     "summary": "Plus de cent volontaires ont porté un pouce robotisé supplémentaire, piloté par leurs orteils. Au bout de sept jours, leur cerveau le traitait presque comme un doigt de chair. Une expérience qui révèle l'incroyable capacité d'adaptation du cerveau humain.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/et-si-nous-avions-six-doigts-ce-pouce-robot-revele-lincroyable-capacite-dadaptation-du-cerveau-humain.html"
-      }
-     ]
-    },
-    {
-     "title": "L'inférence, l'enjeu discret des géants de l'IA",
-     "summary": "À chaque réponse de ChatGPT, de Claude ou du Chat de Mistral, des puces se mettent au travail dans un centre de données. Cette étape discrète, appelée inférence, est devenue l'un des grands enjeux de l'intelligence artificielle. Son coût est désormais l'un des indicateurs les plus scrutés par les entreprises du secteur.",
+     "title": "Kourou : la fusée Vega C double Ariane 6",
+     "summary": "Une fusée européenne Vega C a placé en orbite six satellites radar italiens Nimbus SAR, lundi 28 décembre, depuis Kourou, en Guyane, avec cinq jours de retard. Elle a dû patienter à cause d'Ariane 6, victime d'un couac. La petite fusée en a finalement profité pour passer devant sa grande sœur.",
      "perspective": "",
      "sources": [
       {
        "name": "Numerama",
-       "url": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html"
+       "url": "https://www.numerama.com/sciences/2408879-la-petite-fusee-vega-c-a-profite-du-couac-dariane-6-pour-la-doubler-sur-le-pas-de-tir-de-kourou.html"
       }
      ]
     },
     {
-     "title": "Les lunettes Ray Neo GT veulent remplacer les casques VR",
-     "summary": "Jeux vidéo, films, séries… Les lunettes Ray Neo GT promettent un usage très simple et simulent un écran de cinéma d'une diagonale proche de six mètres. Leur ambition : offrir une alternative plus légère et plus pratique aux casques de réalité virtuelle.",
+     "title": "La Poste Mobile : une fuite de données expose des clients",
+     "summary": "Un prestataire de La Poste Mobile a été victime d'une cyberattaque qui a exposé les données personnelles de clients, notamment leurs coordonnées et des informations sur leurs commandes. Une vague d'arnaques est redoutée. Les clients ont donc intérêt à redoubler de vigilance face aux messages suspects.",
      "perspective": "",
      "sources": [
       {
-       "name": "20 Minutes",
-       "url": "https://www.20minutes.fr/high-tech/4271732-20261227-jeux-video-films-series-lunettes-ray-neo-gt-veulent-enterrer-casques-vr?at_medium=display&at_campaign=149"
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/la-poste-mobile-une-cyberattaque-expose-les-donnees-de-ses-clients-une-vague-darnaques-sannonce.html"
+      }
+     ]
+    },
+    {
+     "title": "Le code source de Windows 3.1 fuite après 34 ans",
+     "summary": "Le code source de Windows 3.1, que Microsoft gardait secret depuis 34 ans, a été publié le jour de Noël sur Internet Archive, sans autorisation connue de l'éditeur. Il provient d'un vieux CD lié à IBM. Une curiosité pour les passionnés d'histoire de l'informatique de l'informatique.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2408941-deniche-sur-un-vieux-cd-lie-a-ibm-un-anonyme-a-publie-le-code-source-de-windows-3-1-34-ans-apres-sa-sortie.html"
       }
      ]
     }
@@ -201,24 +225,32 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Grippe aviaire : un nouveau foyer dans les Deux-Sèvres",
-     "summary": "Un nouveau foyer de grippe aviaire a été détecté dans un élevage des Deux-Sèvres, alors qu'aucun cas n'avait été signalé en France depuis le 20 novembre. Cette découverte a conduit à l'abattage préventif de 20 000 volailles. Un rappel que la vigilance reste de mise dans les élevages.",
-     "perspective": "",
+     "title": "Royaume-Uni : une génération sans tabac dès le 1er janvier",
+     "summary": "À partir du 1er janvier 2027, au Royaume-Uni, toutes les personnes nées à partir de 2009 ne pourront jamais acheter légalement de cigarettes, même à 30 ou 50 ans. Une mesure radicale pour éradiquer le tabac, première cause de décès évitable. Elle suscite des critiques outre-Manche, tandis qu'en France l'association Contre-Feu plaide pour suivre cet exemple.",
+     "perspective": "La mesure divise : ses partisans y voient un levier de santé publique, ses détracteurs s'inquiètent de ses effets sur les libertés et du risque de marché parallèle.",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-un-elevage-des-deux-sevres_8345996.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/le-royaume-uni-interdit-a-vie-la-vente-de-tabac-aux-generations-nees-a-partir-de-2009_8346674.html#xtor=RSS-3-%5Bsante%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/drogue-addictions/lutte-contre-le-tabagisme/reportage-au-royaume-uni-la-creation-d-une-premiere-generation-sans-tabac-en-2027-suscite-des-critiques_8346623.html#xtor=RSS-3-%5Bsante%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/drogue-addictions/lutte-contre-le-tabagisme/la-france-doit-prendre-exemple-sur-le-royaume-uni-pour-creer-une-generation-sans-tabac-plaide-l-association-contre-feu_8346707.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     },
     {
-     "title": "La lumière rouge contre le déclin cognitif ?",
-     "summary": "La photobiomodulation, une stimulation lumineuse à travers le cuir chevelu, est utilisée dans un nombre croissant de centres hospitaliers. Elle sert à stimuler la régénération cellulaire et à apaiser les effets secondaires de certains traitements. Selon Le Figaro, la lumière rouge apparaît aussi comme une piste prometteuse pour lutter contre le déclin cognitif lié au vieillissement.",
-     "perspective": "Il s'agit d'une piste de recherche : son efficacité contre le déclin cognitif reste à confirmer par des études solides.",
+     "title": "Choléra : une dose d'antibiotique protège les enfants",
+     "summary": "Une seule dose d'antibiotique réduit le risque de choléra chez les enfants vivant au contact de malades. Cette stratégie simple et peu coûteuse pourrait limiter la diffusion de la maladie au sein des familles touchées. Une piste précieuse contre cette maladie.",
+     "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://sante.lefigaro.fr/medecine/la-lumiere-rouge-peut-elle-venir-au-secours-de-notre-cerveau-vieillissant-20261224"
+       "url": "https://sante.lefigaro.fr/social/sante-publique/une-dose-d-antibiotique-reduit-le-risque-de-cholera-chez-les-enfants-20261228"
       }
      ]
     }
@@ -230,47 +262,39 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Top 14 : Toulouse écrase Toulon et met la pression sur Pau",
-     "summary": "Le Stade Toulousain a largement dominé le RC Toulon (31-6) dimanche soir au Stadium, en clôture de la 13e journée de Top 14. Ange Capuozzo s'est montré particulièrement en jambes, tandis que l'indiscipline a plombé les Varois. Deuxième du championnat, Toulouse met ainsi la pression sur Pau, leader. Le même jour, le Racing 92 a perdu face au Stade Français pour son dernier match à l'Arena.",
+     "title": "Remco Evenepoel admiratif de Paul Seixas",
+     "summary": "Battu par le Français lors du Tour de Lombardie, mais devant lui sur le Tour de France, Remco Evenepoel ne cache pas son admiration pour Paul Seixas et son talent. Le champion belge met toutefois en garde les supporters : « Il faut bien gérer la pression avec lui. » Le jeune coureur français fait partie des sportifs les plus attendus de l'année 2027.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-en-maitrise-totale-toulouse-etrille-toulon-et-met-la-pression-sur-pau-20261227"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/cyclisme/remco-evenepoel/il-faut-bien-gerer-la-pression-avec-lui-remco-evenepoel-admiratif-de-la-saison-de-paul-seixas-et-de-son-talent_8346857.html#xtor=RSS-3-%5Bsports%5D"
       },
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/top-14/toulouse-toulon-capuozzo-avait-du-feu-dans-les-jambes-l-indiscipline-a-plombe-le-rct-les-tops-et-les-flops-20261227"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-on-n-a-jamais-ete-en-danger-parce-qu-en-defense-on-etait-en-place-confie-mallia-apres-le-succes-de-toulouse-face-a-toulon-20261227"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-il-y-avait-beaucoup-de-symbolique-le-racing-92-a-tristement-dit-adieu-a-l-arena-de-nanterre-20261228"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/pauline-van-baarle-victor-wembanyama-felix-lebrun-les-10-sportifs-francais-les-plus-attendus-en-2027_8334894.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     },
     {
-     "title": "Sone Aluko, premier entraîneur africain en Premier League",
-     "summary": "Le Nigérian Sone Aluko est devenu le premier entraîneur africain à diriger une équipe de Premier League, sur le banc d'Ipswich Town face à Brentford. Le match s'est soldé par un nul 0-0, précieux pour son équipe. Un moment historique pour le championnat anglais et pour le football africain.",
+     "title": "Top 14 : Bordeaux-Bègles veut plus de constance",
+     "summary": "Quatrième du Top 14 après treize journées, l'Union Bordeaux-Bègles se montre plus dense et homogène que la saison passée. Toujours en lice pour un troisième titre européen consécutif, le club girondin doit encore « être plus constant et plus régulier », estime son manager Yannick Bru, qui dresse le bilan à mi-parcours.",
      "perspective": "",
      "sources": [
       {
-       "name": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique-foot/20261227-sone-aluko-devient-le-premier-africain-%C3%A0-diriger-une-%C3%A9quipe-de-premier-league"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-bordeaux-begles-doit-etre-plus-constant-et-plus-regulier-yannick-bru-fait-le-bilan-a-mi-parcours-20261228"
       }
      ]
     },
     {
-     "title": "NBA : Cooper Flagg, le prodige qui affole les records",
-     "summary": "Plus jeune joueur de l'histoire de la NBA à réaliser un match à plus de 35 points et 15 passes décisives, lors de la nuit du 24 décembre face à Sacramento, Cooper Flagg s'impose comme le nouveau visage du basket américain. Présenté comme le rival désigné de Victor Wembanyama, il fait déjà rêver ceux qui voient en lui un possible successeur de LeBron James.",
+     "title": "Les sportifs français à suivre en 2027",
+     "summary": "Pauline van Baarle, Victor Wembanyama, Félix Lebrun… franceinfo dresse la liste des dix sportifs français les plus attendus en 2027. Une année qui s'annonce riche en rendez-vous, et pendant laquelle ces athlètes pourraient marquer l'actualité de leur empreinte.",
      "perspective": "",
      "sources": [
       {
-       "name": "Ouest-France",
-       "url": "https://www.ouest-france.fr/sport/basket/nba/records-rival-designe-de-wembanyama-nouveau-visage-du-basket-americain-cooper-flagg-peut-il-etre-le-successeur-de-lebron-james-c76c0cbe-0067-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/pauline-van-baarle-victor-wembanyama-felix-lebrun-les-10-sportifs-francais-les-plus-attendus-en-2027_8334894.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     }
@@ -282,24 +306,24 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Marcello Mastroianni, un documentaire sur France.tv",
-     "summary": "Dans « Marcello Mastroianni, irrésistiblement libre », disponible sur France.tv, Jean-Frédéric Thibault consacre un documentaire à l'acteur italien aux 140 films. Le film donne toute sa place à la complexité de ce géant du septième art. Une belle occasion de redécouvrir les mille facettes d'une légende du cinéma.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/televisions-radio/article/2026/12/27/marcello-mastroianni-irresistiblement-libre-sur-france-tv-les-mille-facettes-d-un-geant-du-septieme-art_6825892_1655027.html"
-      }
-     ]
-    },
-    {
-     "title": "Valérie Lemercier prépare une série pour Netflix",
-     "summary": "Valérie Lemercier prépare une nouvelle série pour Netflix. Scénariste de ce projet, l'actrice et réalisatrice a annoncé dimanche qu'elle incarnerait également l'un des deux rôles principaux. Une nouvelle aventure pour l'artiste, que l'on retrouvera donc à la fois derrière et devant la caméra.",
+     "title": "Frank Ocean dévoile un premier titre après six ans d'absence",
+     "summary": "Le musicien et chanteur américain Frank Ocean a dévoilé son premier titre en ligne après six ans d'absence. L'artiste, qui cultive le mystère autour de son processus créatif, travaillait sur un album au Japon et préparait également un film. Un retour qui ravira ses fans.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/series/valerie-lemercier-prepare-une-nouvelle-serie-pour-netflix_8346143.html#xtor=RSS-3-%5Bculture%5D"
+       "url": "https://www.franceinfo.fr/culture/musique/le-musicien-et-chanteur-americain-frank-ocean-devoile-son-premier-titre-sur-la-toile-apres-six-ans-d-absence_8347286.html#xtor=RSS-3-%5Bculture%5D"
+      }
+     ]
+    },
+    {
+     "title": "« Les Cœurs affamés », la fantaisie retrouvée de Nanni Moretti",
+     "summary": "Dans son nouveau film, « Les Cœurs affamés », le cinéaste italien Nanni Moretti renoue avec la fantaisie et fait le plein de sentiments. Il raconte, sur près de vingt ans, un amour qui n'adviendra jamais vraiment entre Matteo, libraire à Rome incarné par Louis Garrel, et Greta. Une romance mélancolique saluée par la critique du Monde.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2026/12/29/dans-les-c-urs-affames-nanni-moretti-renoue-avec-la-fantaisie-en-faisant-le-plein-de-sentiments_6826202_3246.html"
       }
      ]
     }
@@ -311,13 +335,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "Les dameuses électriques arrivent sur les pistes",
-     "summary": "Les stations de ski se convertissent progressivement aux dameuses électriques. La Compagnie des Alpes prévoit de remplacer l'ensemble de ses dameuses thermiques par des modèles électriques d'ici à 2030, dans le cadre de son objectif de neutralité carbone. Une évolution majeure pour réduire l'empreinte environnementale des domaines skiables.",
+     "title": "La famille de Bonnie Tyler remercie l'hôpital qui l'a soignée",
+     "summary": "Le personnel soignant de l'hôpital de Faro, au Portugal, a reçu une centaine de colis de Noël garnis de la part des proches de la chanteuse britannique Bonnie Tyler, qui y avait été soignée jusqu'à sa mort. Un beau geste de reconnaissance envers les équipes qui l'ont accompagnée.",
      "perspective": "",
      "sources": [
       {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-les-dameuses-electriques-debarquent-dans-les-stations-de-ski_VN-202612280031.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/musique/la-famille-de-bonnie-tyler-envoie-une-centaine-de-colis-de-noel-a-l-hopital-ou-la-chanteuse-a-ete-soignee-jusqu-a-sa-mort-20261228"
       }
      ]
     }
