@@ -1,96 +1,84 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T06:48+01:00",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T06:48+01:00",
  "reading_minutes": 7,
  "top": [
   {
-   "title": "Du paracétamol « made in France » en pharmacie dès l'été 2027",
-   "summary": "Le paracétamol, qui vient aujourd'hui essentiellement d'Asie, va de nouveau être fabriqué en France. Les premières boîtes contenant la molécule produite dans une usine de Roussillon, en Isère, arriveront en pharmacie à partir de l'été 2027. D'ici à 2028, quatre boîtes sur cinq vendues en France contiendront du paracétamol français. Un enjeu de souveraineté pour ce médicament très courant.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/du-paracetamol-100-francais-bientot-disponible_8347598.html#xtor=RSS-3-%5Bsante%5D"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/medicaments-du-paracetamol-francais-bientot-en-pharmacie_8347235.html#xtor=RSS-3-%5Bsante%5D"
-    },
-    {
-     "name": "20 Minutes",
-     "url": "https://www.20minutes.fr/sante/4272402-20261228-paracetamol-francais-pourra-demander-plus-cher-meilleure-qualite-fait-point?at_medium=display&at_campaign=149"
-    }
-   ]
-  },
-  {
-   "title": "Amendes : un délai de tolérance pour payer en ligne",
-   "summary": "Après la suspicion de cyberattaque qui a entraîné la fermeture du site de paiement des contraventions, un « délai de tolérance » sera mis en place pour le paiement des amendes en ligne. Par ailleurs, le site du cadastre est fermé depuis le 24 décembre après un vol de données, et l'espace personnel de l'Agirc-Arrco est inaccessible, mais les retraites seront bien versées le 4 janvier.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/avec-la-suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-un-delai-de-tolerance-sera-mis-en-place-pour-le-paiement-des-amendes-en-ligne_8347574.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html#xtor=RSS-3-[lestitres]"
-    },
-    {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/conjoncture/retraites-le-site-de-l-agirc-arrco-inaccessible-depuis-une-semaine-a-quelques-jours-des-versements-20261228"
-    }
-   ]
-  },
-  {
-   "title": "DPE : 300 000 logements ne seront plus des passoires thermiques",
-   "summary": "Au 1er janvier, le mode de calcul du diagnostic de performance énergétique change pour les logements chauffés à l'électricité. Leur classe énergétique pourrait automatiquement s'améliorer : 300 000 logements sortiront ainsi du statut de passoire thermique, et près d'un tiers des logements seront classés C. Ce changement fait partie des nombreuses évolutions du 1er janvier, du thermostat au prix des timbres.",
+   "title": "Google : un pirate a copié le code de ses IA Gemini 4",
+   "summary": "Google a révélé mardi qu'un pirate avait copié, pendant Noël, des secrets de fabrication de deux de ses modèles d'intelligence artificielle Gemini 4, dont le plus puissant. L'intrus a exploité une vulnérabilité liée à un identifiant d'employé pour accéder à un espace en ligne isolé. Le groupe, qui évoque « un incident sérieux », travaille avec le FBI pour identifier l'auteur du vol.",
    "perspective": "",
    "sources": [
     {
      "name": "BFMTV",
-     "url": "https://www.bfmtv.com/immobilier/renovation-travaux/pres-d-un-tiers-des-logements-aura-un-dpe-c-au-1er-janvier-300-000-logements-sortiront-du-statut-de-passoire-thermique-en-raison-d-un-changement-du-mode-de-calcul_AV-202612290025.html"
+     "url": "https://www.bfmtv.com/tech/cybersecurite/c-est-un-incident-serieux-google-revele-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-ses-modeles-d-ia_AD-202612300052.html"
     },
     {
-     "name": "Ouest-France",
-     "url": "https://www.ouest-france.fr/economie/calcul-du-dpe-thermostat-retraites-cadmium-prix-des-timbres-ce-qui-change-au-1er-janvier-2027-abe994b0-02cf-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149"
     }
    ]
   },
   {
-   "title": "Globe Soccer Awards : razzia du PSG, Mbappé meilleur joueur",
-   "summary": "Lors de la 17e cérémonie des Globe Soccer Awards, lundi à Dubaï, le PSG a raflé de nombreuses récompenses et Kylian Mbappé a été élu meilleur joueur de la saison. Sur scène, Cristiano Ronaldo s'est montré dithyrambique envers le capitaine des Bleus et attaquant du Real Madrid, estimant qu'il « méritait le Ballon d'Or ». Une belle soirée pour le football français.",
+   "title": "ISS : la réparation du refroidissement enfin réussie",
+   "summary": "Après une troisième et dernière sortie dans l'espace en quelques jours, l'Américain Anil Menon et le Canadien Joshua Kutryk ont réparé le système de refroidissement de la Station spatiale internationale, au terme de cinq heures d'intervention. Les deux astronautes étaient déjà sortis le 24 puis le 27 décembre. Une fin d'année bien remplie pour l'équipage de la station.",
    "perspective": "",
    "sources": [
     {
-     "name": "Le Figaro",
-     "url": "https://video.lefigaro.fr/figaro/sports/globe-soccer-awards-2026-le-psg-et-kylian-mbappe-triomphent-a-dubai-20261228"
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sciences/espace/deux-astronautes-ont-reussi-une-reparation-a-l-exterieur-de-l-iss-apres-cinq-heures-d-intervention_8348963.html#xtor=RSS-3-%5Bsciences%5D"
     },
     {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/sports/football/foot-le-psg-fait-une-razzia-mbappe-elu-meilleur-joueur-de-la-saison-les-resultats-des-globe-soccer-awards-20261228"
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sciences/espace/troisieme-sortie-pour-deux-astronautes-de-la-station-spatiale-internationale-afin-d-achever-une-reparation_8348570.html#xtor=RSS-3-%5Bsciences%5D"
+    }
+   ]
+  },
+  {
+   "title": "Le règlement européen anti-déforestation entre en vigueur",
+   "summary": "À compter de ce 30 décembre, l'Union européenne ferme une partie de ses marchés aux produits issus de terres déforestées. Ce règlement contre la « déforestation importée » entre en vigueur après deux ans de reports et d'allègements. Ses défenseurs y voient « une formidable avancée pour les forêts et les populations autochtones ».",
+   "perspective": "Le texte a été plusieurs fois reporté et allégé sous la pression de certains pays et filières, qui jugeaient ses exigences trop lourdes.",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html"
     },
     {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/sports/football/si-j-avais-sa-vitesse-j-inscrirais-2-000-buts-en-video-la-complicite-de-ronaldo-et-mbappe-cote-a-cote-aux-globe-soccer-awards-20261228"
+     "name": "Libération",
+     "url": "https://www.liberation.fr/environnement/biodiversite/apres-des-annees-de-labeur-le-reglement-europeen-anti-deforestation-entre-en-vigueur-une-formidable-avancee-pour-les-forets-et-les-populations-autochtones-20261230_XVMVBJLS5FB5LOAHWVYRKCFTZM/"
+    }
+   ]
+  },
+  {
+   "title": "Gaz, retraites, thermostat : ce qui change en janvier",
+   "summary": "Comme chaque début d'année, de nouvelles mesures entrent en vigueur et touchent directement le quotidien et le budget des Français. En janvier, le prix du gaz augmente, les pensions de retraite sont revalorisées et un thermostat devient obligatoire dans les logements neufs. Autre changement : la réduction d'impôt liée aux frais de scolarité des enfants, introduite en 1993, disparaît au 1er janvier.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/pouvoir-achat/thermostat-obligatoire-dans-les-logements-neufs-hausse-du-prix-du-gaz-revalorisation-des-pensions-de-retraite-ce-qui-change-en-janvier_8338436.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://rmc.bfmtv.com/actualites/societe/education/fin-au-1er-janvier-2027-d-un-avantage-fiscal-pour-les-parents-c-est-tellement-minable-fustige-familles-de-france_AN-202612300046.html"
     }
    ]
   }
  ],
  "figure": {
-  "value": "114 ans",
-  "explanation": "L'âge de Madeleine Dellamonica, égyptologue et doyenne des Français depuis février, morte au Vésinet, dans les Yvelines. Née en 1912, elle témoigne du nombre croissant de centenaires en France.",
+  "value": "59",
+  "explanation": "Le nombre d'éruptions du volcan Kilauea, à Hawaï, en deux ans. La dernière a eu lieu lundi 28 décembre, et une prochaine est attendue dans les semaines à venir.",
   "sources": [
    {
-    "name": "Libération",
-    "url": "https://www.liberation.fr/societe/mort-a-114-ans-de-madeleine-dellamonica-doyenne-des-francais-20261228_UIHTZVT2PNC7LK6QCP3J5DEAII/"
-   },
-   {
-    "name": "20 Minutes",
-    "url": "https://www.20minutes.fr/societe/4272481-20261228-yvelines-doyenne-francais-morte-age-114-ans?at_medium=display&at_campaign=149"
+    "name": "franceinfo",
+    "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/eruptions-volcaniques/les-images-spectaculaires-de-la-derniere-eruption-du-volcan-kilauea-a-hawai_8349110.html#xtor=RSS-3-[lestitres]"
    }
   ]
  },
@@ -101,39 +89,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "CAC 40 : le retour en force de l'industrie en 2026",
-     "summary": "L'indice phare de la Bourse de Paris s'est profondément transformé cette année. Si les géants du luxe ont souffert, les fleurons de l'industrie, comme TotalEnergies ou Airbus, ont gagné du terrain. Par ailleurs, les groupes français figurent parmi les plus généreux au monde en dividendes, selon le gestionnaire d'actifs Janus Henderson.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conjoncture/cac-40-totalenergies-airbus-le-retour-en-force-des-champions-industriels-en-2026-20261228"
-      },
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/societes/totalenergies-carrefour-bnp-paribas-en-bourse-les-fleurons-francais-toujours-plus-genereux-en-dividendes-20261228"
-      }
-     ]
-    },
-    {
-     "title": "Nouvel An : Airbnb relance son dispositif anti-fêtes",
-     "summary": "À l'approche du réveillon, Airbnb renforce sa technologie destinée à empêcher les fêtes non autorisées dans les logements loués en France. Au programme : analyse des réservations suspectes, blocage automatique de certaines demandes et recommandations aux propriétaires. Un dispositif relancé chaque année pour le soir du 31 décembre.",
+     "title": "Mort de Paul Jorion, qui avait anticipé la crise de 2008",
+     "summary": "L'anthropologue et économiste belge Paul Jorion est mort mardi à Vannes, des suites d'un cancer, a annoncé son fils. Après avoir enseigné l'anthropologie sociale à Bruxelles et à Cambridge, il s'était intéressé à la finance. Il était connu pour avoir prévu, dans un livre, la crise des subprimes aux États-Unis, à l'origine de la crise financière de 2008. Il était l'auteur de nombreux essais.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/a-l-approche-du-reveillon-2027-airbnb-relance-son-dispositif-anti-fetes-pour-ses-locations-en-france_8347478.html#xtor=RSS-3-%5Beconomie%5D"
+       "url": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html#xtor=RSS-3-%5Beconomie%5D"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html"
       }
      ]
     },
     {
-     "title": "Batteries : les prix pourraient grimper en Europe",
-     "summary": "En 2026, le prix des batteries a augmenté presque partout dans le monde, sauf en Europe. Mais cette exception pourrait ne pas durer : la Chine supprime au 1er janvier un coup de pouce fiscal. De quoi faire craindre une hausse des prix en Europe.",
+     "title": "Papier cadeau : 20 000 tonnes à trier après Noël",
+     "summary": "Pas moins de 20 000 tonnes de papier cadeau partent à la poubelle après Noël, mais tout ne se recycle pas. Pour les centres de tri, c'est « la période la plus critique ». Attention donc aux erreurs de tri : mieux vaut vérifier les consignes avant de jeter ses emballages.",
      "perspective": "",
      "sources": [
       {
-       "name": "01net",
-       "url": "https://www.01net.com/actualites/batteries-pekin-coupe-une-aide-fiscale-le-1er-janvier-les-prix-pourraient-grimper-en-europe.html"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/c-est-la-periode-la-plus-critique-pour-nous-apres-noel-le-difficile-tri-des-20-000-tonnes-de-papier-cadeau_8349080.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    },
+    {
+     "title": "Le chèque vit-il ses dernières heures ?",
+     "summary": "Les Français utilisent de moins en moins le chèque, et l'État supprime petit à petit ce moyen de paiement. Il faut dire que chaque chèque encaissé lui coûte 2,50 euros. Plusieurs communes ont déjà pris les devants et interdisent certains paiements par chèque.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     }
@@ -145,35 +133,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Hauméa, la planète naine en forme d'œuf, a peut-être eu un océan",
-     "summary": "Et si un océan d'eau liquide avait jadis existé au cœur de Hauméa ? Après vingt ans d'observations du télescope spatial Hubble, les astronomes dévoilent les secrets de cette étrange planète naine en forme d'œuf, située aux confins du Système solaire.",
+     "title": "Une chaîne de montagnes plus grande que l'Himalaya",
+     "summary": "Des géologues ont retrouvé les traces d'une chaîne de montagnes gigantesque, plus grande que l'Himalaya, qui s'étendait sur plus de 6 000 kilomètres. Elle dominait un monde où les premiers animaux n'avaient pas encore fait leur apparition. Les chercheurs reconstituent ce qui pourrait être la plus imposante chaîne de montagnes de l'histoire de la Terre.",
      "perspective": "",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-apres-20-ans-observations-hubble-astronomes-decouvrent-ce-cache-cette-etrange-planete-naine-forme-oeuf-confins-systeme-solaire-140553/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/planete/actualites/geologie-geologues-retrouvent-traces-chaine-montagnes-plus-grande-himalaya-reconstituent-ce-pourrait-etre-plus-imposante-histoire-terre-140575/#xtor%3DRSS-8"
       }
      ]
     },
     {
-     "title": "En Norvège, une usine de dessalement à 500 mètres sous la mer",
-     "summary": "Pour produire de l'eau douce en consommant moins d'énergie, une entreprise norvégienne a plongé une usine de dessalement à 500 mètres sous le niveau de la mer. L'idée : profiter de la pression naturelle des grands fonds. Une innovation originale pour produire de l'eau douce plus sobrement.",
+     "title": "Vénus serait devenue invivable plus vite que prévu",
+     "summary": "Vénus s'est transformée en un environnement étouffant plus rapidement que ce qui avait été prédit jusqu'à présent. C'est ce que montrent des simulations américaines récentes, qui réduisent la durée pendant laquelle notre voisine aurait pu être habitable. De quoi affiner l'histoire de notre planète voisine.",
      "perspective": "",
      "sources": [
       {
        "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/nature-environnement/dessalement-une-usine-a-500-metres-sous-la-mer_196577?xtor=RSS-15"
+       "url": "https://www.sciencesetavenir.fr/espace/systeme-solaire/venus-aurait-finalement-connu-une-courte-periode-d-habitabilite_197054?xtor=RSS-9"
       }
      ]
     },
     {
-     "title": "Certaines races de chiens existent depuis le Moyen Âge",
-     "summary": "Des analyses ADN réalisées sur des chiens anciens révèlent que l'apparition de races génétiquement distinctes est plus précoce qu'on ne le croyait : certaines remontent dès le Moyen Âge. Une découverte qui éclaire la longue histoire commune entre l'homme et son meilleur ami.",
+     "title": "Des barres protéinées fabriquées à partir de plastique",
+     "summary": "Et si les déchets plastiques pouvaient devenir une ressource alimentaire ? Des chercheurs du MIT ont mis au point une technique qui transforme certains plastiques en composés permettant de fabriquer des barres protéinées. Une piste originale pour valoriser ces déchets.",
      "perspective": "",
      "sources": [
       {
-       "name": "Sciences et Avenir",
-       "url": "https://www.sciencesetavenir.fr/archeo-paleo/levrier-teckel-pointer-comment-l-adn-permet-de-reecrire-l-histoire-des-races-canines_197230?xtor=RSS-4"
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/chimie-chercheurs-mit-ont-fabrique-barres-proteinees-ingredients-issus-dechets-plastiques-140563/#xtor%3DRSS-8"
       }
      ]
     }
@@ -185,35 +173,43 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Kourou : la fusée Vega C double Ariane 6",
-     "summary": "Une fusée européenne Vega C a placé en orbite six satellites radar italiens Nimbus SAR, lundi 28 décembre, depuis Kourou, en Guyane, avec cinq jours de retard. Elle a dû patienter à cause d'Ariane 6, victime d'un couac. La petite fusée en a finalement profité pour passer devant sa grande sœur.",
+     "title": "Springer Nature paralysé : 3 000 revues scientifiques inaccessibles",
+     "summary": "Depuis le 24 décembre, les sites de l'éditeur scientifique Springer Nature sont inaccessibles, à cause d'un « incident de cybersécurité » dont la nature n'a pas été détaillée. Plus de 3 000 revues scientifiques restent ainsi hors ligne. Une illustration de la multiplication des cyberattaques pendant les fêtes.",
      "perspective": "",
      "sources": [
       {
        "name": "Numerama",
-       "url": "https://www.numerama.com/sciences/2408879-la-petite-fusee-vega-c-a-profite-du-couac-dariane-6-pour-la-doubler-sur-le-pas-de-tir-de-kourou.html"
+       "url": "https://www.numerama.com/tech/2409401-springer-nature-paralyse-depuis-noel-plus-de-3-000-revues-scientifiques-toujours-inaccessibles.html"
+      },
+      {
+       "name": "20 Minutes",
+       "url": "https://www.20minutes.fr/high-tech/4272546-20261229-armageddon-hackers-profitent-fetes-fin-annee-multiplier-cyberattaques?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "title": "La Poste Mobile : une fuite de données expose des clients",
-     "summary": "Un prestataire de La Poste Mobile a été victime d'une cyberattaque qui a exposé les données personnelles de clients, notamment leurs coordonnées et des informations sur leurs commandes. Une vague d'arnaques est redoutée. Les clients ont donc intérêt à redoubler de vigilance face aux messages suspects.",
+     "title": "Tesla : savez-vous ouvrir vos portes en cas de panne ?",
+     "summary": "Les États-Unis ont étendu leur enquête à 3,7 millions de voitures Tesla, dont les poignées de porte électriques peuvent cesser de fonctionner lorsque la petite batterie qui les alimente faiblit. Une question de sécurité importante, qui invite chaque propriétaire à savoir comment sortir de sa voiture si les portes ne répondent plus.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/marques/tesla/3379937_poignees-tesla-lenquete-setend-a-37-millions-de-voitures-savez-vous-ouvrir-la-votre-en-cas-de-panne"
+      }
+     ]
+    },
+    {
+     "title": "Sephora et Monoprix visés par des cyberattaques",
+     "summary": "Un prestataire de Sephora a été victime d'une cyberattaque entraînant la fuite de données personnelles de certains clients français, appelés à la vigilance face au risque d'hameçonnage. Monoprix a également été visé : l'enseigne assure que ni les données bancaires ni les mots de passe ne sont concernés et que l'incident est maîtrisé. Prudence avec les messages suspects.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/la-poste-mobile-une-cyberattaque-expose-les-donnees-de-ses-clients-une-vague-darnaques-sannonce.html"
-      }
-     ]
-    },
-    {
-     "title": "Le code source de Windows 3.1 fuite après 34 ans",
-     "summary": "Le code source de Windows 3.1, que Microsoft gardait secret depuis 34 ans, a été publié le jour de Noël sur Internet Archive, sans autorisation connue de l'éditeur. Il provient d'un vieux CD lié à IBM. Une curiosité pour les passionnés d'histoire de l'informatique de l'informatique.",
-     "perspective": "",
-     "sources": [
+       "url": "https://www.01net.com/actualites/cyberattaque-chez-sephora-les-clients-francais-appeles-a-la-plus-grande-vigilance.html"
+      },
       {
-       "name": "Numerama",
-       "url": "https://www.numerama.com/cyberguerre/2408941-deniche-sur-un-vieux-cd-lie-a-ibm-un-anonyme-a-publie-le-code-source-de-windows-3-1-34-ans-apres-sa-sortie.html"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/29/monoprix-vise-par-une-cyberattaque_6826318_4408996.html"
       }
      ]
     }
@@ -225,32 +221,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Royaume-Uni : une génération sans tabac dès le 1er janvier",
-     "summary": "À partir du 1er janvier 2027, au Royaume-Uni, toutes les personnes nées à partir de 2009 ne pourront jamais acheter légalement de cigarettes, même à 30 ou 50 ans. Une mesure radicale pour éradiquer le tabac, première cause de décès évitable. Elle suscite des critiques outre-Manche, tandis qu'en France l'association Contre-Feu plaide pour suivre cet exemple.",
-     "perspective": "La mesure divise : ses partisans y voient un levier de santé publique, ses détracteurs s'inquiètent de ses effets sur les libertés et du risque de marché parallèle.",
+     "title": "Cancer du sein : la dermopigmentation réparatrice prise en charge",
+     "summary": "L'arrêté encadrant la prise en charge de la dermopigmentation réparatrice, est paru au Journal officiel. Il faisait partie des derniers textes attendus, près de deux ans après le vote de la loi de février 2025 visant à améliorer la prise en charge du cancer du sein. Une avancée concrète pour les patientes.",
+     "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/le-royaume-uni-interdit-a-vie-la-vente-de-tabac-aux-generations-nees-a-partir-de-2009_8346674.html#xtor=RSS-3-%5Bsante%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/drogue-addictions/lutte-contre-le-tabagisme/reportage-au-royaume-uni-la-creation-d-une-premiere-generation-sans-tabac-en-2027-suscite-des-critiques_8346623.html#xtor=RSS-3-%5Bsante%5D"
-      },
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/drogue-addictions/lutte-contre-le-tabagisme/la-france-doit-prendre-exemple-sur-le-royaume-uni-pour-creer-une-generation-sans-tabac-plaide-l-association-contre-feu_8346707.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/sante/cancer/cancer-du-sein-l-arrete-concernant-la-prise-en-charge-de-la-dermopigmentation-reparatrice-paru-au-journal-officiel_8349434.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     },
     {
-     "title": "Choléra : une dose d'antibiotique protège les enfants",
-     "summary": "Une seule dose d'antibiotique réduit le risque de choléra chez les enfants vivant au contact de malades. Cette stratégie simple et peu coûteuse pourrait limiter la diffusion de la maladie au sein des familles touchées. Une piste précieuse contre cette maladie.",
+     "title": "Covid long : la plateforme de suivi des malades voit le jour",
+     "summary": "Cinq ans après le vote de la loi qui prévoyait sa création, une plateforme d'information et de suivi des malades du Covid long voit enfin le jour. Ce dispositif de « référencement et de prise en charge » doit permettre un meilleur suivi médical des patients.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://sante.lefigaro.fr/social/sante-publique/une-dose-d-antibiotique-reduit-le-risque-de-cholera-chez-les-enfants-20261228"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/maladie/coronavirus/la-plateforme-permettant-l-information-et-le-suivi-des-malades-d-un-covid-long-voit-enfin-le-jour_8348915.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
@@ -262,13 +250,13 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Remco Evenepoel admiratif de Paul Seixas",
-     "summary": "Battu par le Français lors du Tour de Lombardie, mais devant lui sur le Tour de France, Remco Evenepoel ne cache pas son admiration pour Paul Seixas et son talent. Le champion belge met toutefois en garde les supporters : « Il faut bien gérer la pression avec lui. » Le jeune coureur français fait partie des sportifs les plus attendus de l'année 2027.",
+     "title": "Mondial féminin, Coupe du monde de rugby : les rendez-vous de 2027",
+     "summary": "Coupe du monde féminine de football, Coupe du monde masculine de rugby, Tour de France… Avec de nombreuses compétitions de grande ampleur, le calendrier sportif 2027 promet d'être riche en émotions. De quoi noter dès maintenant les grandes dates dans son agenda, alors que plusieurs sportifs français, comme Victor Wembanyama ou Félix Lebrun, sont très attendus.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/cyclisme/remco-evenepoel/il-faut-bien-gerer-la-pression-avec-lui-remco-evenepoel-admiratif-de-la-saison-de-paul-seixas-et-de-son-talent_8346857.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.franceinfo.fr/sports/cyclisme/mondial-de-foot-feminin-coupe-du-monde-masculine-de-rugby-tour-de-france-les-evenements-sportifs-a-ne-pas-louper-en-2027_8331786.html#xtor=RSS-3-%5Bsports%5D"
       },
       {
        "name": "franceinfo",
@@ -277,24 +265,24 @@
      ]
     },
     {
-     "title": "Top 14 : Bordeaux-Bègles veut plus de constance",
-     "summary": "Quatrième du Top 14 après treize journées, l'Union Bordeaux-Bègles se montre plus dense et homogène que la saison passée. Toujours en lice pour un troisième titre européen consécutif, le club girondin doit encore « être plus constant et plus régulier », estime son manager Yannick Bru, qui dresse le bilan à mi-parcours.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-bordeaux-begles-doit-etre-plus-constant-et-plus-regulier-yannick-bru-fait-le-bilan-a-mi-parcours-20261228"
-      }
-     ]
-    },
-    {
-     "title": "Les sportifs français à suivre en 2027",
-     "summary": "Pauline van Baarle, Victor Wembanyama, Félix Lebrun… franceinfo dresse la liste des dix sportifs français les plus attendus en 2027. Une année qui s'annonce riche en rendez-vous, et pendant laquelle ces athlètes pourraient marquer l'actualité de leur empreinte.",
+     "title": "La Chine part à la conquête des sports d'hiver",
+     "summary": "En Chine, le ski connaît un essor spectaculaire. Le pays compte déjà 748 stations et 26 millions de skieurs, encouragés par les subventions publiques et la gratuité pour certains écoliers. Pékin veut désormais démocratiser les sports d'hiver.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/pauline-van-baarle-victor-wembanyama-felix-lebrun-les-10-sportifs-francais-les-plus-attendus-en-2027_8334894.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.franceinfo.fr/monde/chine/la-chine-part-a-la-conquete-des-sports-d-hiver_8349077.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    },
+    {
+     "title": "Lamine Yamal de retour à l'entraînement devant 6 000 fans",
+     "summary": "Bonne nouvelle pour le FC Barcelone : le prodige espagnol Lamine Yamal, 19 ans, a fait son retour à l'entraînement mardi, devant pas moins de 6 000 spectateurs venus l'encourager. Le jeune attaquant, très attendu par les supporters catalans, se rapproche ainsi d'un retour à la compétition.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/espagne/liga-bonne-nouvelle-pour-le-barca-lamine-yamal-de-retour-a-l-entrainement-20261229"
       }
      ]
     }
@@ -306,24 +294,28 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Frank Ocean dévoile un premier titre après six ans d'absence",
-     "summary": "Le musicien et chanteur américain Frank Ocean a dévoilé son premier titre en ligne après six ans d'absence. L'artiste, qui cultive le mystère autour de son processus créatif, travaillait sur un album au Japon et préparait également un film. Un retour qui ravira ses fans.",
+     "title": "PLK, Gims et Werenoi, albums les plus écoutés de 2026",
+     "summary": "Les albums de PLK, Gims et Werenoi sont les plus écoutés en France en 2026. Le rap occupe tout le top 5 des disques les plus écoutés de l'année, et la pop urbaine est largement majoritaire dans le classement. Une domination qui se confirme cette année encore.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/musique/le-musicien-et-chanteur-americain-frank-ocean-devoile-son-premier-titre-sur-la-toile-apres-six-ans-d-absence_8347286.html#xtor=RSS-3-%5Bculture%5D"
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/culture/musiques/les-albums-de-plk-gims-et-werenoi-sont-les-plus-ecoutes-en-france-en-2026-le-rap-domine-toujours-largement-le-classement-f24a3364-0375-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
-     "title": "« Les Cœurs affamés », la fantaisie retrouvée de Nanni Moretti",
-     "summary": "Dans son nouveau film, « Les Cœurs affamés », le cinéaste italien Nanni Moretti renoue avec la fantaisie et fait le plein de sentiments. Il raconte, sur près de vingt ans, un amour qui n'adviendra jamais vraiment entre Matteo, libraire à Rome incarné par Louis Garrel, et Greta. Une romance mélancolique saluée par la critique du Monde.",
+     "title": "« 9 temples vers le ciel », un pèlerinage familial en Thaïlande",
+     "summary": "Révélation du Festival de Cannes 2026, « 9 temples vers le ciel », premier long-métrage du Thaïlandais Sompot Chidgasornpongse, sort en salles ce mercredi. Le film embarque toute une famille dans un pèlerinage, offrant un formidable champ d'observation de la société thaïlandaise. Un road-movie presque ordinaire, au cœur du sacré, salué par la critique.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Monde",
-       "url": "https://www.lemonde.fr/culture/article/2026/12/29/dans-les-c-urs-affames-nanni-moretti-renoue-avec-la-fantaisie-en-faisant-le-plein-de-sentiments_6826202_3246.html"
+       "url": "https://www.lemonde.fr/culture/article/2026/12/29/9-temples-vers-le-ciel-en-thailande-un-voyage-familial-presque-ordinaire-au-c-ur-du-sacre_6826291_3246.html"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2026/12/30/les-films-a-l-affiche-9-temples-vers-le-ciel-you-can-see-everything-les-c-urs-affames_6826487_3246.html"
       }
      ]
     }
@@ -335,13 +327,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "La famille de Bonnie Tyler remercie l'hôpital qui l'a soignée",
-     "summary": "Le personnel soignant de l'hôpital de Faro, au Portugal, a reçu une centaine de colis de Noël garnis de la part des proches de la chanteuse britannique Bonnie Tyler, qui y avait été soignée jusqu'à sa mort. Un beau geste de reconnaissance envers les équipes qui l'ont accompagnée.",
+     "title": "Mécénat Chirurgie cardiaque fête 30 ans de vies sauvées",
+     "summary": "Grâce à des familles d'accueil bénévoles, l'association Mécénat Chirurgie cardiaque, qui fête ses 30 ans, permet à des enfants de pays défavorisés d'être opérés du cœur en France. Parmi eux, Boh Alassane, 4 ans, atteint d'une grave malformation cardiaque, a pu être sauvé avec l'aide d'Anna et Krzysztof, une famille d'accueil bénévole.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/musique/la-famille-de-bonnie-tyler-envoie-une-centaine-de-colis-de-noel-a-l-hopital-ou-la-chanteuse-a-ete-soignee-jusqu-a-sa-mort-20261228"
+       "url": "https://sante.lefigaro.fr/comment-anna-et-krzysztof-ont-aide-a-sauver-boh-alassane-4-ans-atteint-d-une-grave-malformation-cardiaque-20261229"
       }
      ]
     }
