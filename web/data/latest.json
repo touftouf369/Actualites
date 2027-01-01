@@ -1,92 +1,108 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T06:48+01:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T06:48+01:00",
  "reading_minutes": 7,
  "top": [
   {
-   "title": "Tempête Éric : un début d'année 2027 très agité",
-   "summary": "La tempête Éric arrive depuis l'Atlantique et balaiera une grande partie de la France le 1er janvier, avec de fortes pluies et des rafales jusqu'à 130 à 140 km/h sur les côtes et 100 km/h dans les terres. Au moins six départements sont placés en vigilance orange vent et pluie-inondation vendredi. Des vagues de huit mètres sont attendues à l'ouest de la Bretagne, des trains sont supprimés et plusieurs îles seront privées de liaisons maritimes.",
-   "perspective": "",
+   "title": "Tempête Éric : jusqu'à 67 départements en vigilance orange",
+   "summary": "Décrite par Météo-France comme une « bombe météorologique », la tempête Éric traverse la France ce 1er janvier, de 6 heures du matin au Nord-Ouest jusqu'à la mi-journée plus à l'est. Jusqu'à 67 départements, dont toute l'Île-de-France, sont placés en vigilance orange pour le vent, la pluie-inondation ou la neige. Des rafales jusqu'à 130 km/h sont attendues, le trafic ferroviaire est fortement perturbé et les Bretons sont appelés à rester chez eux.",
+   "perspective": "Les chiffres de vigilance ont évolué d'heure en heure selon les sources (52, 56, 63 puis 67 départements) : mieux vaut vérifier la carte de Météo-France pour son département.",
    "sources": [
     {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/meteo/video-tempete-eric-que-sait-on-de-la-bombe-meteo-qui-va-balayer-la-france_VN-202612310052.html"
-    },
-    {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-tempete-eric-des-rafales-de-vent-jusqu-a-130-km-h-attendues-en-bretagne_VN-202612310048.html"
-    },
-    {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/meteo/intemperies/tempete-eric-six-departements-places-en-vigilance-orange-vent-et-pluie-inondation-ce-vendredi_AN-202612310044.html"
-    },
-    {
      "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/meteo/des-rafales-jusqu-a-130-km-h-attendues-sur-les-cotes-francaises-faut-il-craindre-une-tempete-pour-inaugurer-2027-20261229"
+     "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231"
     },
     {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/voyages/conseils/plages-fermees-traversees-annulees-trains-a-l-arret-la-tempete-eric-contrarie-les-vacances-du-nouvel-an-20261230"
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-tempete-eric-une-bombe-meteorologique-va-s-abattre-sur-la-facade-atlantique_VN-202701010065.html"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-63-departements-en-vigilance-orange-et-appel-a-la-vigilance-pour-le-jour-de-lan-fd41947c-057a-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/meteo/video-tempete-eric-les-bretons-appeles-a-rester-chez-eux_VN-202701010066.html"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/meteo/video-tempete-eric-le-trafic-ferroviaire-fortement-perturbe_VN-202701010050.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html#xtor=RSS-3-[lestitres]"
     }
    ]
   },
   {
-   "title": "Cancer du pancréas : feu vert de la HAS pour le Rasonque",
-   "summary": "La Haute Autorité de santé a rendu mercredi un avis favorable sur le Rasonque, un médicament novateur contre le cancer du pancréas, qui devrait être disponible en France dès janvier. Pour l'oncologue Pascal Hammel, son remboursement est « une nouvelle très importante » : le traitement permet de freiner la maladie, sans pour autant la guérir. Des patients disent l'attendre « comme le messie ».",
+   "title": "Le monde a fêté son entrée en 2027",
+   "summary": "Des premières célébrations dans le Pacifique aux derniers coups de minuit sur le continent américain, la planète a basculé progressivement en 2027. À Sydney, un million de personnes se sont réunies au pied de l'Opéra pour assister à un feu d'artifice grandiose. Dans de nombreuses villes du monde, feux d'artifice, illuminations et rassemblements populaires ont accompagné le passage à la nouvelle année.",
    "perspective": "",
    "sources": [
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/cancer/le-remboursement-du-rasonque-medicament-contre-le-cancer-du-pancreas-est-une-nouvelle-tres-importante-dans-notre-discipline-salue-l-oncologue-pascal-hammel_8350439.html#xtor=RSS-3-%5Bsante%5D"
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/nouvel-an-2027-tour-du-monde-des-premieres-celebrations_8351795.html#xtor=RSS-3-%5Bculture%5D"
     },
     {
-     "name": "Le Figaro",
-     "url": "https://sante.lefigaro.fr/medecine/on-attend-ce-medicament-comme-le-messie-le-rasonque-nouvel-espoir-des-patients-atteints-du-cancer-du-pancreas-20261230"
-    }
-   ]
-  },
-  {
-   "title": "Rappels : du thon et du saumon fumé à ne pas consommer",
-   "summary": "Cinq références de thon en boîte de la marque La Compagnie Bretonne, commercialisées depuis janvier, sont rappelées dans toute la France après la détection d'une teneur excessive en PFOS, un « polluant éternel ». Par ailleurs, un lot de saumon fumé Capitaine Cook, vendu chez Intermarché entre le 2 et le 18 décembre, est rappelé pour risque de listériose. Il ne faut pas le consommer et le rapporter en magasin.",
-   "perspective": "",
-   "sources": [
+     "name": "RFI",
+     "url": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde"
+    },
     {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/conso/commercialisees-depuis-janvier-des-boites-de-thon-rappelees-dans-toute-la-france-apres-la-detection-de-polluants-eternels-20261230"
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/diaporama/diaporama-4273000-images-feux-artifice-illuminations-monde-fete-beaute-2027?at_medium=display&at_campaign=149"
     },
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/alimentation/un-lot-de-saumon-fume-vendu-par-intermarche-rappele-pour-risque-de-listeriose_8349578.html#xtor=RSS-3-%5Bsante%5D"
-    },
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/30/un-lot-de-saumon-fume-vendu-par-intermarche-fait-l-objet-d-un-rappel-en-raison-de-la-presence-possible-de-listeriose_6826570_3224.html"
+     "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html#xtor=RSS-3-[lestitres]"
     }
    ]
   },
   {
-   "title": "La grippe marque le pas, le Covid recule",
-   "summary": "Du 21 au 27 décembre, le recours aux soins pour grippe ou syndrome grippal a diminué en ville et s'est stabilisé à l'hôpital, selon les dernières données de Santé publique France. Le Covid-19 recule également. En revanche, la bronchiolite poursuit sa progression. Une accalmie bienvenue pour les soignants.",
+   "title": "Dépistage néonatal : deux nouvelles maladies rares",
+   "summary": "À partir du 1er septembre 2027, deux nouvelles maladies métaboliques rares, le déficit en biotinidase et la galactosémie, seront recherchées lors du dépistage à la naissance en France. Elles s'ajoutent aux seize autres maladies déjà détectées grâce au prélèvement sanguin réalisé chez les nouveau-nés, ce qui portera leur nombre total à dix-huit. Un dépistage précoce permet une prise en charge rapide.",
    "perspective": "",
    "sources": [
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sante/article/2026/12/30/l-epidemie-de-grippe-marque-le-pas-en-france-le-covid-recule-mais-la-bronchiolite-continue-sa-progression_6826619_1651302.html"
+     "url": "https://www.lemonde.fr/sante/article/2026/12/31/deux-nouvelles-maladies-rares-seront-recherchees-lors-des-depistages-a-la-naissance-en-france-a-partir-de-septembre-2027_6826999_1651302.html"
     },
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/maladie/grippe/l-epidemie-de-grippe-marque-le-pas-en-france-et-le-covid-recule_8350358.html#xtor=RSS-3-%5Bsante%5D"
+     "url": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-%5Bsante%5D"
+    }
+   ]
+  },
+  {
+   "title": "Ce qui change au 1er janvier pour votre budget",
+   "summary": "Comme chaque année, le 1er janvier apporte son lot de nouveautés : hausse du prix du gaz de 3,9 % et du passe Navigo, gel des APL, nouvelles règles pour le cumul emploi-retraite, tarifs des timbres et certains soins moins bien remboursés. Autre changement concret : se garer sur les places situées en amont des passages piétons devient illégal et sera verbalisé.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4272602-20261231-chaudieres-loyers-soins-timbres-change-1er-janvier-2027?at_medium=display&at_campaign=149"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4272581-20261231-nouvelle-regle-stationnement-pourrait-couter-cher-1er-janvier?at_medium=display&at_campaign=149"
     }
    ]
   }
  ],
  "figure": {
-  "value": "13e",
-  "explanation": "Le rang de la France pour le nombre d'articles scientifiques publiés en 2024, contre la 6e place en 2005.",
+  "value": "+423 %",
+  "explanation": "La hausse des inscriptions à HBO Max en un seul week-end, après le lancement de la série Harry Potter le 25 décembre 2026.",
   "sources": [
    {
-    "name": "Le Monde",
-    "url": "https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html"
+    "name": "Numerama",
+    "url": "https://www.numerama.com/pop-culture/2411183-le-marche-soriente-vers-une-consommation-reactive-harry-potter-sur-hbo-max-fait-jusqua-423-dinscriptions-en-un-seul-week-end.html"
    }
   ]
  },
@@ -97,35 +113,35 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Les librairies traversent une période difficile",
-     "summary": "Le livre est en crise : les ventes ont baissé de 6,2 % au premier semestre, sur fond de baisse de la lecture et de concurrence des écrans. Certaines librairies mettent la clé sous la porte, tandis que d'autres parviennent à survivre. Un secteur fragilisé par l'évolution des habitudes de lecture.",
+     "title": "Gaz : pourquoi les prix augmentent encore",
+     "summary": "Le prix du gaz augmente de nouveau de 3,9 % au 1er janvier pour des millions de Français, soit une hausse de plus de 60 % en un an. Une évolution qui peut surprendre, alors que les cours mondiaux sont en baisse, grâce notamment à un hiver plus doux.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/baisse-de-la-lecture-concurrence-des-ecrans-les-librairies-traversent-une-periode-difficile_8350505.html#xtor=RSS-3-%5Beconomie%5D"
+       "url": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     },
     {
-     "title": "Huîtres plus petites et plus rares après la sécheresse",
-     "summary": "Frappés par la sécheresse de l'été 2026, les ostréiculteurs ont perdu jusqu'à 30 % de leur production. Les huîtres sont donc plus petites et plus rares cette année. Malgré de bonnes ventes pendant les fêtes, les éleveurs craignent « la double peine », avec une baisse du pouvoir d'achat des consommateurs.",
+     "title": "Le CDI partagé séduit de plus en plus de jeunes",
+     "summary": "Et si l'on pouvait travailler pour plusieurs entreprises avec un seul CDI ? C'est possible grâce au CDI partagé, un contrat qui séduit de plus en plus de jeunes cherchant à allier flexibilité. Une alternative aux contrats courts.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/alimentation/des-huitres-plus-petites-et-moins-abrares-frappes-par-la-secheresse-et-la-baisse-du-pouvoir-d-achat-les-ostreiculteurs-craignent-la-double-peine_8348804.html#xtor=RSS-3-%5Bsante%5D"
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/emploi-les-cdi-partages-representent-ils-une-alternative-aux-contrats-courts_8351450.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     },
     {
-     "title": "Retours de vacances : samedi classé rouge dans l'Est",
-     "summary": "Pour les retours de vacances, Bison Futé classe la journée de samedi rouge dans le sens des retours dans le Grand-Est et en Bourgogne-Franche-Comté notamment. La circulation sera également difficile en Auvergne-Rhône-Alpes. Avec la tempête Éric attendue la veille, mieux vaut anticiper son trajet.",
+     "title": "Free2move arrête l'autopartage à Paris",
+     "summary": "Par mail, Free2move a annoncé à ses clients parisiens qu'il cessera son service d'autopartage à Paris le 31 janvier 2027. Une surprise, car le service n'avait pas évoqué publiquement un tel arrêt jusqu'ici. Les abonnés parisiens devront trouver une autre solution.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/decouverte/vacances/pour-le-retour-de-vacances-la-circulation-sera-difficile-en-auvergne-rhone-alpes-et-dans-l-est-de-la-france-samedi_8350532.html#xtor=RSS-3-[lestitres]"
+       "name": "Numerama",
+       "url": "https://www.numerama.com/vroom/2411263-cest-la-fin-de-free2move-le-service-dautopartage-annonce-son-arret-a-paris.html"
       }
      ]
     }
@@ -137,35 +153,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "L'océan a connu des températures record en 2026",
-     "summary": "En 2026, l'océan a connu des températures inédites, en intensité comme en durée. Reflets de la crise climatique et aggravées par le phénomène « super El Niño » en cours depuis mai, les anomalies de température à la surface des mers se sont multipliées. « Le stress thermique s'est accumulé tout au long de l'année ».",
+     "title": "Un réveillon sur la banquise pour l'équipage de Tara Polaris",
+     "summary": "Partis de Bretagne cet été, les douze membres de la mission scientifique française Tara Polaris sont prisonniers des glaces au pôle Nord. Pour eux, le réveillon a été hors du commun : marcher sur la banquise ou boire un verre de champagne sous une aurore boréale. Une fête unique.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sciences/marcher-sur-la-banquise-ou-boire-un-verre-de-champagne-sous-une-aurore-boreale-un-reveillon-hors-du-commun-pour-l-equipage-de-tara-polaris_8351036.html#xtor=RSS-3-%5Bsciences%5D"
       }
      ]
     },
     {
-     "title": "Le gui entre au Guinness des records",
-     "summary": "Avant le Nouvel An, le gui, sous lequel la coutume veut que l'on s'embrasse lors du réveillon, entre au Guinness des records. Son code génétique est trente fois plus grand que celui de l'être humain : chaque cellule de cet arbrisseau aux baies blanches renferme environ 60 mètres d'ADN. Une petite plante qui cache un génome hors norme.",
+     "title": "Les tempêtes comme Éric sont-elles dopées par le réchauffement ?",
+     "summary": "Alors que la tempête Éric traverse la France, la question se pose : le réchauffement climatique rend-il ces tempêtes plus fréquentes ou plus violentes ? Si le dérèglement du climat ne semble pas en cause de façon évidente, la question fait l'objet d'analyses de la part des scientifiques.",
      "perspective": "",
      "sources": [
       {
        "name": "Libération",
-       "url": "https://www.liberation.fr/sciences/avant-le-nouvel-an-le-gui-entre-au-guinness-des-records-avec-un-code-adn-30-fois-plus-grand-que-celui-de-lhumain-20261231_TCYVE4ZMQJFKBBI7TC3RTNL7ZQ/"
+       "url": "https://www.liberation.fr/environnement/climat/les-tempetes-comme-eric-qui-traverse-la-france-pour-le-nouvel-an-sont-elles-dopees-par-le-rechauffement-20270101_JGNH5QCZOJEEVCQMSBPGTDG6MU/"
       }
      ]
     },
     {
-     "title": "Le bathyscaphe FNRS-III, pionnier des abysses, bientôt restauré",
-     "summary": "Fleuron des missions sous-marines françaises du milieu du XXe siècle, le bathyscaphe FNRS-III fut l'un des premiers explorateurs des grandes profondeurs. Il rouille aujourd'hui à Toulon, mais va bientôt faire peau neuve. Un témoin précieux de l'histoire de l'exploration sous-marine.",
+     "title": "Il y a 4 000 ans, les Babyloniens prenaient déjà des résolutions",
+     "summary": "Les bonnes résolutions du Nouvel An ne datent pas d'hier : il y a 4 000 ans, les Babyloniens faisaient déjà des promesses pour la nouvelle année. Cette tradition ancienne a traversé les siècles et les civilisations pour devenir le rituel que l'on connaît aujourd'hui.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/31/la-belle-aventure-du-bathyscaphe-ce-sous-marin-qui-fut-le-premier-explorateur-des-abysses-bientot-restaure-a-toulon_6826945_1650684.html"
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sciences/actualites/reveillon-il-y-4-000-ans-babyloniens-faisaient-deja-promesses-nouvelle-annee-voici-ce-quest-devenue-cette-etrange-tradition-140594/#xtor%3DRSS-8"
       }
      ]
     }
@@ -177,39 +193,43 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "Snapchat limitera les ados à 90 minutes par jour aux États-Unis",
-     "summary": "Dans une grande partie des États-Unis, les utilisateurs de Snapchat de moins de 18 ans ne pourront plus, par défaut, utiliser l'application plus de 90 minutes par jour. Ils n'auront plus non plus accès aux contenus entre minuit et 6 heures du matin. L'application accepte ainsi à son tour de restreindre l'accès des adolescents.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/pixels/article/2026/12/30/snapchat-les-adolescents-ne-pourront-pas-passer-plus-de-quatre-vingt-dix-minutes-par-jour-sur-l-application-dans-une-grande-partie-des-etats-unis_6826629_4408996.html"
-      },
-      {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/economie/economie-numerique/aux-etats-unis-snapchat-accepte-a-son-tour-de-restreindre-lacces-des-adolescents-a-son-application-20261230_44O6NRNKL5CD7OHKJAWLLWLHSM/"
-      }
-     ]
-    },
-    {
-     "title": "Maths : un anonyme affirme avoir résolu une partie d'un immense chantier",
-     "summary": "Un compte anonyme affirme avoir bouclé une large part de la « grande unification » des mathématiques, l'un des plus grands chantiers de la discipline depuis soixante ans. Les vérifications menées par ordinateur n'ont pour l'instant trouvé aucune erreur dans son travail. Une annonce qui intrigue la communauté.",
-     "perspective": "La démonstration doit encore être examinée en détail par les mathématiciens avant d'être considérée comme acquise.",
-     "sources": [
-      {
-       "name": "Numerama",
-       "url": "https://www.numerama.com/tech/2410587-un-anonyme-affirme-avoir-resolu-une-partie-de-la-grande-unification-des-maths-et-les-ordinateurs-nont-trouve-aucune-erreur-pour-linstant.html"
-      }
-     ]
-    },
-    {
-     "title": "ChatGPT pourrait bientôt diagnostiquer les bruits de votre voiture",
-     "summary": "Grâce à son nouveau modèle GPT-6.3 Astra, ChatGPT est capable d'analyser directement des enregistrements audio. L'intelligence artificielle pourrait ainsi aider les automobilistes à identifier l'origine d'un bruit suspect sur leur véhicule. Un outil qui pourrait devenir un allié des conducteurs.",
+     "title": "WhatsApp se prépare aux ordinateurs quantiques",
+     "summary": "Face aux futures menaces de l'informatique quantique, WhatsApp prépare déjà l'avenir. Meta a commencé à déployer un nouveau système de chiffrement post-quantique, avec pour objectif de renforcer la confidentialité des conversations.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/jai-un-bruit-chatgpt-pourrait-bientot-trouver-la-panne-a-votre-place.html"
+       "url": "https://www.01net.com/actualites/vos-messages-whatsapp-bientot-a-lepreuve-des-ordinateurs-quantiques.html"
+      }
+     ]
+    },
+    {
+     "title": "Fermat : un concours de preuve assistée par IA",
+     "summary": "Un mathématicien du MIT a lancé un concours pour obtenir la preuve informatique la plus courte possible du célèbre théorème de Fermat. Aidés par des intelligences artificielles, des mathématiciens s'affrontent pour dompter cette preuve monstre, « encore trop grosse pour tenir dans la marge », en clin d'œil à la fameuse note de Pierre de Fermat.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://www.numerama.com/tech/2411253-encore-trop-grosse-pour-tenir-dans-la-marge-des-matheux-saffrontent-a-coups-dia-pour-dompter-la-preuve-monstre-du-theoreme-de-fermat.html"
+      }
+     ]
+    },
+    {
+     "title": "Sites du ministère de l'Intérieur fermés trois jours",
+     "summary": "Après plusieurs cyberattaques et une compromission de données confirmée, tous les sites ouverts au public du ministère de l'Intérieur sont fermés pendant trois jours pour effectuer les vérifications nécessaires. La plateforme France Titres avait déjà été suspendue après un piratage. Un pirate revendique sa quatrième attaque contre des institutions françaises en une semaine.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]"
+      },
+      {
+       "name": "Libération",
+       "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html"
       }
      ]
     }
@@ -221,28 +241,24 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "Pastilles et sirops : efficaces contre les virus ?",
-     "summary": "La majorité des maux de gorge, rhumes et bronchites de l'hiver sont d'origine virale et guérissent spontanément en quelques jours grâce au système immunitaire. Les pastilles et sirops n'agissent que de manière mécanique ou locale : ils peuvent soulager les symptômes, mais ne combattent pas le virus.",
+     "title": "En Guyane, le CHU enfin opérationnel",
+     "summary": "Dix-huit mois après la convention passée entre l'hôpital de Cayenne et l'université de Guyane, la fusion des trois établissements hospitaliers du territoire donne naissance, ce 1er janvier, à un centre hospitalier universitaire. Une étape attendue, même si le nouveau CHU est déjà sous pression budgétaire.",
      "perspective": "",
      "sources": [
       {
-       "name": "BFMTV",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-les-pastilles-et-sirops-sont-ils-vraiment-efficaces-contre-les-virus_VN-202612310041.html"
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/societe/article/2026/12/31/en-guyane-le-centre-hospitalier-universitaire-enfin-operationnel-mais-deja-sous-pression-budgetaire_6826997_3224.html"
       }
      ]
     },
     {
-     "title": "Handiconsult : des consultations adaptées au handicap",
-     "summary": "Expérimentées depuis 2015 dans près de 60 départements, les consultations Handiconsult, spécialisées dans l'accueil des personnes en situation de handicap, devraient être généralisées progressivement. Elles offrent une solution aux patients pour qui le parcours de soins classique est difficile, notamment ceux qui s'agitent à l'hôpital.",
+     "title": "Cinq résolutions faciles pour bien vieillir",
+     "summary": "Et si certaines des meilleures habitudes pour bien vieillir étaient aussi les plus agréables ? Le Figaro dresse la liste de cinq bonnes résolutions, faciles à tenir, qui font du bien à la santé tout en donnant du plaisir.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/societe/article/2026/12/30/quand-il-voit-les-hopitaux-il-s-agite-il-y-a-passe-trop-de-temps-handiconsult-une-solution-quand-le-handicap-entrave-le-parcours-de-soins_6826584_3224.html"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/societe/article/2026/12/30/le-combat-de-pascal-jacob-pour-l-acces-aux-soins-des-personnes-vivant-avec-un-handicap_6826579_3224.html"
+       "name": "Le Figaro",
+       "url": "https://sante.lefigaro.fr/medecine/ces-cinq-bonnes-resolutions-faciles-a-tenir-qui-vous-aideront-a-bien-vieillir-20261231"
       }
      ]
     }
@@ -254,35 +270,39 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "2026, l'année de la prise de pouvoir des jeunes Français",
-     "summary": "Paul Seixas, Victor Wembanyama, Arthur Fils, Louis Bielle-Biarrey, Dominique Malonga, Elena Colas, Désiré Doué ou encore Mary-Ambre Moluh : âgés de 16 à 23 ans, ces sportifs français ont marqué 2026 par leur précocité inédite. Une génération talentueuse qui a pris le pouvoir dans de nombreuses disciplines.",
+     "title": "Tennis : la saison 2027 démarre",
+     "summary": "Les joueuses et joueurs entament la saison 2027 dès ce vendredi, avec pas mal d'interrogations. Alexander Zverev, numéro un mondial, est-il en sursis ? Qui sera la nouvelle reine du circuit féminin ?",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/seixas-malonga-fils-wembanyama-2026-annee-de-prise-de-pouvoir-de-jeunes-francais-a-la-precocite-inedite_8348573.html#xtor=RSS-3-%5Bsports%5D"
+       "url": "https://www.franceinfo.fr/sports/tennis/qui-pour-etre-la-nouvelle-reine-du-circuit-alexander-zverev-numero-un-en-sursis-la-saison-2027-de-tennis-en-quatre-questions_8351093.html#xtor=RSS-3-%5Bsports%5D"
       }
      ]
     },
     {
-     "title": "Samir Aït Saïd cherche de nouveaux sponsors",
-     "summary": "À moins de deux ans des Jeux olympiques d'été de 2028, le gymnaste français Samir Aït Saïd, champion du monde, a besoin de nouveaux financements pour continuer à s'entraîner. « Je me donnerai les moyens à 200 % », assure-t-il.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/reportage-je-me-donnerais-les-moyens-a-200-le-champion-mondial-de-gymnastique-samir-ait-said-a-la-recherche-de-nouveaux-sponsors_8349815.html#xtor=RSS-3-%5Bsports%5D"
-      }
-     ]
-    },
-    {
-     "title": "Nikola Karabatic : « En vieillissant, mon regard a changé »",
-     "summary": "Présent aux Étoiles du sport à Tignes, Nikola Karabatic, légende du handball français, s'est confié au Figaro sur la notion d'héritage, si précieuse dans la réussite du handball hexagonal. L'ancien Expert explique que son regard a évolué avec l'âge.",
+     "title": "Antoine Dupont, joueur le plus décisif d'Europe en 2026",
+     "summary": "Selon l'agence de statistiques Opta, le capitaine du XV de France Antoine Dupont a été décisif à 32 reprises en 2026, loin devant la concurrence. Il affole encore les compteurs.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/handball/en-vieillissant-mon-regard-a-change-les-confidences-au-figaro-de-nikola-karabatic-legende-du-handball-20261230"
+       "url": "https://www.lefigaro.fr/sports/rugby/rugby-joueur-le-plus-decisif-d-europe-en-2026-antoine-dupont-affole-encore-les-compteurs-20261231"
+      }
+     ]
+    },
+    {
+     "title": "NBA : Draymond Green échangé contre Anthony Davis",
+     "summary": "Les Golden State Warriors ont officialisé jeudi l'arrivée d'Anthony Davis, en provenance de Washington, en échange de Draymond Green, pilier historique de la franchise avec laquelle il a remporté quatre titres. Un pari ambitieux pour offrir à Stephen Curry la possibilité de décrocher un cinquième titre NBA.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/basket/nba/nba-les-warriors-tournent-la-page-draymond-green-echange-contre-anthony-davis-20270101"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/basket/nba/nba-avec-anthony-davis-golden-state-s-offre-un-pari-pour-couronner-une-derniere-fois-curry-20261231"
       }
      ]
     }
@@ -294,28 +314,24 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "L'écrivaine Paula Jacques est morte à 77 ans",
-     "summary": "L'écrivaine et ancienne voix de France Inter Paula Jacques est morte le 29 décembre, à l'âge de 77 ans. Elle avait obtenu le prix Femina en 1991 pour son roman « Déborah et les anges dissipés », avant d'entrer au jury de ce prix. Les livres, la radio et l'Égypte, ont été au cœur de sa vie et de son œuvre.",
+     "title": "Le concert du Nouvel An de Vienne en direct",
+     "summary": "Le prestigieux concert du Nouvel An de l'Orchestre philharmonique de Vienne revient pour sa 87e édition, à suivre en direct sur France 2 et France Musique. Un rendez-vous annuel de la musique classique, pour commencer l'année au son du « Beau Danube bleu ».",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/culture/article/2026/12/30/paula-jacques-ecrivaine-et-ancienne-voix-de-france-inter-est-morte-a-l-age-de-77-ans_6826626_3246.html"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/musique/classique/ce-qu-il-faut-savoir-sur-le-concert-du-nouvel-an-de-vienne-2027-a-suivre-en-direct-sur-france-2-et-france-musique_8351465.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     },
     {
-     "title": "Adèle Hugo sort de l'ombre de son père",
-     "summary": "La Maison de Victor Hugo, à Paris, met au jour les écrits d'Adèle Hugo, la fille de l'auteur des « Misérables ». Son journal et ses partitions de musique donnent une image plus nuancée de cette femme au destin longtemps oublié. Une redécouverte, au-delà de la figure du grand écrivain.",
+     "title": "Nick Park, père de Wallace et Gromit, fait chevalier",
+     "summary": "À 68 ans, le réalisateur britannique Nick Park rejoint le cercle des chevaliers, distingué par Charles III pour sa contribution à la culture, aux industries créatives et aux œuvres caritatives. Une consécration pour celui qui a donné vie, en pâte à modeler, au célèbre duo Wallace et Gromit.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/culture/dans-l-ombre-de-victor-hugo-le-destin-oublie-de-sa-fille-adele-bientot-revele-20261230"
+       "url": "https://www.lefigaro.fr/cinema/nick-park-le-pere-de-wallace-et-gromit-distingue-par-charles-iii-20261231"
       }
      ]
     }
@@ -327,13 +343,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "À Dunkerque, un resto U divise par deux son gaspillage",
-     "summary": "En deux ans, le restaurant universitaire de Dunkerque a divisé par deux sa quantité de déchets organiques. Pour y parvenir, il a travaillé avec une entreprise qui s'appuie sur la reconnaissance d'images, en traquant le gaspillage à coups de photos. Un exemple concret de lutte contre le gaspillage alimentaire.",
+     "title": "À 82 ans, DJ Gloria fait danser les seniors",
+     "summary": "En Suède, une octogénaire fait carton plein : à 82 ans, DJ Gloria fait danser les plus de 50 ans, qui ne demandent qu'à s'apprêter et passer un moment festif. « Je remplis la piste en une minute », s'amuse-t-elle. Franceinfo s'est rendu à l'une de ses soirées.",
      "perspective": "",
      "sources": [
       {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/environnement/alimentation/au-resto-u-de-dunkerque-le-gaspillage-alimentaire-se-traque-a-coups-de-photos-20261231_RPN5TZYLEVHPBKBSW6NNLAJYIM/"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/reportage-je-remplis-la-piste-en-une-minute-a-82-ans-dj-gloria-fait-danser-les-seniors-en-suede_8351354.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     }
