@@ -1,108 +1,84 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T06:48+01:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T06:48+01:00",
  "reading_minutes": 7,
  "top": [
   {
-   "title": "Tempête Éric : jusqu'à 67 départements en vigilance orange",
-   "summary": "Décrite par Météo-France comme une « bombe météorologique », la tempête Éric traverse la France ce 1er janvier, de 6 heures du matin au Nord-Ouest jusqu'à la mi-journée plus à l'est. Jusqu'à 67 départements, dont toute l'Île-de-France, sont placés en vigilance orange pour le vent, la pluie-inondation ou la neige. Des rafales jusqu'à 130 km/h sont attendues, le trafic ferroviaire est fortement perturbé et les Bretons sont appelés à rester chez eux.",
-   "perspective": "Les chiffres de vigilance ont évolué d'heure en heure selon les sources (52, 56, 63 puis 67 départements) : mieux vaut vérifier la carte de Météo-France pour son département.",
+   "title": "Tempête Éric : Landes et Gironde en vigilance rouge",
+   "summary": "Après le passage de la tempête Éric le jour de l'An, avec des rafales jusqu'à 140 km/h sur les côtes bretonnes, la Gironde et les Landes restent ce samedi en vigilance rouge pluie-inondation, tandis qu'une douzaine d'autres départements sont en orange. Environ 550 000 foyers ont été privés d'électricité, surtout dans la moitié nord, et la circulation des trains a été perturbée dans presque toutes les régions. La tempête a fait cinq blessés, dont deux graves.",
+   "perspective": "Le nombre de départements en vigilance orange varie selon les sources et l'heure de publication (12 ou 17) : la carte de Météo-France fait foi.",
    "sources": [
     {
-     "name": "Le Figaro",
-     "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231"
-    },
-    {
      "name": "BFMTV",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-tempete-eric-une-bombe-meteorologique-va-s-abattre-sur-la-facade-atlantique_VN-202701010065.html"
+     "url": "https://www.bfmtv.com/meteo/video-tempete-eric-550-000-foyers-sont-prives-d-electricite-en-france_VN-202701020055.html"
     },
     {
      "name": "Ouest-France",
-     "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-63-departements-en-vigilance-orange-et-appel-a-la-vigilance-pour-le-jour-de-lan-fd41947c-057a-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+     "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-cinq-blesses-des-foyers-prives-delectricite-les-landes-et-la-gironde-en-vigilance-rouge-e9bceec4-066a-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
     },
     {
      "name": "BFMTV",
-     "url": "https://www.bfmtv.com/meteo/video-tempete-eric-les-bretons-appeles-a-rester-chez-eux_VN-202701010066.html"
+     "url": "https://www.bfmtv.com/meteo/video-tempete-eric-la-gironde-et-les-landes-restent-en-vigilance-rouge-pluie-inondations_VN-202701020054.html"
     },
     {
-     "name": "BFMTV",
-     "url": "https://www.bfmtv.com/meteo/video-tempete-eric-le-trafic-ferroviaire-fortement-perturbe_VN-202701010050.html"
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101"
     },
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html#xtor=RSS-3-[lestitres]"
+     "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/videos/video/2027/01/01/tempete-eric-les-images-de-son-passage-sur-les-cotes-bretonnes_6827318_1669088.html"
     }
    ]
   },
   {
-   "title": "Le monde a fêté son entrée en 2027",
-   "summary": "Des premières célébrations dans le Pacifique aux derniers coups de minuit sur le continent américain, la planète a basculé progressivement en 2027. À Sydney, un million de personnes se sont réunies au pied de l'Opéra pour assister à un feu d'artifice grandiose. Dans de nombreuses villes du monde, feux d'artifice, illuminations et rassemblements populaires ont accompagné le passage à la nouvelle année.",
+   "title": "Wembanyama bat un nouveau record des Spurs",
+   "summary": "Lors du dernier match NBA de 2026, jeudi face aux Hornets, Victor Wembanyama a porté à 19 matchs d'affilée à 25 points ou plus le record des San Antonio Spurs. Le Français y a ajouté 13 rebonds et quatre contres. De quoi faire briller les Spurs pour le Nouvel An.",
    "perspective": "",
    "sources": [
     {
      "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/nouvel-an-2027-tour-du-monde-des-premieres-celebrations_8351795.html#xtor=RSS-3-%5Bculture%5D"
-    },
+     "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/wemby-bat-un-nouveau-record-en-nba-et-fait-briller-les-spurs-face-aux-hornets-pour-le-nouvel-an_8352296.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "title": "Le RER B reprend au sud de Paris",
+   "summary": "Après quatorze jours sans train entre Antony et Le Guichet, à la suite d'un incendie, la ligne B du RER rouvre ce samedi matin avec « un service normal ». Une bonne nouvelle pour les usagers, privés de trains depuis deux semaines.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html"
+    }
+   ]
+  },
+  {
+   "title": "Ventes de voitures neuves en hausse, portées par l'électrique",
+   "summary": "En France, 2026 a été l'année du rebond pour l'automobile : après plusieurs années de recul, les ventes de voitures neuves sont reparties à la hausse de 6,55 %, soit 1 739 059 voitures. La flambée des prix des carburants a poussé les automobilistes vers l'électrique, en neuf comme en occasion : la Renault Zoé d'occasion se vend désormais en huit jours, avec des prix en hausse de 29 %.",
+   "perspective": "",
+   "sources": [
     {
      "name": "RFI",
-     "url": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde"
+     "url": "https://www.rfi.fr/fr/france/20270101-les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-port%C3%A9es-par-l-%C3%A9lectrique"
     },
     {
-     "name": "20 Minutes",
-     "url": "https://www.20minutes.fr/diaporama/diaporama-4273000-images-feux-artifice-illuminations-monde-fete-beaute-2027?at_medium=display&at_campaign=149"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html#xtor=RSS-3-[lestitres]"
-    }
-   ]
-  },
-  {
-   "title": "Dépistage néonatal : deux nouvelles maladies rares",
-   "summary": "À partir du 1er septembre 2027, deux nouvelles maladies métaboliques rares, le déficit en biotinidase et la galactosémie, seront recherchées lors du dépistage à la naissance en France. Elles s'ajoutent aux seize autres maladies déjà détectées grâce au prélèvement sanguin réalisé chez les nouveau-nés, ce qui portera leur nombre total à dix-huit. Un dépistage précoce permet une prise en charge rapide.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/sante/article/2026/12/31/deux-nouvelles-maladies-rares-seront-recherchees-lors-des-depistages-a-la-naissance-en-france-a-partir-de-septembre-2027_6826999_1651302.html"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html#xtor=RSS-3-%5Bsante%5D"
-    }
-   ]
-  },
-  {
-   "title": "Ce qui change au 1er janvier pour votre budget",
-   "summary": "Comme chaque année, le 1er janvier apporte son lot de nouveautés : hausse du prix du gaz de 3,9 % et du passe Navigo, gel des APL, nouvelles règles pour le cumul emploi-retraite, tarifs des timbres et certains soins moins bien remboursés. Autre changement concret : se garer sur les places situées en amont des passages piétons devient illégal et sera verbalisé.",
-   "perspective": "",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html"
-    },
-    {
-     "name": "20 Minutes",
-     "url": "https://www.20minutes.fr/societe/4272602-20261231-chaudieres-loyers-soins-timbres-change-1er-janvier-2027?at_medium=display&at_campaign=149"
-    },
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html#xtor=RSS-3-%5Beconomie%5D"
-    },
-    {
-     "name": "20 Minutes",
-     "url": "https://www.20minutes.fr/societe/4272581-20261231-nouvelle-regle-stationnement-pourrait-couter-cher-1er-janvier?at_medium=display&at_campaign=149"
+     "name": "01net",
+     "url": "https://www.01net.com/actualites/renault-zoe-occasion-93-annonces-moins-vendue-8-jours-prix-hausse-29.html"
     }
    ]
   }
  ],
  "figure": {
-  "value": "+423 %",
-  "explanation": "La hausse des inscriptions à HBO Max en un seul week-end, après le lancement de la série Harry Potter le 25 décembre 2026.",
+  "value": "37 000",
+  "explanation": "Le nombre de centenaires en France aujourd'hui, contre 8 000 au début des années 2000.",
   "sources": [
    {
-    "name": "Numerama",
-    "url": "https://www.numerama.com/pop-culture/2411183-le-marche-soriente-vers-une-consommation-reactive-harry-potter-sur-hbo-max-fait-jusqua-423-dinscriptions-en-un-seul-week-end.html"
+    "name": "franceinfo",
+    "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/la-france-a-des-chances-de-compter-160-000-centenaires-en-2070-comment-expliquer-cette-explosion-de-la-longevite_8352176.html#xtor=RSS-3-%5Bsante%5D"
    }
   ]
  },
@@ -113,35 +89,39 @@
    "color": "#0F7A4A",
    "items": [
     {
-     "title": "Gaz : pourquoi les prix augmentent encore",
-     "summary": "Le prix du gaz augmente de nouveau de 3,9 % au 1er janvier pour des millions de Français, soit une hausse de plus de 60 % en un an. Une évolution qui peut surprendre, alors que les cours mondiaux sont en baisse, grâce notamment à un hiver plus doux.",
-     "perspective": "",
+     "title": "Médicaments moins bien remboursés en 2027",
+     "summary": "Pour faire des économies, l'Assurance-maladie remboursera moins bien en 2027 plusieurs médicaments dont l'efficacité est jugée « modérée » ou « faible », comme le Vogalène, le Tiorfan ou le Spasfon. La plupart des mutuelles devraient compenser, mais au prix d'une hausse de leurs tarifs de 7 % en moyenne. Face à cette hausse, de plus en plus de Français choisissent de se passer de complémentaire santé.",
+     "perspective": "Pour l'économiste Victor Duchesne, ces déremboursements relèvent avant tout « d'un jeu comptable » entre Sécurité sociale et mutuelles.",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html#xtor=RSS-3-%5Beconomie%5D"
+       "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html#xtor=RSS-3-%5Beconomie%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html#xtor=RSS-3-%5Beconomie%5D"
       }
      ]
     },
     {
-     "title": "Le CDI partagé séduit de plus en plus de jeunes",
-     "summary": "Et si l'on pouvait travailler pour plusieurs entreprises avec un seul CDI ? C'est possible grâce au CDI partagé, un contrat qui séduit de plus en plus de jeunes cherchant à allier flexibilité. Une alternative aux contrats courts.",
+     "title": "MaPrimeRénov' : les plafonds de ressources relevés",
+     "summary": "Comme chaque année, les plafonds de ressources des aides de l'Anah pour rénover ou adapter les logements, comme MaPrimeRénov' et MaPrimeAdapt', sont réévalués en fonction de l'inflation. En 2027, ils augmentent de 3,08 %.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/emploi-les-cdi-partages-representent-ils-une-alternative-aux-contrats-courts_8351450.html#xtor=RSS-3-%5Beconomie%5D"
+       "name": "BFMTV",
+       "url": "https://rmc.bfmtv.com/conso/maison/ma-prime-renov-ma-prime-adapt-decouvrez-les-nouveaux-plafonds-de-ressources-pour-2027_AN-202701010037.html"
       }
      ]
     },
     {
-     "title": "Free2move arrête l'autopartage à Paris",
-     "summary": "Par mail, Free2move a annoncé à ses clients parisiens qu'il cessera son service d'autopartage à Paris le 31 janvier 2027. Une surprise, car le service n'avait pas évoqué publiquement un tel arrêt jusqu'ici. Les abonnés parisiens devront trouver une autre solution.",
+     "title": "Passe Navigo : abonnement ou Liberté+ ?",
+     "summary": "Avec la hausse du passe Navigo au 1er janvier, la question se pose pour les Franciliens : l'abonnement mensuel ou annuel reste-t-il la meilleure option ? Depuis l'arrivée du Navigo Liberté+, qui facture à tarif réduit les trajets effectués à la fin du mois, ce n'est plus forcément le cas. Tout dépend du nombre de trajets effectués.",
      "perspective": "",
      "sources": [
       {
-       "name": "Numerama",
-       "url": "https://www.numerama.com/vroom/2411263-cest-la-fin-de-free2move-le-service-dautopartage-annonce-son-arret-a-paris.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/hausse-du-passe-navigo-a-partir-de-combien-de-trajets-l-abonnement-devient-il-plus-rentable-qu-un-liberte-20270101"
       }
      ]
     }
@@ -153,35 +133,35 @@
    "color": "#7A3FD1",
    "items": [
     {
-     "title": "Un réveillon sur la banquise pour l'équipage de Tara Polaris",
-     "summary": "Partis de Bretagne cet été, les douze membres de la mission scientifique française Tara Polaris sont prisonniers des glaces au pôle Nord. Pour eux, le réveillon a été hors du commun : marcher sur la banquise ou boire un verre de champagne sous une aurore boréale. Une fête unique.",
+     "title": "Le nautile peut fabriquer des perles",
+     "summary": "Il aura fallu attendre 300 ans pour en avoir la confirmation : le nautile peut fabriquer des perles. Ce cousin de la pieuvre est le seul céphalopode au monde à posséder une coquille, et il est déjà victime de la surpêche à cause de celle-ci.",
      "perspective": "",
      "sources": [
       {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sciences/marcher-sur-la-banquise-ou-boire-un-verre-de-champagne-sous-une-aurore-boreale-un-reveillon-hors-du-commun-pour-l-equipage-de-tara-polaris_8351036.html#xtor=RSS-3-%5Bsciences%5D"
+       "url": "https://www.franceinfo.fr/sciences/le-nautile-peut-aussi-fabriquer-des-perles_8351480.html#xtor=RSS-3-%5Bsciences%5D"
       }
      ]
     },
     {
-     "title": "Les tempêtes comme Éric sont-elles dopées par le réchauffement ?",
-     "summary": "Alors que la tempête Éric traverse la France, la question se pose : le réchauffement climatique rend-il ces tempêtes plus fréquentes ou plus violentes ? Si le dérèglement du climat ne semble pas en cause de façon évidente, la question fait l'objet d'analyses de la part des scientifiques.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/environnement/climat/les-tempetes-comme-eric-qui-traverse-la-france-pour-le-nouvel-an-sont-elles-dopees-par-le-rechauffement-20270101_JGNH5QCZOJEEVCQMSBPGTDG6MU/"
-      }
-     ]
-    },
-    {
-     "title": "Il y a 4 000 ans, les Babyloniens prenaient déjà des résolutions",
-     "summary": "Les bonnes résolutions du Nouvel An ne datent pas d'hier : il y a 4 000 ans, les Babyloniens faisaient déjà des promesses pour la nouvelle année. Cette tradition ancienne a traversé les siècles et les civilisations pour devenir le rituel que l'on connaît aujourd'hui.",
+     "title": "Pourquoi les femmes ont souvent plus froid",
+     "summary": "Dans une même pièce, les femmes réclament souvent un pull quand les hommes transpirent. Ce phénomène bien connu cache une vraie biologie : une étude menée sur des souris pointe le rôle d'une hormone en particulier dans la perception du froid. Des résultats obtenus chez l'animal.",
      "perspective": "",
      "sources": [
       {
        "name": "Futura",
-       "url": "https://www.futura-sciences.com/sciences/actualites/reveillon-il-y-4-000-ans-babyloniens-faisaient-deja-promesses-nouvelle-annee-voici-ce-quest-devenue-cette-etrange-tradition-140594/#xtor%3DRSS-8"
+       "url": "https://www.futura-sciences.com/sante/actualites/hormone-femmes-ont-souvent-plus-froid-hommes-etude-souris-pointe-role-hormone-particulier-k8p9-140530/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Il y a 40 ans, on mesurait la dérive des continents",
+     "summary": "Il y a 40 ans, en pointant des radiotélescopes vers des quasars situés à des milliards d'années-lumière, des chercheurs apportaient une confirmation spectaculaire de la tectonique des plaques, en mesurant directement l'ouverture de l'océan Atlantique.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/geologie-il-y-40-ans-radiotelescopes-detectaient-mouvements-continents-ouverture-atlantique-140602/#xtor%3DRSS-8"
       }
      ]
     }
@@ -193,43 +173,35 @@
    "color": "#1E46C8",
    "items": [
     {
-     "title": "WhatsApp se prépare aux ordinateurs quantiques",
-     "summary": "Face aux futures menaces de l'informatique quantique, WhatsApp prépare déjà l'avenir. Meta a commencé à déployer un nouveau système de chiffrement post-quantique, avec pour objectif de renforcer la confidentialité des conversations.",
+     "title": "Prix des SSD : la baisse s'amorce",
+     "summary": "Après plus d'un an de flambée, le prix de la mémoire des SSD devrait enfin reculer au premier trimestre 2027. La baisse touche d'abord les tarifs négociés par les fabricants de PC, et mettra du temps à se voir en rayon.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/produits-android/hardware/memoire/3382763_prix-des-ssd-la-baisse-samorce-des-le-debut-2027"
+      }
+     ]
+    },
+    {
+     "title": "Une IA pour anticiper les risques cardiovasculaires",
+     "summary": "Des chercheurs ont développé un nouvel outil d'intelligence artificielle capable de détecter des signes précoces de maladies cardiovasculaires. Cette technologie pourrait aider les médecins à anticiper certains problèmes de santé avant qu'ils ne deviennent graves.",
      "perspective": "",
      "sources": [
       {
        "name": "01net",
-       "url": "https://www.01net.com/actualites/vos-messages-whatsapp-bientot-a-lepreuve-des-ordinateurs-quantiques.html"
+       "url": "https://www.01net.com/actualites/des-chercheurs-developpent-une-ia-capable-danticiper-les-risques-cardiovasculaires.html"
       }
      ]
     },
     {
-     "title": "Fermat : un concours de preuve assistée par IA",
-     "summary": "Un mathématicien du MIT a lancé un concours pour obtenir la preuve informatique la plus courte possible du célèbre théorème de Fermat. Aidés par des intelligences artificielles, des mathématiciens s'affrontent pour dompter cette preuve monstre, « encore trop grosse pour tenir dans la marge », en clin d'œil à la fameuse note de Pierre de Fermat.",
+     "title": "Les robots-taxis se rapprochent de Londres",
+     "summary": "Plusieurs opérateurs attendent le feu vert pour faire rouler des taxis sans chauffeur dans les rues de Londres. La position de l'autorité des transports de la capitale britannique, attendue pour ce début d'année, pourrait accélérer leur arrivée.",
      "perspective": "",
      "sources": [
       {
-       "name": "Numerama",
-       "url": "https://www.numerama.com/tech/2411253-encore-trop-grosse-pour-tenir-dans-la-marge-des-matheux-saffrontent-a-coups-dia-pour-dompter-la-preuve-monstre-du-theoreme-de-fermat.html"
-      }
-     ]
-    },
-    {
-     "title": "Sites du ministère de l'Intérieur fermés trois jours",
-     "summary": "Après plusieurs cyberattaques et une compromission de données confirmée, tous les sites ouverts au public du ministère de l'Intérieur sont fermés pendant trois jours pour effectuer les vérifications nécessaires. La plateforme France Titres avait déjà été suspendue après un piratage. Un pirate revendique sa quatrième attaque contre des institutions françaises en une semaine.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]"
-      },
-      {
-       "name": "Libération",
-       "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/"
-      },
-      {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/secteur/high-tech/les-robots-taxis-se-rapprochent-des-rues-de-londres-20270101"
       }
      ]
     }
@@ -241,24 +213,28 @@
    "color": "#0E7C86",
    "items": [
     {
-     "title": "En Guyane, le CHU enfin opérationnel",
-     "summary": "Dix-huit mois après la convention passée entre l'hôpital de Cayenne et l'université de Guyane, la fusion des trois établissements hospitaliers du territoire donne naissance, ce 1er janvier, à un centre hospitalier universitaire. Une étape attendue, même si le nouveau CHU est déjà sous pression budgétaire.",
+     "title": "160 000 centenaires en France en 2070 ?",
+     "summary": "La France compte aujourd'hui 37 000 centenaires, contre 8 000 au début des années 2000, et pourrait en recenser 160 000 en 2070. Progrès de la médecine, alimentation, lien social : plusieurs facteurs expliquent cette explosion de la longévité.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Monde",
-       "url": "https://www.lemonde.fr/societe/article/2026/12/31/en-guyane-le-centre-hospitalier-universitaire-enfin-operationnel-mais-deja-sous-pression-budgetaire_6826997_3224.html"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/la-france-a-des-chances-de-compter-160-000-centenaires-en-2070-comment-expliquer-cette-explosion-de-la-longevite_8352176.html#xtor=RSS-3-%5Bsante%5D"
       }
      ]
     },
     {
-     "title": "Cinq résolutions faciles pour bien vieillir",
-     "summary": "Et si certaines des meilleures habitudes pour bien vieillir étaient aussi les plus agréables ? Le Figaro dresse la liste de cinq bonnes résolutions, faciles à tenir, qui font du bien à la santé tout en donnant du plaisir.",
+     "title": "Dry January : quels bienfaits réels ?",
+     "summary": "Lancé au Royaume-Uni en 2013 puis en France en 2020, le défi d'un mois de janvier sans alcool a fait l'objet d'une vingtaine d'études scientifiques, portant notamment sur ses effets biologiques et sur la santé mentale. On souligne aussi l'intérêt de réduire le tabac en même temps, le mélange des deux produits démultipliant leurs méfaits.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://sante.lefigaro.fr/medecine/ces-cinq-bonnes-resolutions-faciles-a-tenir-qui-vous-aideront-a-bien-vieillir-20261231"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/effets-biologiques-sante-mentale-consommation-a-long-terme-quels-sont-vraiment-les-bienfaits-du-dry-january_8314506.html#xtor=RSS-3-%5Bsante%5D"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sciences/article/2027/01/01/reduire-le-tabac-en-meme-temps-que-l-alcool-un-duo-gagnant_6827292_1650684.html"
       }
      ]
     }
@@ -270,39 +246,43 @@
    "color": "#C0306A",
    "items": [
     {
-     "title": "Tennis : la saison 2027 démarre",
-     "summary": "Les joueuses et joueurs entament la saison 2027 dès ce vendredi, avec pas mal d'interrogations. Alexander Zverev, numéro un mondial, est-il en sursis ? Qui sera la nouvelle reine du circuit féminin ?",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/tennis/qui-pour-etre-la-nouvelle-reine-du-circuit-alexander-zverev-numero-un-en-sursis-la-saison-2027-de-tennis-en-quatre-questions_8351093.html#xtor=RSS-3-%5Bsports%5D"
-      }
-     ]
-    },
-    {
-     "title": "Antoine Dupont, joueur le plus décisif d'Europe en 2026",
-     "summary": "Selon l'agence de statistiques Opta, le capitaine du XV de France Antoine Dupont a été décisif à 32 reprises en 2026, loin devant la concurrence. Il affole encore les compteurs.",
+     "title": "Ligue 1 : le championnat reprend avec Lens-PSG",
+     "summary": "Le championnat de France est de retour ce week-end, avec notamment l'affiche entre le RC Lens et le Paris SG, dimanche à 20 h 45 au stade Bollaert. Entre suspense, spectacle et droits TV, les suiveurs espèrent une deuxième partie de saison réjouissante. À noter : les abonnements Ligue 1+ et DAZN augmentent, avec le doublement de la TVA sur les chaînes payantes.",
      "perspective": "",
      "sources": [
       {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/rugby/rugby-joueur-le-plus-decisif-d-europe-en-2026-antoine-dupont-affole-encore-les-compteurs-20261231"
-      }
-     ]
-    },
-    {
-     "title": "NBA : Draymond Green échangé contre Anthony Davis",
-     "summary": "Les Golden State Warriors ont officialisé jeudi l'arrivée d'Anthony Davis, en provenance de Washington, en échange de Draymond Green, pilier historique de la franchise avec laquelle il a remporté quatre titres. Un pari ambitieux pour offrir à Stephen Curry la possibilité de décrocher un cinquième titre NBA.",
-     "perspective": "",
-     "sources": [
-      {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/basket/nba/nba-les-warriors-tournent-la-page-draymond-green-echange-contre-anthony-davis-20270101"
+       "url": "https://www.lefigaro.fr/sports/football/ligue-1/vrai-faux-suspense-spectacle-droits-tv-les-enjeux-de-la-ligue-1-en-2027-20270101"
       },
       {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/football/ligue-1/rc-lens-paris-sg-a-quelle-heure-et-sur-quelle-chaine-suivre-le-choc-de-la-15e-journee-de-ligue-1-5787be46-05f5-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/apres-le-doublement-de-la-tva-sur-les-abonnements-aux-chaines-payantes-a-partir-du-1er-janvier-les-tarifs-de-ligue-1-et-dazn-revises-a-la-hausse_8352692.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    },
+    {
+     "title": "XV de France : une année 2027 avec la Coupe du monde",
+     "summary": "Après avoir défendu leur titre dans le Tournoi des six nations, les joueurs de Fabien Galthié se prépareront puis disputeront la Coupe du monde en Australie, où ils viseront un premier sacre. Le calendrier 2027 des Bleus d'Antoine Dupont s'annonce chargé.",
+     "perspective": "",
+     "sources": [
+      {
        "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/sports/basket/nba/nba-avec-anthony-davis-golden-state-s-offre-un-pari-pour-couronner-une-derniere-fois-curry-20261231"
+       "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/xv-de-france-quels-sont-les-dates-et-les-adversaires-des-bleus-d-antoine-dupont-pour-l-annee-2027-20270101"
+      }
+     ]
+    },
+    {
+     "title": "Cyclo-cross : nouvelle démonstration de Van der Poel",
+     "summary": "Le Néerlandais Mathieu van der Poel a signé une nouvelle démonstration à Baal, en Belgique, en devançant Emiel Verstrynge de 30 secondes. Wout van Aert, son grand rival, a terminé à près de deux minutes.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/cyclisme/cyclo-cross-nouvelle-demonstration-de-van-der-poel-a-baal-20270101"
       }
      ]
     }
@@ -314,24 +294,32 @@
    "color": "#A07400",
    "items": [
     {
-     "title": "Le concert du Nouvel An de Vienne en direct",
-     "summary": "Le prestigieux concert du Nouvel An de l'Orchestre philharmonique de Vienne revient pour sa 87e édition, à suivre en direct sur France 2 et France Musique. Un rendez-vous annuel de la musique classique, pour commencer l'année au son du « Beau Danube bleu ».",
+     "title": "Mort de Louie Pérez, cofondateur de Los Lobos",
+     "summary": "Louie Pérez, membre fondateur, auteur-compositeur et multi-instrumentiste du groupe Los Lobos, est mort le 31 décembre 2026 à 73 ans, des suites d'un accident vasculaire cérébral. En 1987, le groupe avait connu une consécration internationale avec sa reprise de « La Bamba », chanson traditionnelle mexicaine propulsée en tête des classements américains, qui a fait danser plusieurs générations.",
      "perspective": "",
      "sources": [
       {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html"
+      },
+      {
        "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/musique/classique/ce-qu-il-faut-savoir-sur-le-concert-du-nouvel-an-de-vienne-2027-a-suivre-en-direct-sur-france-2-et-france-musique_8351465.html#xtor=RSS-3-%5Bculture%5D"
+       "url": "https://www.franceinfo.fr/culture/musique/louie-perez-cofondateur-du-groupe-los-lobos-et-artisan-du-succes-de-la-bamba-est-mort-a-73-ans_8352629.html#xtor=RSS-3-%5Bculture%5D"
+      },
+      {
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/musique/20270101-mort-de-louie-p%C3%A9rez-cofondateur-de-los-lobos"
       }
      ]
     },
     {
-     "title": "Nick Park, père de Wallace et Gromit, fait chevalier",
-     "summary": "À 68 ans, le réalisateur britannique Nick Park rejoint le cercle des chevaliers, distingué par Charles III pour sa contribution à la culture, aux industries créatives et aux œuvres caritatives. Une consécration pour celui qui a donné vie, en pâte à modeler, au célèbre duo Wallace et Gromit.",
+     "title": "The Who annonce un nouvel album en 2027",
+     "summary": "Le groupe britannique The Who a annoncé la sortie d'un album en 2027. Une annonce qui intervient plus d'un an après sa tournée d'adieu nord-américaine, baptisée « The Song Is Over », qui s'était achevée le 1er octobre 2025 en Californie.",
      "perspective": "",
      "sources": [
       {
-       "name": "Le Figaro",
-       "url": "https://www.lefigaro.fr/cinema/nick-park-le-pere-de-wallace-et-gromit-distingue-par-charles-iii-20261231"
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/musique/le-groupe-britannique-the-who-annonce-la-sortie-d-un-album-en-2027_8352707.html#xtor=RSS-3-%5Bculture%5D"
       }
      ]
     }
@@ -343,13 +331,13 @@
    "color": "#E8590C",
    "items": [
     {
-     "title": "À 82 ans, DJ Gloria fait danser les seniors",
-     "summary": "En Suède, une octogénaire fait carton plein : à 82 ans, DJ Gloria fait danser les plus de 50 ans, qui ne demandent qu'à s'apprêter et passer un moment festif. « Je remplis la piste en une minute », s'amuse-t-elle. Franceinfo s'est rendu à l'une de ses soirées.",
+     "title": "Un réveillon chaleureux à l'Armée du salut",
+     "summary": "« Ce jour-là, tout le monde est égal » : aidée par des bénévoles, l'Armée du salut a organisé jeudi soir un réveillon pour les centaines de personnes accueillies à la Cité de refuge, à Paris. Un moment de partage et de chaleur humaine pour bien commencer l'année.",
      "perspective": "",
      "sources": [
       {
-       "name": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/reportage-je-remplis-la-piste-en-une-minute-a-82-ans-dj-gloria-fait-danser-les-seniors-en-suede_8351354.html#xtor=RSS-3-%5Bsante%5D"
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conjoncture/ce-jour-la-tout-le-monde-est-egal-a-paris-le-reveillon-chaleureux-des-residents-heberges-par-l-armee-du-salut-20270101"
       }
      ]
     }

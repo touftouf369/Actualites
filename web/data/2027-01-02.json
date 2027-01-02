@@ -1,0 +1,347 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T06:48+01:00",
+ "reading_minutes": 7,
+ "top": [
+  {
+   "title": "Tempête Éric : Landes et Gironde en vigilance rouge",
+   "summary": "Après le passage de la tempête Éric le jour de l'An, avec des rafales jusqu'à 140 km/h sur les côtes bretonnes, la Gironde et les Landes restent ce samedi en vigilance rouge pluie-inondation, tandis qu'une douzaine d'autres départements sont en orange. Environ 550 000 foyers ont été privés d'électricité, surtout dans la moitié nord, et la circulation des trains a été perturbée dans presque toutes les régions. La tempête a fait cinq blessés, dont deux graves.",
+   "perspective": "Le nombre de départements en vigilance orange varie selon les sources et l'heure de publication (12 ou 17) : la carte de Météo-France fait foi.",
+   "sources": [
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/meteo/video-tempete-eric-550-000-foyers-sont-prives-d-electricite-en-france_VN-202701020055.html"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-cinq-blesses-des-foyers-prives-delectricite-les-landes-et-la-gironde-en-vigilance-rouge-e9bceec4-066a-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+    },
+    {
+     "name": "BFMTV",
+     "url": "https://www.bfmtv.com/meteo/video-tempete-eric-la-gironde-et-les-landes-restent-en-vigilance-rouge-pluie-inondations_VN-202701020054.html"
+    },
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-%5Beconomie%5D"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/videos/video/2027/01/01/tempete-eric-les-images-de-son-passage-sur-les-cotes-bretonnes_6827318_1669088.html"
+    }
+   ]
+  },
+  {
+   "title": "Wembanyama bat un nouveau record des Spurs",
+   "summary": "Lors du dernier match NBA de 2026, jeudi face aux Hornets, Victor Wembanyama a porté à 19 matchs d'affilée à 25 points ou plus le record des San Antonio Spurs. Le Français y a ajouté 13 rebonds et quatre contres. De quoi faire briller les Spurs pour le Nouvel An.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/wemby-bat-un-nouveau-record-en-nba-et-fait-briller-les-spurs-face-aux-hornets-pour-le-nouvel-an_8352296.html#xtor=RSS-3-%5Bsports%5D"
+    }
+   ]
+  },
+  {
+   "title": "Le RER B reprend au sud de Paris",
+   "summary": "Après quatorze jours sans train entre Antony et Le Guichet, à la suite d'un incendie, la ligne B du RER rouvre ce samedi matin avec « un service normal ». Une bonne nouvelle pour les usagers, privés de trains depuis deux semaines.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html"
+    }
+   ]
+  },
+  {
+   "title": "Ventes de voitures neuves en hausse, portées par l'électrique",
+   "summary": "En France, 2026 a été l'année du rebond pour l'automobile : après plusieurs années de recul, les ventes de voitures neuves sont reparties à la hausse de 6,55 %, soit 1 739 059 voitures. La flambée des prix des carburants a poussé les automobilistes vers l'électrique, en neuf comme en occasion : la Renault Zoé d'occasion se vend désormais en huit jours, avec des prix en hausse de 29 %.",
+   "perspective": "",
+   "sources": [
+    {
+     "name": "RFI",
+     "url": "https://www.rfi.fr/fr/france/20270101-les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-port%C3%A9es-par-l-%C3%A9lectrique"
+    },
+    {
+     "name": "01net",
+     "url": "https://www.01net.com/actualites/renault-zoe-occasion-93-annonces-moins-vendue-8-jours-prix-hausse-29.html"
+    }
+   ]
+  }
+ ],
+ "figure": {
+  "value": "37 000",
+  "explanation": "Le nombre de centenaires en France aujourd'hui, contre 8 000 au début des années 2000.",
+  "sources": [
+   {
+    "name": "franceinfo",
+    "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/la-france-a-des-chances-de-compter-160-000-centenaires-en-2070-comment-expliquer-cette-explosion-de-la-longevite_8352176.html#xtor=RSS-3-%5Bsante%5D"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "eco",
+   "name": "Économie & conso",
+   "color": "#0F7A4A",
+   "items": [
+    {
+     "title": "Médicaments moins bien remboursés en 2027",
+     "summary": "Pour faire des économies, l'Assurance-maladie remboursera moins bien en 2027 plusieurs médicaments dont l'efficacité est jugée « modérée » ou « faible », comme le Vogalène, le Tiorfan ou le Spasfon. La plupart des mutuelles devraient compenser, mais au prix d'une hausse de leurs tarifs de 7 % en moyenne. Face à cette hausse, de plus en plus de Français choisissent de se passer de complémentaire santé.",
+     "perspective": "Pour l'économiste Victor Duchesne, ces déremboursements relèvent avant tout « d'un jeu comptable » entre Sécurité sociale et mutuelles.",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html#xtor=RSS-3-%5Beconomie%5D"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html#xtor=RSS-3-%5Beconomie%5D"
+      }
+     ]
+    },
+    {
+     "title": "MaPrimeRénov' : les plafonds de ressources relevés",
+     "summary": "Comme chaque année, les plafonds de ressources des aides de l'Anah pour rénover ou adapter les logements, comme MaPrimeRénov' et MaPrimeAdapt', sont réévalués en fonction de l'inflation. En 2027, ils augmentent de 3,08 %.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "BFMTV",
+       "url": "https://rmc.bfmtv.com/conso/maison/ma-prime-renov-ma-prime-adapt-decouvrez-les-nouveaux-plafonds-de-ressources-pour-2027_AN-202701010037.html"
+      }
+     ]
+    },
+    {
+     "title": "Passe Navigo : abonnement ou Liberté+ ?",
+     "summary": "Avec la hausse du passe Navigo au 1er janvier, la question se pose pour les Franciliens : l'abonnement mensuel ou annuel reste-t-il la meilleure option ? Depuis l'arrivée du Navigo Liberté+, qui facture à tarif réduit les trajets effectués à la fin du mois, ce n'est plus forcément le cas. Tout dépend du nombre de trajets effectués.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conso/hausse-du-passe-navigo-a-partir-de-combien-de-trajets-l-abonnement-devient-il-plus-rentable-qu-un-liberte-20270101"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sciences",
+   "name": "Sciences & planète",
+   "color": "#7A3FD1",
+   "items": [
+    {
+     "title": "Le nautile peut fabriquer des perles",
+     "summary": "Il aura fallu attendre 300 ans pour en avoir la confirmation : le nautile peut fabriquer des perles. Ce cousin de la pieuvre est le seul céphalopode au monde à posséder une coquille, et il est déjà victime de la surpêche à cause de celle-ci.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sciences/le-nautile-peut-aussi-fabriquer-des-perles_8351480.html#xtor=RSS-3-%5Bsciences%5D"
+      }
+     ]
+    },
+    {
+     "title": "Pourquoi les femmes ont souvent plus froid",
+     "summary": "Dans une même pièce, les femmes réclament souvent un pull quand les hommes transpirent. Ce phénomène bien connu cache une vraie biologie : une étude menée sur des souris pointe le rôle d'une hormone en particulier dans la perception du froid. Des résultats obtenus chez l'animal.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/sante/actualites/hormone-femmes-ont-souvent-plus-froid-hommes-etude-souris-pointe-role-hormone-particulier-k8p9-140530/#xtor%3DRSS-8"
+      }
+     ]
+    },
+    {
+     "title": "Il y a 40 ans, on mesurait la dérive des continents",
+     "summary": "Il y a 40 ans, en pointant des radiotélescopes vers des quasars situés à des milliards d'années-lumière, des chercheurs apportaient une confirmation spectaculaire de la tectonique des plaques, en mesurant directement l'ouverture de l'océan Atlantique.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Futura",
+       "url": "https://www.futura-sciences.com/planete/actualites/geologie-il-y-40-ans-radiotelescopes-detectaient-mouvements-continents-ouverture-atlantique-140602/#xtor%3DRSS-8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "color": "#1E46C8",
+   "items": [
+    {
+     "title": "Prix des SSD : la baisse s'amorce",
+     "summary": "Après plus d'un an de flambée, le prix de la mémoire des SSD devrait enfin reculer au premier trimestre 2027. La baisse touche d'abord les tarifs négociés par les fabricants de PC, et mettra du temps à se voir en rayon.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Frandroid",
+       "url": "https://www.frandroid.com/produits-android/hardware/memoire/3382763_prix-des-ssd-la-baisse-samorce-des-le-debut-2027"
+      }
+     ]
+    },
+    {
+     "title": "Une IA pour anticiper les risques cardiovasculaires",
+     "summary": "Des chercheurs ont développé un nouvel outil d'intelligence artificielle capable de détecter des signes précoces de maladies cardiovasculaires. Cette technologie pourrait aider les médecins à anticiper certains problèmes de santé avant qu'ils ne deviennent graves.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "01net",
+       "url": "https://www.01net.com/actualites/des-chercheurs-developpent-une-ia-capable-danticiper-les-risques-cardiovasculaires.html"
+      }
+     ]
+    },
+    {
+     "title": "Les robots-taxis se rapprochent de Londres",
+     "summary": "Plusieurs opérateurs attendent le feu vert pour faire rouler des taxis sans chauffeur dans les rues de Londres. La position de l'autorité des transports de la capitale britannique, attendue pour ce début d'année, pourrait accélérer leur arrivée.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/secteur/high-tech/les-robots-taxis-se-rapprochent-des-rues-de-londres-20270101"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "name": "Santé & bien-être",
+   "color": "#0E7C86",
+   "items": [
+    {
+     "title": "160 000 centenaires en France en 2070 ?",
+     "summary": "La France compte aujourd'hui 37 000 centenaires, contre 8 000 au début des années 2000, et pourrait en recenser 160 000 en 2070. Progrès de la médecine, alimentation, lien social : plusieurs facteurs expliquent cette explosion de la longévité.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/la-france-a-des-chances-de-compter-160-000-centenaires-en-2070-comment-expliquer-cette-explosion-de-la-longevite_8352176.html#xtor=RSS-3-%5Bsante%5D"
+      }
+     ]
+    },
+    {
+     "title": "Dry January : quels bienfaits réels ?",
+     "summary": "Lancé au Royaume-Uni en 2013 puis en France en 2020, le défi d'un mois de janvier sans alcool a fait l'objet d'une vingtaine d'études scientifiques, portant notamment sur ses effets biologiques et sur la santé mentale. On souligne aussi l'intérêt de réduire le tabac en même temps, le mélange des deux produits démultipliant leurs méfaits.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/effets-biologiques-sante-mentale-consommation-a-long-terme-quels-sont-vraiment-les-bienfaits-du-dry-january_8314506.html#xtor=RSS-3-%5Bsante%5D"
+      },
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/sciences/article/2027/01/01/reduire-le-tabac-en-meme-temps-que-l-alcool-un-duo-gagnant_6827292_1650684.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "color": "#C0306A",
+   "items": [
+    {
+     "title": "Ligue 1 : le championnat reprend avec Lens-PSG",
+     "summary": "Le championnat de France est de retour ce week-end, avec notamment l'affiche entre le RC Lens et le Paris SG, dimanche à 20 h 45 au stade Bollaert. Entre suspense, spectacle et droits TV, les suiveurs espèrent une deuxième partie de saison réjouissante. À noter : les abonnements Ligue 1+ et DAZN augmentent, avec le doublement de la TVA sur les chaînes payantes.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/football/ligue-1/vrai-faux-suspense-spectacle-droits-tv-les-enjeux-de-la-ligue-1-en-2027-20270101"
+      },
+      {
+       "name": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/football/ligue-1/rc-lens-paris-sg-a-quelle-heure-et-sur-quelle-chaine-suivre-le-choc-de-la-15e-journee-de-ligue-1-5787be46-05f5-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/apres-le-doublement-de-la-tva-sur-les-abonnements-aux-chaines-payantes-a-partir-du-1er-janvier-les-tarifs-de-ligue-1-et-dazn-revises-a-la-hausse_8352692.html#xtor=RSS-3-%5Bsports%5D"
+      }
+     ]
+    },
+    {
+     "title": "XV de France : une année 2027 avec la Coupe du monde",
+     "summary": "Après avoir défendu leur titre dans le Tournoi des six nations, les joueurs de Fabien Galthié se prépareront puis disputeront la Coupe du monde en Australie, où ils viseront un premier sacre. Le calendrier 2027 des Bleus d'Antoine Dupont s'annonce chargé.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/xv-de-france-quels-sont-les-dates-et-les-adversaires-des-bleus-d-antoine-dupont-pour-l-annee-2027-20270101"
+      }
+     ]
+    },
+    {
+     "title": "Cyclo-cross : nouvelle démonstration de Van der Poel",
+     "summary": "Le Néerlandais Mathieu van der Poel a signé une nouvelle démonstration à Baal, en Belgique, en devançant Emiel Verstrynge de 30 secondes. Wout van Aert, son grand rival, a terminé à près de deux minutes.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sports/cyclisme/cyclo-cross-nouvelle-demonstration-de-van-der-poel-a-baal-20270101"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture & sorties",
+   "color": "#A07400",
+   "items": [
+    {
+     "title": "Mort de Louie Pérez, cofondateur de Los Lobos",
+     "summary": "Louie Pérez, membre fondateur, auteur-compositeur et multi-instrumentiste du groupe Los Lobos, est mort le 31 décembre 2026 à 73 ans, des suites d'un accident vasculaire cérébral. En 1987, le groupe avait connu une consécration internationale avec sa reprise de « La Bamba », chanson traditionnelle mexicaine propulsée en tête des classements américains, qui a fait danser plusieurs générations.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Monde",
+       "url": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html"
+      },
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/musique/louie-perez-cofondateur-du-groupe-los-lobos-et-artisan-du-succes-de-la-bamba-est-mort-a-73-ans_8352629.html#xtor=RSS-3-%5Bculture%5D"
+      },
+      {
+       "name": "RFI",
+       "url": "https://www.rfi.fr/fr/musique/20270101-mort-de-louie-p%C3%A9rez-cofondateur-de-los-lobos"
+      }
+     ]
+    },
+    {
+     "title": "The Who annonce un nouvel album en 2027",
+     "summary": "Le groupe britannique The Who a annoncé la sortie d'un album en 2027. Une annonce qui intervient plus d'un an après sa tournée d'adieu nord-américaine, baptisée « The Song Is Over », qui s'était achevée le 1er octobre 2025 en Californie.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/musique/le-groupe-britannique-the-who-annonce-la-sortie-d-un-album-en-2027_8352707.html#xtor=RSS-3-%5Bculture%5D"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonne",
+   "name": "Bonne nouvelle",
+   "color": "#E8590C",
+   "items": [
+    {
+     "title": "Un réveillon chaleureux à l'Armée du salut",
+     "summary": "« Ce jour-là, tout le monde est égal » : aidée par des bénévoles, l'Armée du salut a organisé jeudi soir un réveillon pour les centaines de personnes accueillies à la Cité de refuge, à Paris. Un moment de partage et de chaleur humaine pour bien commencer l'année.",
+     "perspective": "",
+     "sources": [
+      {
+       "name": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conjoncture/ce-jour-la-tout-le-monde-est-egal-a-paris-le-reveillon-chaleureux-des-residents-heberges-par-l-armee-du-salut-20270101"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
